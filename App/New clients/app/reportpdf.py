@@ -19,8 +19,8 @@ SHARES = {"Each application and reply": (5, 15, 32, 27, 6, 15, 6), "For a person
 
 
 def pdf(run, running=False):
-    kept, wide = io.BytesIO(), landscape[0] - 2 * EDGE
-    paper = SimpleDocTemplate(kept, pagesize=landscape, leftMargin=EDGE, rightMargin=EDGE, topMargin=EDGE, bottomMargin=EDGE, title="Test report, New clients", author="Fernhaven Wealth, a made-up company", lang="en")
+    kept, wide = io.BytesIO(), landscape(A4)[0] - 2 * EDGE
+    paper = SimpleDocTemplate(kept, pagesize=landscape(A4), leftMargin=EDGE, rightMargin=EDGE, topMargin=EDGE, bottomMargin=EDGE, title="Test report, New clients", author="Fernhaven Wealth, a made-up company", lang="en")
     story = [Paragraph("Test report: New clients (onboarding with KYC)", TITLE)]
     for kind, *more in report.parts(run, running):
         if kind == report.WORDS:
@@ -57,4 +57,4 @@ def _safe(words):
 def _foot(canvas, paper):
     canvas.setFont("Helvetica", 7.5)
     canvas.drawString(EDGE, 18, MADE_UP)
-    canvas.drawRightString(landscape[0] - EDGE, 18, f"Page {paper.page}")
+    canvas.drawRightString(landscape(A4)[0] - EDGE, 18, f"Page {paper.page}")

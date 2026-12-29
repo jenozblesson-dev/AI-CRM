@@ -26,14 +26,14 @@ sys.path.insert(0, str(PROJECT))
 from app import files  # noqa: E402
 FROM_THE_OTHER_TOOLS = ["Shared", "Programs/settings.json", "Programs/fields.json", "Programs/app/static/base.css", "Programs/tests/papers",
                         "Shared/Clients/client-records.xlsx", "Shared/Clients/client-contacts.xlsx"]
-NEVER_COPIED = "app-data", ".venv", "__pycache__", "final*", "expected-answers*"  # the hidden final tests, and the right answers that the AML agent never reads
+NEVER_COPIED = "app-data", ".venv", "__pycache__", "final*", "expected-answers*"  # the hidden one-time tests, and the right answers that the AML agent never reads
 ITSELF = "test_run_on_copy"
 LONGEST = 15 * 60  # seconds for one file of tests
 NOT_STARTED, NO_TEST = "did not start", "no test ran"
 
 
 def copy_to(place, rules=None, texts=None):
-    """Only what the tests need. The real data, the passwords and the hidden final tests stay where they are."""
+    """Only what the tests need. The real data, the passwords and the hidden one-time tests stay where they are."""
     project = place / PROJECT.name
     files.copy_folder(PROJECT, project, files.OF_THE_CODE_TESTS, leave=NEVER_COPIED)
     for name in FROM_THE_OTHER_TOOLS:

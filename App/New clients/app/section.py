@@ -18,7 +18,7 @@ import uvicorn
 from fastapi.responses import PlainTextResponse, Response
 from starlette.concurrency import run_in_threadpool
 
-from app import adminlink, crmlink, files, main, pages
+from app import adminlink, aml, crmlink, files, main, pages, policy
 
 AT, ASKED, LOOK = "/new-clients", "/new-clients-link", "/new-clients/static/"
 KEY_NAME, SHORTEST_KEY = "NEW_CLIENTS_KEY", 20
@@ -115,7 +115,7 @@ def serve():
     if len(key) < SHORTEST_KEY:
         sys.exit(f"This program is started by the CRM, which gives it a key in {KEY_NAME}.")
     port = _port()
-    parts = main.everything(FOLDER, crmlink.from_the_environment(), adminlink.from_the_environment())
+    parts = main.everything(FOLDER, crmlink.from_the_environment(), adminlink.from_the_environment() or (aml.SaysYes(file=FOLDER / "aml-stand-in.json"), policy.StandIn(FOLDER / "policy-stand-in.json")))
     threading.Thread(target=main.keep_going, args=[parts], daemon=True).start()
     uvicorn.run(create(key, parts), host=HOST, port=port, log_level="warning")
 

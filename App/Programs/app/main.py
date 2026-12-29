@@ -15,7 +15,7 @@ from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from app import access, accounts, accounts_page, added_page, answer_page, asking, attention, attention_page, by_ai_page, changes, check_page, client_page, clients_page, computed, contacts, copying, core_admin, correcting, database, fields, files, final_test, gate, home_page, incoming, intake, link, log, neighbours, new_clients_link, new_clients_page, news, note_page, notes, one_person, order_page, orders, others, owners, pages, pairs, passing, portal, portal_page, possible, reading, record_page, records, replies, reply_page, reports, rules, saves, saving, search, second, section, spreadsheet, support, support_page, suspicion, testpage, testruns, updates
+from app import access, accounts, accounts_page, added_page, answer_page, asking, attention, attention_page, by_ai_page, changes, check_page, client_page, clients_page, computed, contacts, copying, core_admin, correcting, database, fields, files, gate, home_page, incoming, intake, link, log, neighbours, new_clients_link, new_clients_page, news, note_page, notes, one_person, order_page, orders, others, owners, pages, pairs, passing, portal, portal_page, possible, reading, record_page, records, replies, reply_page, reports, rules, saves, saving, search, second, section, spreadsheet, support, support_page, suspicion, testpage, testruns, updates
 from app.model import Model, ModelStopped
 from app.pages import shown, table
 from app.texts import say
@@ -84,7 +84,6 @@ class Parts:
     updates: updates.Updates  # what happened in the complaints agent and in the client portal
     portal: portal.Portal  # the files between the CRM and the client portal
     core_admin: core_admin.CoreAdmin  # what core admin reads before it approves or sends something
-    final_test: object = None  # final_test.FinalTest, which works with all of them
 
 
 def create_app(parts, clock=time.time):
@@ -1138,6 +1137,8 @@ file in the project folder. The app keeps only a scrambled form of them.</p>
         """Also one that still waits here. Without an answer of the complaints agent nobody can say "No", so the part tries again later."""
         if any(passing.unhappy(item) or passing.asks(item) and item["state"] == saving.CHECK for item in parts.intake.all() if client_id in (item["client_id"], ((item["reading"] or {}).get("client") or {}).get("client"))):
             return True
+        if not (Path(__file__).resolve().parents[2] / others.COMPLAINTS).exists():
+            return False  # this copy runs without the complaints agent
         try:
             return any(row.get("open") == "Yes" for row in found.others.neighbours[others.COMPLAINTS].ask(name="", level="open", client=client_id))
         except neighbours.NotOpen as error:
@@ -1246,18 +1247,12 @@ file in the project folder. The app keeps only a scrambled form of them.</p>
 
     @app.get("/tests", response_class=HTMLResponse)
     def tests(run: str = "", account=Depends(team_leader)):
-        return page("Tests", testpage.body(parts.test_runs, run, parts.final_test), account, "/tests")
+        return page("Tests", testpage.body(parts.test_runs, run), account, "/tests")
 
     @app.post("/tests")
     def start_a_test(part: str = Form(testruns.QUESTIONS), account=Depends(team_leader)):
         if part in (testruns.QUESTIONS, testruns.ONLY_RECORDS, testruns.PAPERS, *testruns.FILES, testruns.NOTES):
             parts.test_runs.start(part)
-        return RedirectResponse("/tests", status_code=303)
-
-    @app.post("/tests/final", response_class=HTMLResponse)
-    def start_the_final_test(account=Depends(team_leader)):
-        if problems := parts.final_test.start() if parts.final_test.there() else [say("nothing_found")]:
-            return page("Tests", "".join(pages.message(one) for one in problems) + '<p><a href="/tests">Back to the tests</a></p>\n', account, "/tests")
         return RedirectResponse("/tests", status_code=303)
 
     # What the AI did
@@ -1689,7 +1684,6 @@ def everything(folder, keys=()):
                  attention.Attention(found, saves.contacts, prepared, saves.pairs), attention.Lines(asker.model, asker.naming), orders.Orders(note_reader, data, saves), spreadsheet.Made(data),
                  passes, incoming.Incoming(line, folder / "incoming"), replies.Replies(asker, saves), record, link.Link(data, keys), looked_after, news.News(data, saves.contacts), section.Section(PORT), new_clients_link.NewClientsLink(data, saves, found, looked_after.next), updates.Updates(data), portal.Portal(data, saves, passes, note_reader, staff_list, folder), core_admin.CoreAdmin(data, saves, prepared, found.others))
     parts.replies.portal = parts.portal
-    parts.final_test = final_test.FinalTest(parts)
     return parts
 
 

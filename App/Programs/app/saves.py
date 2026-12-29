@@ -1,6 +1,6 @@
 """Every save, copy, rename and delete of a file goes through here, and so does opening a client's paper ("If the laptop or the AI model stops in the middle").
 
-Windows can refuse a file for a moment, when another program has it open. So this code tries again for up to 10 seconds. When Windows still refuses, it keeps a note for the final test, and the error goes on.
+Windows can refuse a file for a moment, when another program has it open. So this code tries again for up to 10 seconds. When Windows still refuses, it keeps a note, and the error goes on.
 Only the three errors below count. Any other error goes on at once, without a note.
 """
 import threading

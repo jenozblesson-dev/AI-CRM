@@ -1,6 +1,6 @@
 """The sets of applications and replies with their right answers. Only this file opens the tests folder.
 
-The practice set is always there. The final set lies in tests/final only for the final test, in the same shape (tests/making/pieces.py).
+The practice set is always there. The one-time set lies in tests/final only for the one-time test, in the same shape (tests/making/pieces.py).
 """
 import io
 import json
@@ -54,7 +54,7 @@ class Place:
 
     @contextmanager
     def with_its_registers(self):
-        """The final set has companies of its own. It runs as a program of its own, so no page of the app sees this."""
+        """The one-time set has companies of its own. It runs as a program of its own, so no page of the app sees this."""
         before, registers.FILE = registers.FILE, self.registers
         try:
             yield

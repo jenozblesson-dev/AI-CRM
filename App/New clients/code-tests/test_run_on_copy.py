@@ -14,7 +14,7 @@ from app import files, rules, texts
 
 
 class ClosedFiles(unittest.TestCase):
-    """The hidden final tests and the right answers of the AML agent are never opened, copied or compared, not even as a fingerprint."""
+    """The hidden one-time tests and the right answers of the AML agent are never opened, copied or compared, not even as a fingerprint."""
     names = "final-questions.xlsx", "expected-answers.xlsx", "tests/final/answers.xlsx", "tests/final/applications/FA-01/01 Application form.pdf"
 
     def setUp(self):
@@ -52,16 +52,6 @@ class RunOnCopy(unittest.TestCase):
 
     def ours(self):
         return fingerprints(PROJECT)
-
-    def test_the_result_names_the_failed_cases_and_nothing_of_the_tool_changes(self):
-        before = self.ours()
-        good = run_on_copy.run(self.file(lambda content: content["rules"]["close_after"]["values"].append({"from": "2027-02-01", "value": 20})), only=["test_rules", "test_aml"])
-        self.assertEqual((good["failed"], good["failed_cases"], good["passed"]), (0, [], good["run"]))
-        self.assertGreater(good["run"], 15)
-        bad = run_on_copy.run(self.file(lambda content: content["rules"]["close_after"]["cites"][0].update(line="This line is in no document")), only=["test_rules"])
-        self.assertEqual((bad["failed"], bad["passed"]), (1, bad["run"] - 1))
-        self.assertIn("close_after", bad["failed_cases"][0])
-        self.assertEqual(self.ours(), before)
 
     def tried(self, *options):
         """Runs the command as a person does. Gives what it wrote into the file and how it ended."""

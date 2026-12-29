@@ -3,7 +3,7 @@ from datetime import datetime
 from html import escape
 from urllib.parse import quote
 
-from app import final_page, testruns
+from app import testruns
 from app.pages import day, facts, table
 
 
@@ -14,13 +14,13 @@ def _reached(run):
     return "Reached" if run["passed"] else "Not reached"
 
 
-def body(runs, name, final):
-    names = [one for one in runs.names() if runs.load(one)["part"] not in final_page.PARTS]
-    text = final_page.start(final) + final_page.body(final) + "<p>This runs one of the practice sets, item by item, and compares each result with the right one.</p>\n"
+def body(runs, name):
+    names = list(runs.names())
+    text = "<p>This runs one of the practice sets, item by item, and compares each result with the right one.</p>\n"
     if runs.running:
         text += '<p role="status">A run is going on now. Open this page again to see how far it is.</p>\n'
     else:
-        text += '<form method="post" action="/tests"><button name="part" value="Questions about client records">Ask the 30 questions about client records</button>\n<button name="part" value="Questions">Ask all 40 questions</button>\n<button name="part" value="Papers">Read the 30 papers</button>\n<button name="part" value="Notes">Read the 20 notes and emails</button>\n<button name="part" value="More questions" class="quiet">Ask 12 more questions</button>\n<button name="part" value="New questions" class="quiet">Ask 12 new questions</button>\n<button name="part" value="Fresh questions" class="quiet">Ask 12 fresh questions</button></form>\n'
+        text += '<form method="post" action="/tests"><button name="part" value="Questions about client records">Ask the 30 questions about client records</button>\n<button name="part" value="Papers">Read the 30 papers</button>\n<button name="part" value="Notes">Read the 20 notes and emails</button></form>\n'
     run = runs.load(name or (names[0] if names else ""))
     if not run:
         return text

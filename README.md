@@ -43,7 +43,7 @@ These are practice runs with made-up data. The AI answered 28 of 30 questions co
 - **It can misread a scan or handwriting.** A person must check it.
 - **It can misunderstand a question.** It shows how it understood the question, so you can see that.
 - **It uses a small AI model,** so that it fits on a laptop. Reading one paper can take over a minute.
-- **The money laundering checks and the account opening are stand-ins in this copy.** They belong to other apps.
+- **The money laundering checks and the account opening are stand-ins in this copy.** They belong to other apps. Here the checks approve every new client, and check nothing.
 - **It is a demo on one computer.** No real email is sent, and "today" is always 4 January 2027.
 
 ## At a glance
@@ -64,9 +64,11 @@ You need Windows, Python 3.13 and [Ollama](https://ollama.com/).
 2. Get the AI model: `ollama pull gemma4:e4b`. This is a download of several gigabytes.
 3. In the folder `App/Programs`, run `python -m venv .venv` and then `.venv\Scripts\pip install -r requirements.txt`.
 4. Double-click `Start CRM.bat`. On the first start, one button creates the made-up accounts and shows their passwords once.
-5. Sign in as `service`, and ask in the box at the top: Who is still waiting for a call back?
+5. Sign in as `service`, and ask in the box at the top: Who is still waiting for a call back? The app shows how it understood the question. Press "Search" to get the answer.
 
-To add a paper, press "Add" and choose a file from `App/Programs/tests/papers`. To take on a new client, sign in as `newbusiness`, open "New clients", and use the files of one folder in `App/New clients/tests/applications`.
+**To add a paper,** press "Add" and choose a file from `App/Programs/tests/papers`.
+
+**To take on a new client,** sign in as `newbusiness`. Press "Add" and choose the files of one folder in `App/New clients/tests/applications`, starting with the application form. The app asks if the original paper came by post. Then open "New clients" to follow the application.
 
 ## Sources and licence
 

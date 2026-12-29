@@ -14,7 +14,7 @@ from test_papers import Papers, pdf
 from app import files, fixedchecks, fixedparts, main, messages, report, sets, steps, testruns
 
 ALL_RIGHT = {"checks": {number: [2, 2] for number, _, _ in fixedchecks.listed()}, "files": {"test_sign_in": [14, 14]}}
-APPLICATIONS, REPLIES = ["PA-10", "PA-12", "PA-23"], ["R02", "R04"]  # a small final set, so that nine copies take little time
+APPLICATIONS, REPLIES = ["PA-10", "PA-12", "PA-23"], ["R02", "R04"]  # a small one-time set, so that nine copies take little time
 
 
 def small_set(folder):

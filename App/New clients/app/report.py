@@ -10,7 +10,7 @@ from app.pages import day
 
 WORDS, HEADING, FACTS, TABLE = "words", "heading", "facts", "table"
 NOT_IN_VERSION_1 = "Sorting replies with the AI model: not in version 1. It got 10 and 11 of 20 in practice, and 18 were needed. A person reads every reply that has a text."
-REHEARSAL = "This is a rehearsal with practice files, to see if the program for the final test works. It is not the final test, and its numbers are not a score."
+REHEARSAL = "This is a rehearsal with practice files, to see if the program for the one-time test works. It is not the one-time test, and its numbers are not a score."
 SIGN_IN = "Staff sign in to the CRM. This part has no accounts and no passwords of its own, so this test says nothing about them."
 MARKING = ('The marking changed on 28 December 2026. When the AML team answers "Phone the AML team", the test now expects "Being checked"; before that it was "Needs New Business". '
            'The old stage "With the AML team" is read as "Being checked" too. Reason: the AML team now makes that call itself, and the stage of an application may not show that it has a question. '
@@ -65,7 +65,7 @@ def _facts(run, running):
     state = "Ended" if run["ended"] else "Still going on" if running else f"Stopped. {run['error'] or 'The app was closed.'}"
     lines = [("Date", f"{day(when.date().isoformat())}, {when:%H:%M}"), ("AI model", run["model"] + (", but a pretend one answered" if run["pretend"] else "")), ("Version of the tool", run.get("version") or "Not known"), ("Rules", run["rules_version"]), ("State", state)]
     if run.get("final"):
-        lines.insert(0, ("Rehearsal, not a score" if run.get("rehearsal") else "Final test of version 1", _verdict(run)))
+        lines.insert(0, ("Rehearsal, not a score" if run.get("rehearsal") else "One-time test of version 1", _verdict(run)))
         lines.insert(1, ("Stops", _stops(run)))
     for one in run["sets"]:
         lines += _of_one_set(one)

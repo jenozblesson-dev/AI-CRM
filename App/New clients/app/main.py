@@ -730,7 +730,7 @@ def create_app(parts):
 
     @app.post("/tests")
     def start_tests(what: str = Form("forms"), account=Depends(tester)):
-        if what in testpage.BUTTONS:  # the final test starts only from the command line
+        if what in testpage.BUTTONS:  # the one-time test starts only from the command line
             parts.runs.start(what)
         return RedirectResponse("/tests", status_code=303)
 

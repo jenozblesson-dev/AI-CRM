@@ -99,3 +99,11 @@ class StandIn:
         if self.file:
             files.make_folder(self.file.parent, files.OF_THE_AML_AGENT)
             files.save(self.file, json.dumps({"prepared": self.prepared, "passes": self.passes}), files.OF_THE_AML_AGENT)
+
+
+class SaysYes(StandIn):
+    """For this copy, which runs without the AML part: every case gets "Approved", so that a new client can go on to an open account. It checks nothing."""
+
+    def answer(self, client_id):
+        given = super().answer(client_id)
+        return Answer(APPROVED, given.pass_number, approval_number="PRACTICE") if client_id not in self.prepared else given

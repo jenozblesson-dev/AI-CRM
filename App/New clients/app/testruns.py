@@ -1,7 +1,7 @@
 """Runs the practice set on a test copy, and marks what the tool did.
 
 It also runs without the web pages: python -m app.testruns forms, or prepared, fixed or checks, or the numbers of a few items, such as PA-01 R12.
-The final test starts only there: python -m app.testruns final. It runs once, and "check-final" looks only at the form of the files. If it stopped, the same command goes on with the item that stopped. After a second stop at the same item it does not go on.
+The one-time test starts only there: python -m app.testruns final. It runs once, and "check-final" looks only at the form of the files. If it stopped, the same command goes on with the item that stopped. After a second stop at the same item it does not go on.
 A run that stopped, that read only some items or that used a pretend model never says "passed".
 """
 import hashlib
@@ -25,9 +25,9 @@ from app.sets import AFTER, APPLICATIONS, F_AFTER, F_APPLICATIONS, F_FORMS, F_PR
 PROJECT = Path(__file__).resolve().parent.parent
 CHECKS = "The fixed checks, without what waits for another tool"
 FINAL, CHECK_FINAL = "final", "check-final"
-NO_FINAL_SET = "The final set is not here. It is not part of this copy."
+NO_FINAL_SET = "The one-time set is not here. It is not part of this copy."
 CHOICES = {"forms": (FORMS, SCANS), "prepared": (PREPARED,), "fixed": (APPLICATIONS, AFTER), "checks": (CHECKS,), FINAL: (F_FORMS, F_PREPARED, F_APPLICATIONS, F_AFTER, CHECKS)}
-ITEMS = {FORMS: 26, SCANS: 6, PREPARED: 6, APPLICATIONS: 26, AFTER: 20, F_FORMS: 10, F_PREPARED: None, F_APPLICATIONS: 10, F_AFTER: 10, CHECKS: len(fixedchecks.tested_here())}  # None: as many as the final set has
+ITEMS = {FORMS: 26, SCANS: 6, PREPARED: 6, APPLICATIONS: 26, AFTER: 20, F_FORMS: 10, F_PREPARED: None, F_APPLICATIONS: 10, F_AFTER: 10, CHECKS: len(fixedchecks.tested_here())}  # None: as many as the one-time set has
 TARGETS = {FORMS: 24, F_FORMS: 9} | {name: ITEMS[name] for name in (APPLICATIONS, AFTER, F_APPLICATIONS, F_AFTER, CHECKS)}  # the scans of the CRM have no pass mark of their own, but one of their values used wrongly fails the forms
 READ_BY_THE_AI = FORMS, SCANS, F_FORMS
 TO_READ = PREPARED, F_PREPARED  # a person reads them
@@ -206,7 +206,7 @@ class TestRuns:
         return json.loads(files.read_text(self.folder / f"{name}.json", files.RESULTS)) if name in self.names() else None
 
     def final_run(self):
-        """The one final test, or None."""
+        """The one one-time test, or None."""
         return next((run for run in map(self.load, self.names()) if run.get("final")), None)
 
     def start(self, what=None):
@@ -226,21 +226,21 @@ class TestRuns:
             self._work(run)
 
     def _the_final_one(self, new):
-        """The hidden set is used once. A final test that stopped goes on where it was, with the same model and rules."""
+        """The hidden set is used once. A one-time test that stopped goes on where it was, with the same model and rules."""
         if not self.final_set.is_there:
             raise ValueError(NO_FINAL_SET)
         problems = sets.problems_of(self.final_set, ITEMS[F_APPLICATIONS], ITEMS[F_AFTER])
         if problems:
-            raise ValueError("The final set does not have the right form, so nothing was run. " + ". ".join(problems))
+            raise ValueError("The one-time set does not have the right form, so nothing was run. " + ". ".join(problems))
         if not self.rehearsal and (not new["version"] or new["version"].endswith(CHANGED)):
-            raise ValueError("The final test needs a copy of one version in the repository, without a change.")
+            raise ValueError("The one-time test needs a copy of one version in the repository, without a change.")
         begun = self.final_run()
         if begun and begun["ended"]:
-            raise ValueError(f"The final test was already run: {begun['name']}. It runs only once.")
+            raise ValueError(f"The one-time test was already run: {begun['name']}. It runs only once.")
         if begun and begun["not_finished"]:
             raise ValueError(SECOND_STOP)
         if begun and any(begun[key] != new[key] for key in ("model", "rules_version", "pretend", "version", "program")):
-            raise ValueError("The final test began with another AI model, other rules or another version of the tool. It can only go on with the same ones.")
+            raise ValueError("The one-time test began with another AI model, other rules or another version of the tool. It can only go on with the same ones.")
         return begun or new
 
     def _work(self, run):
@@ -340,7 +340,7 @@ class TestRuns:
 
 
 def _log(what, error):
-    """Where it happened. The words of the error stay out, because they can hold something from the final set."""
+    """Where it happened. The words of the error stay out, because they can hold something from the one-time set."""
     logging.error("%s: %s\n%s", what, type(error).__name__, "".join(traceback.format_tb(error.__traceback__)))
 
 
@@ -350,15 +350,15 @@ def _failed(one, why, **more):
 
 
 def command(asked, runs):
-    """From the command line. Gives what stands on the screen at the end, without a word from an item of the final set."""
+    """From the command line. Gives what stands on the screen at the end, without a word from an item of the one-time set."""
     runs.in_background, runs.only = False, [one for one in asked if one not in CHOICES] or None
     if asked == [CHECK_FINAL]:
         if not runs.final_set.is_there:
             raise ValueError(NO_FINAL_SET)
-        return "\n".join(sets.problems_of(runs.final_set, ITEMS[F_APPLICATIONS], ITEMS[F_AFTER])) or "The final set has the right form. Nothing was run."
+        return "\n".join(sets.problems_of(runs.final_set, ITEMS[F_APPLICATIONS], ITEMS[F_AFTER])) or "The one-time set has the right form. Nothing was run."
     what = asked[0] if asked and asked[0] in CHOICES else None
     if what == FINAL and len(asked) > 1:
-        raise ValueError("The final test runs with its whole set.")
+        raise ValueError("The one-time test runs with its whole set.")
     runs.start(what)
     ended = runs.final_run() if what == FINAL else runs.load(runs.names()[0])
     lines = []

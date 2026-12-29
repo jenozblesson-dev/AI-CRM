@@ -1,4 +1,4 @@
-"""The whole run and its report, with a copy of 10 practice applications and 10 practice replies in the shape of the final set."""
+"""The whole run and its report, with a copy of 10 practice applications and 10 practice replies in the shape of the one-time set."""
 import io
 import json
 import sys
@@ -64,7 +64,7 @@ class TheFinalTest(unittest.TestCase):
         self.assertEqual(text, (report.WORDS, FIRST))
         self.assertEqual([row[0] for row in waiting[2]], ["G28", "G11", "G10", "G9", "G46", "G49", "G64", "G66", "PAG-06, PAG-07", "ACC-01 to ACC-03"])
         self.assertEqual({row[2] for row in waiting[2]}, {report.Strong("Not tested yet")})
-        self.assertLess(self.words.index("were stand-ins in this test"), self.words.index("Final test of version 1"))
+        self.assertLess(self.words.index("were stand-ins in this test"), self.words.index("One-time test of version 1"))
 
     def test_a_check_that_waits_is_nowhere_a_pass(self):
         [checks] = [part[2] for part in report.parts(self.run_) if part[0] == report.TABLE and part[3] == "The fixed checks"]
@@ -74,7 +74,7 @@ class TheFinalTest(unittest.TestCase):
 
     def test_the_facts_above_the_table(self):
         facts = dict(next(part[1] for part in report.parts(self.run_) if part[0] == report.FACTS))
-        self.assertTrue(facts["Final test of version 1"].startswith("Every pass mark was reached, for this tool on its own. A person must still read"))
+        self.assertTrue(facts["One-time test of version 1"].startswith("Every pass mark was reached, for this tool on its own. A person must still read"))
         self.assertEqual({name: facts[name] for name in facts if "Must be 0" in facts[name]},
                          {"Wrong values from a scan, used without a person": "0. Must be 0"} | dict.fromkeys(fixedparts.MUST_BE_0, "0. Must be 0")
                          | {"AML information shown to someone who may not see it": "0 of the 10 fixed checks about this failed. Must be 0. The Ask box is not tested yet"})
@@ -96,7 +96,7 @@ class TheFinalTest(unittest.TestCase):
         words = " ".join(self.words.split())
         for said in ("The marking changed on 28 December 2026", '"Phone the AML team"', 'expects "Being checked"', "before that it was \"Needs New Business\"", "Reason:", "The answer sheets themselves were not changed"):
             self.assertIn(said, words)
-        self.assertLess(words.index("The marking changed"), words.index("Final test of version 1"))
+        self.assertLess(words.index("The marking changed"), words.index("One-time test of version 1"))
 
     def test_a_run_without_applications_says_nothing_about_that_marking(self):
         run = self.run_ | {"final": False, "sets": [one for one in self.run_["sets"] if one["set"] == testruns.F_FORMS], "marks": []}
@@ -122,7 +122,7 @@ class TheFinalTest(unittest.TestCase):
         run["sets"] = testruns.results(run)
         shown = report.parts(run)
         facts = dict(next(part[1] for part in shown if part[0] == report.FACTS))
-        self.assertEqual((facts["Final test of version 1"], facts[testruns.CHECKS]), ("Not passed", "69 of 70. Pass mark: 70 of 70. Not passed"))
+        self.assertEqual((facts["One-time test of version 1"], facts[testruns.CHECKS]), ("Not passed", "69 of 70. Pass mark: 70 of 70. Not passed"))
         self.assertTrue(facts["AML information shown to someone who may not see it"].startswith("1 of the 11 fixed checks"))
         rows = [row for part in shown if part[0] == report.TABLE and part[3] in ("Not tested yet", "The fixed checks") for row in part[2] if row[0] == "G9"]
         self.assertEqual([report.Strong("Fail") in row for row in rows], [True, True])
@@ -133,7 +133,7 @@ class TheFinalTest(unittest.TestCase):
         next(one for one in run["marks"] if one["set"] == testruns.F_AFTER)["broken"] = [fixedparts.ALONE]
         run["sets"] = testruns.results(run)
         facts = dict(next(part[1] for part in report.parts(run) if part[0] == report.FACTS))
-        self.assertEqual((facts["Final test of version 1"], facts[fixedparts.ALONE]), ("Not passed", "1. Must be 0"))
+        self.assertEqual((facts["One-time test of version 1"], facts[fixedparts.ALONE]), ("Not passed", "1. Must be 0"))
 
 
 class TheRehearsal(AppTest):
@@ -145,7 +145,7 @@ class TheRehearsal(AppTest):
         self.assertIn("Ended", screen)
         self.assertLess(words.index("This is a rehearsal with practice files"), words.index("were stand-ins in this test"))
         self.assertIn("Rehearsal, not a score", words)
-        self.assertNotIn("Final test of version 1", words)
+        self.assertNotIn("One-time test of version 1", words)
         self.assertEqual((runs.names(), runs.final_run(), runs.final_set), ([], None, sets.FINAL))
         self.assertNotIn("rehearsal", self.sign_in("headnewbusiness").get("/tests").text.lower())
 
@@ -162,7 +162,7 @@ class StartingARun(AppTest):
     def test_a_set_with_a_wrong_form_is_not_run_and_nothing_of_it_is_named(self):
         place = final_shape(self.new_folder())
         self.parts.runs.final_set, self.parts.runs.version = place, lambda: "abc1234"
-        self.assertEqual(testruns.command(["check-final"], self.parts.runs), "The final set has the right form. Nothing was run.")
+        self.assertEqual(testruns.command(["check-final"], self.parts.runs), "The one-time set has the right form. Nothing was run.")
         (place.folder / "replies" / "R13.eml").unlink()
         self.assertEqual(testruns.command(["check-final"], self.parts.runs), "An email is missing")
         with self.assertRaisesRegex(ValueError, "so nothing was run. An email is missing$"):
@@ -185,7 +185,7 @@ class StartingARun(AppTest):
 
     def test_no_final_set_no_final_test(self):
         self.parts.runs.final_set = sets.replace(sets.FINAL, folder=self.folder)
-        with self.assertRaisesRegex(ValueError, "The final set is not here"):
+        with self.assertRaisesRegex(ValueError, "The one-time set is not here"):
             testruns.command(["final"], self.parts.runs)
         self.assertEqual(self.parts.runs.names(), [])
 

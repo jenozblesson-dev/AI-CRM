@@ -1,9 +1,9 @@
-"""A rehearsal of the whole final test, with 10 practice applications and 10 practice replies in the shape of the final set. It is not a score.
+"""A rehearsal of the whole one-time test, with 10 practice applications and 10 practice replies in the shape of the one-time set. It is not a score.
 
     python code-tests/rehearsal.py            with the AI model of the tool. Only when no other tool uses it
     python code-tests/rehearsal.py --pretend  with a pretend model that reads every form without a mistake
 
-It uses the same program as the final test, with files and a folder for its results of its own (app-data/rehearsals). It never opens tests/final,
+It uses the same program as the one-time test, with files and a folder for its results of its own (app-data/rehearsals). It never opens tests/final,
 and the one real run stays unused.
 """
 import io
@@ -27,7 +27,7 @@ REPLIES = ["R01", "R02", "R03", "R04", "R05", "R06", "R12", "R13", "R14", "R19"]
 
 
 def final_shape(folder):
-    """The files of a final set, cut out of the practice set."""
+    """The files of a one-time set, cut out of the practice set."""
     wanted, practice = set(APPLICATIONS + REPLIES), PROJECT / "tests"
     for no in APPLICATIONS:
         files.copy_folder(practice / "applications" / no, folder / "applications" / no, files.OF_THE_SET)
