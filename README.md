@@ -2,6 +2,8 @@
 
 **A CRM for a pensions and investments company. An AI model reads papers, prepares notes and answers questions about clients, and a person confirms what isn't certain.**
 
+Part of [my portfolio](https://jenozblesson-dev.github.io/#crm) of AML and AI projects.
+
 ![The home page, with the most urgent client first](screenshots/home-page.png)
 
 > This is a personal project. The company, Fernhaven Wealth, and its staff, clients and papers are made up. The AI makes mistakes, so check what it prepares. It is not financial or legal advice.
