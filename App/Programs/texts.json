@@ -130,7 +130,7 @@
   "words": [
    {
     "from": null,
-    "text": "I could not open the complaints records, so this answer leaves them out."
+    "text": "This copy runs without the complaints agent, so complaints are not shown."
    }
   ]
  },
@@ -1048,7 +1048,7 @@
   "words": [
    {
     "from": null,
-    "text": "I could not open the AML reviews, so this answer leaves them out."
+    "text": "This copy runs without the AML reviews, so they are not shown."
    }
   ]
  },
@@ -1057,7 +1057,7 @@
   "words": [
    {
     "from": null,
-    "text": "I could not open the company documents, so this answer leaves them out."
+    "text": "This copy runs without the company assistant, so its documents are not searched."
    }
   ]
  },
