@@ -130,8 +130,8 @@ class AFileIsRefused(Copies):
         self.assertEqual({one["passed"] for one in run["sets"]}, {None})
         self.assertTrue(facts["Rehearsal, not a score"].startswith("Not finished"))
         self.assertRegex(facts["Stops"], r"^The run stopped 2 times\.\n(?s:.*)done again once, from its start\.\n(?s:.*)It was the second stop at this item, so the test ended here\.$")
-        self.assertIn("The owner decides", facts["State"])
-        with self.assertRaisesRegex(ValueError, "The owner decides"):
+        self.assertIn("it does not go on", facts["State"])
+        with self.assertRaisesRegex(ValueError, "it does not go on"):
             self.runs.start("final")
         self.assertEqual(self.done, ["PA-10", "PA-12", "PA-23", "all", "all"])
 
