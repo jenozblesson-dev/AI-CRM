@@ -1,0 +1,1694 @@
+{
+ "form_no_ni_number": {
+  "what": "Sentence on the application form",
+  "words": [
+   {
+    "from": null,
+    "text": "I do not have a National Insurance number."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_old_enough": {
+  "what": "Sentence on the application form",
+  "words": [
+   {
+    "from": null,
+    "text": "I am {isa_youngest} or over."
+   }
+  ],
+  "uses": [
+   "isa_youngest"
+  ],
+  "in_code": false
+ },
+ "form_lives_in_uk": {
+  "what": "Sentence on the application form",
+  "words": [
+   {
+    "from": null,
+    "text": "I live in the United Kingdom for tax purposes."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_within_limit": {
+  "what": "Sentence on the application form",
+  "words": [
+   {
+    "from": null,
+    "text": "I will stay within the yearly limit of {isa_year} pounds across all my ISAs."
+   }
+  ],
+  "uses": [
+   "isa_year"
+  ],
+  "in_code": false
+ },
+ "form_own_money": {
+  "what": "Sentence on the application form",
+  "words": [
+   {
+    "from": null,
+    "text": "We invest our own money."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "no_rule": {
+  "what": "A new value is still missing in rules.json",
+  "words": [
+   {
+    "from": null,
+    "text": "There is no rule yet for {when}: {what}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_type": {
+  "what": "Reason why the client cannot have the product",
+  "words": [
+   {
+    "from": null,
+    "text": "{who} cannot hold a {product} (document {document})."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_too_young": {
+  "what": "Reason why the client cannot have the product",
+  "words": [
+   {
+    "from": null,
+    "text": "{name} is {age} years old. A {product} needs an age of {limit} or more (document {document})."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_too_old": {
+  "what": "Reason why the client cannot have the product",
+  "words": [
+   {
+    "from": null,
+    "text": "{name} is {age} years old. A {product} can be opened up to the age of {limit} (document {document})."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_abroad": {
+  "what": "Reason why the client cannot have the product",
+  "words": [
+   {
+    "from": null,
+    "text": "{name} lives in {country}. A {product} needs a person who lives in the United Kingdom (document {document})."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_not_ticked": {
+  "what": "Reason why the client cannot have the product",
+  "words": [
+   {
+    "from": null,
+    "text": "{name} did not tick that they live in the United Kingdom for tax purposes. A {product} needs this (document {document})."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_crown_servant": {
+  "what": "What New Business asks before it says no to an ISA",
+  "words": [
+   {
+    "from": null,
+    "text": "A Crown servant abroad can still have one, so ask if this is the case."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_least": {
+  "what": "Reason why the client cannot have the product",
+  "words": [
+   {
+    "from": null,
+    "text": "The first payment is {amount} pounds. The smallest is {limit} pounds (document {document})."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_least_monthly": {
+  "what": "Reason why the client cannot have the product",
+  "words": [
+   {
+    "from": null,
+    "text": "The first payment is {amount} pounds a month. The smallest is {limit} pounds a month (document {document})."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "isa_most": {
+  "what": "Reason why the client cannot have the product",
+  "words": [
+   {
+    "from": null,
+    "text": "The first payment is {amount} pounds. The yearly limit is {isa_year} pounds (document {document})."
+   }
+  ],
+  "uses": [
+   "isa_year"
+  ],
+  "in_code": false
+ },
+ "pension_most": {
+  "what": "Why a person looks at a large pension payment",
+  "words": [
+   {
+    "from": null,
+    "text": "The first payment is {amount} pounds at once. With {pension_tax_relief}% tax relief, more than {limit} pounds goes above the yearly allowance of {pension_year} pounds. The client may have unused allowance from earlier years (document {document})."
+   }
+  ],
+  "uses": [
+   "pension_tax_relief",
+   "pension_year"
+  ],
+  "in_code": false
+ },
+ "paper_old": {
+  "what": "Reason why a paper is not right, as the client reads it",
+  "words": [
+   {
+    "from": null,
+    "text": "This paper is more than {proof_of_address} months old."
+   }
+  ],
+  "uses": [
+   "proof_of_address"
+  ],
+  "in_code": false
+ },
+ "paper_ran_out": {
+  "what": "Reason why a paper is not right, as the client reads it",
+  "words": [
+   {
+    "from": null,
+    "text": "This paper ran out on {day}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_other_name": {
+  "what": "Reason why a paper is not right, as the client reads it",
+  "words": [
+   {
+    "from": null,
+    "text": "This paper is in the name of {name}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_no_date": {
+  "what": "Reason why a paper is not right, as the client reads it",
+  "words": [
+   {
+    "from": null,
+    "text": "This paper shows no date."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "paper_new_copy": {
+  "what": "Reason why a paper is not right, as the client reads it",
+  "words": [
+   {
+    "from": null,
+    "text": "We need another copy of this paper."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "name_initials": {
+  "what": "Reason why a paper is not right, as the client reads it",
+  "words": [
+   {
+    "from": null,
+    "text": "Only the first letter of the first name is on the form."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_order": {
+  "what": "Reason why a paper is not right, as the client reads it",
+  "words": [
+   {
+    "from": null,
+    "text": "The form holds text that is not an answer to a question. Please send a new form with only your answers."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "form_not_ours": {
+  "what": "Reason why a paper is not right, as the client reads it",
+  "words": [
+   {
+    "from": null,
+    "text": "This file is not our application form, or it cannot be read."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M1_subject": {
+  "what": "M1, first line",
+  "words": [
+   {
+    "from": null,
+    "text": "We have your application"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M1": {
+  "what": "M1, when something is missing",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThank you for your application for the {product} of {client}. We still need this from you:\n\n{list}\n\nPlease send it to newbusiness@fernhaven.example. We can only go on when everything is here."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M1_file_waits": {
+  "what": "M1, when something is missing and a file of the client still waits for a person in the CRM",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThank you for your application for the {product} of {client}. {we_look_first}"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "we_look_first": {
+  "what": "The sentence in M1 in place of the list. A message with it asks for nothing",
+  "words": [
+   {
+    "from": null,
+    "text": "We are looking at the papers that you sent. We will write to you if we need anything else."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M1_complete": {
+  "what": "M1, when nothing is missing",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThank you for your application for the {product} of {client}. You do not need to send anything else for now. We are checking your application. We will contact you as soon as we can."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M2_subject": {
+  "what": "M2, first line",
+  "words": [
+   {
+    "from": null,
+    "text": "What we still need for your application"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M2": {
+  "what": "M2, still needed",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThank you for your application for the {product} of {client}. We still need this from you:\n\n{list}\n\nPlease send it to newbusiness@fernhaven.example. We can only go on when everything is here."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M2_came_in": {
+  "what": "M2, when something came in and is right",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThank you. This came in and is what we need:\n\n{came_in}\n\nWe still need this from you:\n\n{list}\n\nPlease send it to newbusiness@fernhaven.example. We can only go on when everything is here."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M3_subject": {
+  "what": "M3, first line",
+  "words": [
+   {
+    "from": null,
+    "text": "A reminder about your application"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M3": {
+  "what": "M3, first reminder",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nWe wrote to you on {request_day} about your application for the {product} of {client}. We still need this from you:\n\n{list}\n\nPlease send it to newbusiness@fernhaven.example. We can only go on when everything is here."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M4_subject": {
+  "what": "M4, first line",
+  "words": [
+   {
+    "from": null,
+    "text": "Your application closes on {closing_day}"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M4": {
+  "what": "M4, second reminder",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nWe wrote to you on {request_day} about your application for the {product} of {client}. We still need this from you:\n\n{list}\n\nPlease send it to newbusiness@fernhaven.example. We close your application on {closing_day} if we do not hear from you."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M5_subject": {
+  "what": "M5, first line",
+  "words": [
+   {
+    "from": null,
+    "text": "We closed your application"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M5": {
+  "what": "M5, closed",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nWe did not hear from you, so we closed your application for the {product} of {client} on {closing_day}. If you still want the account, a reply to this message is enough. We can open your application again within {keep_closed} months."
+   }
+  ],
+  "uses": [
+   "keep_closed"
+  ],
+  "in_code": false
+ },
+ "M6_subject": {
+  "what": "M6, first line",
+  "words": [
+   {
+    "from": null,
+    "text": "Welcome to Fernhaven Wealth"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M6": {
+  "what": "M6, welcome, without a charge for opening",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThe {product} of {client} is open. We will write to you separately about the first payment."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M6_charge": {
+  "what": "M6, welcome, with the charge for opening",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThe {product} of {client} is open. The charge for opening it is {company_opening} pounds. We will write to you separately about the first payment."
+   }
+  ],
+  "uses": [
+   "company_opening"
+  ],
+  "in_code": false
+ },
+ "message_ending": {
+  "what": "The last lines of each automatic message",
+  "words": [
+   {
+    "from": null,
+    "text": "New Business, Fernhaven Wealth\n\nThis message was sent automatically. To speak to a person, write to newbusiness@fernhaven.example."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_form": {
+  "what": "One line of the list in a message",
+  "words": [
+   {
+    "from": null,
+    "text": "The application form, filled in and signed"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_photo_id": {
+  "what": "One line of the list in a message",
+  "words": [
+   {
+    "from": null,
+    "text": "Photo ID of {who}: a passport, UK driving licence or national identity card that is in date"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_photo_id_child": {
+  "what": "One line of the list in a message",
+  "words": [
+   {
+    "from": null,
+    "text": "Photo ID of {who}: a passport, UK driving licence or national identity card that is in date. For a child, a birth certificate is enough"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_proof_of_address": {
+  "what": "One line of the list in a message",
+  "words": [
+   {
+    "from": null,
+    "text": "Proof of address of {who}: a bank statement, council tax bill or gas, electricity or water bill, no more than {proof_of_address} months old"
+   }
+  ],
+  "uses": [
+   "proof_of_address"
+  ],
+  "in_code": false
+ },
+ "item_paper": {
+  "what": "One line of the list in a message",
+  "words": [
+   {
+    "from": null,
+    "text": "{what} of {who}"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_detail": {
+  "what": "One line of the list in a message",
+  "words": [
+   {
+    "from": null,
+    "text": "{what} of {who}, for the application form"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_not_right": {
+  "what": "One line of the list in a message",
+  "words": [
+   {
+    "from": null,
+    "text": "{item}. We cannot use what we have now: {wrong}"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_same_file": {
+  "what": "One line of the list in M2, when the client sent the same file again",
+  "words": [
+   {
+    "from": null,
+    "text": "{item}. You sent the same file as before. It is still not right: {wrong} Please send another one."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_have_it": {
+  "what": "One line of the list in M2, when the AML team asked for a new one and the client sent the old file. It gives no reason",
+  "words": [
+   {
+    "from": null,
+    "text": "{item}. We already have this file. Please send another one."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M2_already": {
+  "what": "M2, when the client sent a file that we already have",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThank you for your email about the {product} of {client}.\n\n{already}\n\nWe still need this from you:\n\n{list}\n\nPlease send it to newbusiness@fernhaven.example. We can only go on when everything is here."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "M2_came_in_already": {
+  "what": "M2, when something came in and is right, and the client also sent a file that we already have",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\nThank you. This came in and is what we need:\n\n{came_in}\n\nAbout the other files:\n\n{already}\n\nWe still need this from you:\n\n{list}\n\nPlease send it to newbusiness@fernhaven.example. We can only go on when everything is here."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_already": {
+  "what": "One line in M2 about a file that the client sent again",
+  "words": [
+   {
+    "from": null,
+    "text": "{item}. We already have this file."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_not_usable": {
+  "what": "One line in M2 about a file that we could not use. It gives no reason",
+  "words": [
+   {
+    "from": null,
+    "text": "A file in your email of {day}. We could not use this file. Please send another one."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "file_waits_too_long": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "A file from this client has been waiting in the CRM for {file_waits} working days. Please look at it there."
+   }
+  ],
+  "uses": [
+   "file_waits"
+  ],
+  "in_code": false
+ },
+ "file_waits_first": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "A file from this client waits for a person in the CRM. Please look at it there first."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_file_waits": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "Nothing goes out until somebody has looked at a file of the client in the CRM."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "waits_not_fixed": {
+  "what": "Reason why a message waits for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "This is not one of the 6 fixed messages."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "waits_for_person": {
+  "what": "Reason why a message waits for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Something else in this application waits for a person."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "waits_no_address": {
+  "what": "Reason why a message waits for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "The CRM has no confirmed email or home address of the main contact."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "waits_other_address": {
+  "what": "Reason why a message waits for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "The form names another address for letters: {address}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "waits_unknown_paper": {
+  "what": "Reason why a message waits for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "The list holds something that the tool did not ask for by its own rules: {what}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "waits_crm": {
+  "what": "Reason why a message waits for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "The CRM shows something that this message would ignore. Ask a team leader in Customer Services before you send it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "waits_sent_before": {
+  "what": "Reason why a message waits for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "The same message was already sent for the same request."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "waits_switch": {
+  "what": "Reason why a message waits for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Automatic messages are off. Send this message with one click."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "call_client": {
+  "what": "Task for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "{what} of {who} was not right {times} times. The tool writes no more messages about it. Please call the client."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "checks_not_reached": {
+  "what": "Message for New Business, after one hour, and when somebody opens an account in that time",
+  "words": [
+   {
+    "from": null,
+    "text": "The results of the checks cannot be fetched at the moment. The cases wait, and the tool tries again every few minutes."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "crm_not_reached": {
+  "what": "Message on the page",
+  "words": [
+   {
+    "from": null,
+    "text": "The CRM cannot be reached. Nothing is sent or opened until it is back."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "lost_in_the_crm": {
+  "what": "Message on the page",
+  "words": [
+   {
+    "from": null,
+    "text": "The CRM doesn't know this client any more: {clients}. Nothing is sent or opened for it. This can happen after an older copy of the CRM's data was put back."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_after_closing": {
+  "what": "Task for the Head of New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "The client wrote on {day}. We closed the application on {closed}, because of: {because}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "originals_send_back": {
+  "what": "Task for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Send back: {papers}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "originals_check": {
+  "what": "Task for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Check if we hold an original: {papers}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "item_source_of_wealth": {
+  "what": "One line of the list in a message",
+  "words": [
+   {
+    "from": null,
+    "text": "Source of wealth evidence of {who}: payslips, a tax return, a sale contract, a will, company accounts or bank statements"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "for_the_crm": {
+  "what": "What the CRM and Customer Services see of a message",
+  "words": [
+   {
+    "from": null,
+    "text": "We wrote about the application. Ask New Business."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "being_checked": {
+  "what": "Message on the page",
+  "words": [
+   {
+    "from": null,
+    "text": "Being checked since {day}. We go on when the checks are done."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "check_papers": {
+  "what": "Opening check",
+  "words": [
+   {
+    "from": null,
+    "text": "Opening check {place}: this is not there or not in date today: {what}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "check_product": {
+  "what": "Opening check",
+  "words": [
+   {
+    "from": null,
+    "text": "Opening check {place}: the product rules are not true today. {what}"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "check_waits": {
+  "what": "Opening check",
+  "words": [
+   {
+    "from": null,
+    "text": "Opening check {place}: something in this application still waits for a person."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "check_crm": {
+  "what": "Opening check",
+  "words": [
+   {
+    "from": null,
+    "text": "Opening check {place}: in the CRM this client is not \"Not open yet\" and confirmed. The status there is: {status}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "check_second_record": {
+  "what": "Opening check",
+  "words": [
+   {
+    "from": null,
+    "text": "Opening check {place}: the CRM shows a possible second record of this client. Someone must decide there first."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "check_switch": {
+  "what": "Opening check",
+  "words": [
+   {
+    "from": null,
+    "text": "Automatic opening is off. Open this account with one click."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "set_back": {
+  "what": "Task for the Head of New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "{who} set this account back to \"Not open yet\": {reason}"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "document_changed": {
+  "what": "Message on the page",
+  "words": [
+   {
+    "from": null,
+    "text": "Rules need checking: document {number} is now version {version}. Nothing is sent or opened until then."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "document_missing": {
+  "what": "Message on the page",
+  "words": [
+   {
+    "from": null,
+    "text": "Rules need checking: document {number} was not found. Nothing is sent or opened until then."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_question": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The client asked something on {day}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_best": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The client asked on {day} which product or option is best. We do not give personal advice."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_change": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The client gave a new detail on {day}. It is not used before a person confirms it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "draft_names_our_review": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "This draft names our review. Please use other words, such as 'when we check your papers'."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_no_new_detail": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "No new detail was found. Please read the email."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_stop": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The client wrote on {day} that they do not want to go on."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_sign": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "This email of {day} may be a complaint, or a sign that the client needs support or is in danger. It is handled in the CRM. No automatic message goes out until you say \"Go on\"."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_not_clear": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The email of {day} was marked as \"Not clear\". Please find out what the client wants."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_to_read": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The client wrote on {day}. Please read it and tick what it is about."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "reply_order": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The email of {day} tells the AI what to do. The tool did not follow it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "call_before_closing": {
+  "what": "Call to the AML team before the Head of New Business closes a question",
+  "words": [
+   {
+    "from": null,
+    "text": "Before you close this question, phone the AML team on extension {mlro_extension}. This is the same for every question of this kind."
+   }
+  ],
+  "uses": [
+   "mlro_extension"
+  ],
+  "in_code": false
+ },
+ "suspicion": {
+  "what": "Message about a suspicion",
+  "words": [
+   {
+    "from": null,
+    "text": "Do not write this here, and do not tell the client. Phone the Money Laundering Reporting Officer today on extension {mlro_extension}."
+   }
+  ],
+  "uses": [
+   "mlro_extension"
+  ],
+  "in_code": false
+ },
+ "holidays_end": {
+  "what": "Line under Needs you, only for the Head of New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "The list of bank holidays ends on {day}. Please ask the Payments Manager for the next year. It must be added here too."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "never_shown_here": {
+  "what": "Message on the page Record, the same for every application",
+  "words": [
+   {
+    "from": null,
+    "text": "Some kinds of steps are never shown here, for any application. Ask the MLRO."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "before_a_copy": {
+  "what": "Message on the page, only for the Data Protection Officer, the same for every application",
+  "words": [
+   {
+    "from": null,
+    "text": "Before you give out a copy of this data, ask the MLRO on extension {mlro_extension}."
+   }
+  ],
+  "uses": [
+   "mlro_extension"
+  ],
+  "in_code": false
+ },
+ "answer_subject": {
+  "what": "Prepared answer",
+  "words": [
+   {
+    "from": null,
+    "text": "Your question about your application"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "answer_frame": {
+  "what": "Prepared answer",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {name},\n\n{answer}\n\nNew Business, Fernhaven Wealth"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "answer_no_advice": {
+  "what": "Prepared answer",
+  "words": [
+   {
+    "from": null,
+    "text": "We do not give personal advice, so we cannot say which product or option suits you. The three options are {options}. The value of each one can go down as well as up, and you may get back less than you pay in."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "answer_while_checked": {
+  "what": "Prepared answer",
+  "words": [
+   {
+    "from": null,
+    "text": "We are checking your application. We will contact you as soon as we can."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "difference_subject": {
+  "what": "Prepared question",
+  "words": [
+   {
+    "from": null,
+    "text": "A question about your application"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "ask_which_is_right": {
+  "what": "Prepared question",
+  "words": [
+   {
+    "from": null,
+    "text": "Thank you for your papers. We found a difference:\n\n{what}\n\nWhich one is right? Please tell us by answering this message."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_subject": {
+  "what": "Prepared explanation",
+  "words": [
+   {
+    "from": null,
+    "text": "About your application"
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "product_not_possible": {
+  "what": "Prepared explanation",
+  "words": [
+   {
+    "from": null,
+    "text": "Thank you for your application for the {product} of {client}. We cannot open it like this:\n\n{reasons}\n\nYou can choose:\n\n{choices}\n\nWe do not give personal advice, so we cannot say which choice suits you. Please tell us what you would like to do."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_least": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose a first payment of {limit} pounds or more."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_least_monthly": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose a first payment of {limit} pounds a month or more."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_most": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose a first payment of {limit} pounds or less."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_allowance": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose a first payment of {limit} pounds or less, or tell us about unused allowance from earlier years."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_later": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Apply again from the age of {limit}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_crown_servant": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Tell us if you are a Crown servant who works abroad, or the husband, wife or civil partner of one."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_new_form": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Send us a new form with this box ticked, if it is true."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_other_products": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Ask us for the form for another product. We also have the {products}. Each one has its own rules."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "choice_stop": {
+  "what": "Choice for the client",
+  "words": [
+   {
+    "from": null,
+    "text": "Stop this application."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "closed_by_a_person": {
+  "what": "Why a message waits",
+  "words": [
+   {
+    "from": null,
+    "text": "New Business closed the application."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "nothing_happened": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "Nothing has happened for {look_again} days."
+   }
+  ],
+  "uses": [
+   "look_again"
+  ],
+  "in_code": false
+ },
+ "look_again_button": {
+  "what": "Button for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Look again in {look_again} days"
+   }
+  ],
+  "uses": [
+   "look_again"
+  ],
+  "in_code": false
+ },
+ "ai_stopped": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The AI is not running. New forms, prepared answers and new details wait. Reminders, closing and opening go on, because they need no AI."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_not_read": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The application form of {client} is here. The tool reads it next."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_not_read_ai": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The application form of {client} is here, but the AI is not running, so it is not read yet. It is read when the AI is back, or you can fill it in by hand."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_new": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The tool is looking at what {client} sent."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_waits_for_client": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "Waiting for {client} to send {what}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_waits_for_answer": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "Waiting for {client} to answer our message of {day}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_first_message": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "We tell the client next."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_message_waits": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "A message to the client waits for a click by New Business."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_reminder": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The next reminder goes out on {day}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_reminder_by_hand": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The next reminder is due on {day}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_closes": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "Without an answer, the application closes on {day}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_nothing_goes_out": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "Nothing more goes out by itself."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_new_business": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "New Business looks at this first: {what}. Nothing goes out to {client} until then."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_new_business_others": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "New Business looks at something first. Nothing goes out to {client} until then."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_approved": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The checks of {client} are done."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_last_checks": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The last checks before the opening come next."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_open": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The account has been open since {day}. Nothing more is needed."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_closed": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "Closed on {day}: {because}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_can_come_back": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "When {client} writes to us by {until}, the Head of New Business can open it again."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_stays_closed": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "Nothing more happens."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "due_today": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "Due today. Every paper has been here since {day}."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "due_late": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "Late since {day}. Every paper is here, but the account is not open."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "fill_in_by_hand": {
+  "what": "What New Business sees",
+  "words": [
+   {
+    "from": null,
+    "text": "The application form is not read yet. You can fill it in by hand."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "only_the_fixed_answer": {
+  "what": "Message on the page, only for an adviser in New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "At this step, only the fixed answer can go out. If the client needs more, ask the Head of New Business."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "phone_before_you_write": {
+  "what": "Message on the page, only for the Head of New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Phone the AML team on extension {mlro_extension} before you write."
+   }
+  ],
+  "uses": [
+   "mlro_extension"
+  ],
+  "in_code": false
+ },
+ "tax_year_ends": {
+  "what": "Line under Needs you, only for the Head of New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "The yearly limits end on {day}. Please ask the Payments Manager for the new ones. They must be added here too."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_in_progress": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The application of {client} is in progress. New Business can answer questions about it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "status_ended": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The application of {client} is closed. New Business can answer questions about it."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "account_not_made": {
+  "what": "The sentence at the top of an application",
+  "words": [
+   {
+    "from": null,
+    "text": "The account could not be made yet. We try again."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "account_stays": {
+  "what": "Message for New Business, after one hour, and when somebody opens an account in that time",
+  "words": [
+   {
+    "from": null,
+    "text": "The account cannot be set back, because money has already arrived. Ask the Payments Manager."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ },
+ "account_not_reached": {
+  "what": "Message for New Business, after one hour, and when somebody opens an account in that time",
+  "words": [
+   {
+    "from": null,
+    "text": "The policy admin system cannot be reached at the moment, so nothing was changed. Please try again in a few minutes."
+   }
+  ],
+  "uses": [],
+  "in_code": false
+ }
+}

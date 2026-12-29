@@ -1,0 +1,34 @@
+{
+  "about": "The AI model of the CRM, in Ollama. The owner fixed gemma4:e4b for all tools on 26 December 2026. The name stands only here. second_reader reads scans a second time: rapidocr or tesseract. other_tools says where the Ask box finds the other tools: the folder with the code, the folder with its own data, and its Python when that is not in .venv. new_clients says the same for the part behind the section New clients, with its port. updates says where the CRM asks the complaints agent, the client portal and core admin what happened. portal is the inbox of the client portal's file maker, where the CRM writes its files, such as ../Client portal/app-data/inbox. Empty: nothing is written.",
+  "model": "gemma4:e4b",
+  "address": "http://127.0.0.1:11434",
+  "second_reader": "rapidocr",
+  "other_tools": {
+    "complaints": {
+      "code": "../Complaints agent",
+      "data": "../Complaints agent/app-data",
+      "python": ""
+    },
+    "aml": {
+      "code": "../AML agent",
+      "data": "../AML agent/app-data",
+      "python": ""
+    },
+    "documents": {
+      "code": "../Company assistant",
+      "data": "../Company assistant/data",
+      "python": ""
+    }
+  },
+  "new_clients": {
+    "code": "../New clients",
+    "python": "",
+    "port": 8014
+  },
+  "updates": {
+    "complaints": "http://127.0.0.1:8002",
+    "portal": "http://127.0.0.1:8009",
+    "core_admin": "http://127.0.0.1:8005"
+  },
+  "portal": ""
+}

@@ -1,0 +1,1994 @@
+{
+ "parts": [
+  {
+   "key": "applications",
+   "name": "Application",
+   "words": [
+    "applications",
+    "onboarding",
+    "new clients"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "Which client has application AP-0001?"
+    },
+    {
+     "key": "client_id",
+     "name": "Client ID",
+     "words": [
+      "client number"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "What is the application number of FW1016?"
+    },
+    {
+     "key": "stage",
+     "name": "Stage",
+     "words": [
+      "how far",
+      "where is it",
+      "status of the application"
+     ],
+     "kind": "choice",
+     "group": "K",
+     "question": "Which applications are waiting for the client?",
+     "choices": [
+      "New",
+      "Waiting for the client",
+      "Needs New Business",
+      "Being checked",
+      "Ready to open",
+      "Open",
+      "Closed"
+     ]
+    },
+    {
+     "key": "received_on",
+     "name": "Date received",
+     "words": [
+      "applied on",
+      "came in"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "When did Rowan Ackerley apply?"
+    },
+    {
+     "key": "complete_on",
+     "name": "Date complete",
+     "words": [
+      "everything was there"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "When was the application of Tamsin Orchardleigh complete?"
+    },
+    {
+     "key": "due_on",
+     "name": "Date due",
+     "words": [
+      "must be open by",
+      "deadline"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "Which applications must be open by 11 January 2027?"
+    },
+    {
+     "key": "passed_on",
+     "name": "Date the checks started",
+     "words": [
+      "checks started",
+      "being checked since"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "Since when is the application of Halvard Stokkerud being checked?"
+    },
+    {
+     "key": "opened_on",
+     "name": "Date opened",
+     "words": [
+      "account opened"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "How many accounts did we open this week?"
+    },
+    {
+     "key": "closed_on",
+     "name": "Date closed",
+     "words": [
+      "application closed"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "Which applications were closed in February 2027?"
+    },
+    {
+     "key": "closed_because",
+     "name": "Reason for closing",
+     "words": [
+      "why closed"
+     ],
+     "kind": "choice",
+     "group": "K",
+     "question": "Which applications were closed because the client did not reply?",
+     "choices": [
+      "No reply",
+      "Client stopped",
+      "Did not go ahead"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "needed_papers",
+   "name": "Needed paper",
+   "words": [
+    "missing papers",
+    "what we wait for",
+    "what we need"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "Which papers does application AP-0001 need?"
+    },
+    {
+     "key": "person_id",
+     "name": "Person ID",
+     "words": [
+      "whose paper"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "What do we still need from FW1016-1?"
+    },
+    {
+     "key": "type",
+     "name": "Type of needed paper",
+     "words": [
+      "paper",
+      "document",
+      "what is missing"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "Which paper do clients forget most?"
+    },
+    {
+     "key": "state",
+     "name": "State of the needed paper",
+     "words": [
+      "missing",
+      "not right"
+     ],
+     "kind": "choice",
+     "group": "K",
+     "question": "Which papers did we receive that were not right?",
+     "choices": [
+      "Needed",
+      "Received",
+      "Not right",
+      "Right"
+     ]
+    },
+    {
+     "key": "wrong",
+     "name": "What is wrong with the paper",
+     "words": [
+      "problem",
+      "why not right"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "Which clients sent a proof of address that was too old?"
+    },
+    {
+     "key": "asked_on",
+     "name": "Date asked",
+     "words": [
+      "asked for",
+      "last request"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "Which clients are we waiting for since last week?"
+    },
+    {
+     "key": "received_on",
+     "name": "Date the paper was received",
+     "words": [
+      "sent it",
+      "came in"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "When did Philippa Dunnock send the new passport?"
+    },
+    {
+     "key": "paper_id",
+     "name": "File of the needed paper",
+     "words": [
+      "which file"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "Which file is the proof of address of Ravi Kesteven?"
+    },
+    {
+     "key": "wrong_times",
+     "name": "Times that the paper was not right",
+     "words": [
+      "how often wrong"
+     ],
+     "kind": "number",
+     "group": "K",
+     "question": "Which clients sent a wrong paper more than once?"
+    },
+    {
+     "key": "came_again",
+     "name": "Times that a file came again",
+     "words": [
+      "same file again"
+     ],
+     "kind": "number",
+     "group": "K",
+     "question": "Which clients sent us a file that we had already?"
+    },
+    {
+     "key": "told_on",
+     "name": "Date the client was told",
+     "words": [
+      "we wrote about it"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "When did we tell Philippa Dunnock about the passport?"
+    },
+    {
+     "key": "ask_on_portal",
+     "name": "Ask the client on the portal",
+     "words": [
+      "on the portal",
+      "portal"
+     ],
+     "kind": "choice",
+     "group": "AJ",
+     "question": "Which papers does the portal not ask the client for?",
+     "choices": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "key": "asked_by",
+     "name": "Who asked for the paper",
+     "words": [
+      "asked by"
+     ],
+     "kind": "choice",
+     "group": "AJ",
+     "question": "Which papers were asked for after the checks?",
+     "choices": [
+      "The tool",
+      "The checks"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "form_details",
+   "name": "Application details",
+   "words": [
+    "application form",
+    "form"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "What is on the form of application AP-0001?"
+    },
+    {
+     "key": "paper_id",
+     "name": "Form that was read",
+     "words": [
+      "which form"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "Which file is the application form of AP-0002?"
+    },
+    {
+     "key": "first_kind",
+     "name": "Kind of first payment",
+     "words": [
+      "monthly or single",
+      "transfer"
+     ],
+     "kind": "choice",
+     "group": "L",
+     "question": "Which new clients want to pay monthly?",
+     "choices": [
+      "Single payment",
+      "Monthly payment",
+      "Transfer from another provider"
+     ]
+    },
+    {
+     "key": "first_amount",
+     "name": "First payment",
+     "words": [
+      "first amount",
+      "starts with"
+     ],
+     "kind": "money",
+     "group": "L",
+     "question": "Which new clients start with more than 50,000 pounds?"
+    },
+    {
+     "key": "option",
+     "name": "Investment option",
+     "words": [
+      "fund",
+      "Steady, Balanced or Growth"
+     ],
+     "kind": "choice",
+     "group": "L",
+     "question": "How many new clients chose Growth?",
+     "choices": [
+      "Steady",
+      "Balanced",
+      "Growth"
+     ]
+    },
+    {
+     "key": "signed_by",
+     "name": "Signed by",
+     "words": [
+      "signature",
+      "signed"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "Which application forms are not signed?"
+    },
+    {
+     "key": "signed_on",
+     "name": "Date signed",
+     "words": [
+      "signed on"
+     ],
+     "kind": "date",
+     "group": "L",
+     "question": "When did Hugo Lindqvist-Barr sign the form?"
+    },
+    {
+     "key": "tax_year",
+     "name": "Tax year",
+     "words": [
+      "ISA year"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "Which ISA applications are for the tax year 2026 to 2027?"
+    },
+    {
+     "key": "old_enough",
+     "name": "Old enough for an ISA",
+     "words": [
+      "adult"
+     ],
+     "kind": "choice",
+     "group": "L",
+     "question": "Who did not tick the sentence about their age?",
+     "choices": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "key": "lives_in_uk",
+     "name": "Lives in the UK",
+     "words": [
+      "UK for tax"
+     ],
+     "kind": "choice",
+     "group": "L",
+     "question": "Who did not confirm that they live in the UK?",
+     "choices": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "key": "within_limit",
+     "name": "Will stay within the yearly limit",
+     "words": [
+      "ISA limit"
+     ],
+     "kind": "choice",
+     "group": "L",
+     "question": "Who did not confirm the yearly ISA limit?",
+     "choices": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "key": "no_ni_number",
+     "name": "Has no National Insurance number",
+     "words": [
+      "without a National Insurance number"
+     ],
+     "kind": "choice",
+     "group": "L",
+     "question": "Which new clients say that they have no National Insurance number?",
+     "choices": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "key": "own_money",
+     "name": "Invests its own money",
+     "words": [
+      "regulated firm, own money"
+     ],
+     "kind": "choice",
+     "group": "L",
+     "question": "Which firms invest their own money?",
+     "choices": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "key": "letters_to",
+     "name": "Address for letters",
+     "words": [
+      "letter address"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "Which new clients want letters at another address?"
+    },
+    {
+     "key": "ni_number",
+     "name": "National Insurance number",
+     "words": [
+      "NI number",
+      "NINO"
+     ],
+     "kind": "text",
+     "group": "M",
+     "question": "What is the National Insurance number of Tamsin Orchardleigh?"
+    },
+    {
+     "key": "read_seconds",
+     "name": "Seconds to read the form",
+     "words": [
+      "how long",
+      "reading time"
+     ],
+     "kind": "number",
+     "group": "P",
+     "question": "How many seconds did it take to read the form of AP-0002?"
+    },
+    {
+     "key": "ni_by_model",
+     "name": "National Insurance number, as the AI model read it",
+     "words": [
+      "while a person must choose"
+     ],
+     "kind": "text",
+     "group": "M",
+     "question": "For which application must a person still choose the National Insurance number?"
+    },
+    {
+     "key": "ni_by_second",
+     "name": "National Insurance number, as the second tool read it",
+     "words": [
+      "second reading"
+     ],
+     "kind": "text",
+     "group": "M",
+     "question": "What did the second tool read as the National Insurance number, while a person must still choose?"
+    }
+   ]
+  },
+  {
+   "key": "look_ups",
+   "name": "Register look-up",
+   "words": [
+    "company register",
+    "regulator register",
+    "register check"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "What did the register show for application AP-0005?"
+    },
+    {
+     "key": "looked_up",
+     "name": "Company or firm",
+     "words": [
+      "company looked up"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Did we look up Greyfold Pumps Ltd?"
+    },
+    {
+     "key": "register",
+     "name": "Register",
+     "words": [
+      "which register"
+     ],
+     "kind": "choice",
+     "group": "N",
+     "question": "Which firms did we look up in the regulator's register?",
+     "choices": [
+      "Company register",
+      "Regulator register"
+     ]
+    },
+    {
+     "key": "register_status",
+     "name": "Status on the register",
+     "words": [
+      "active",
+      "closed"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which company is closed on the register?"
+    },
+    {
+     "key": "owners_shown",
+     "name": "Owners on the register",
+     "words": [
+      "who owns it"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which owners does the register show for Lathbury Print Works Ltd?"
+    },
+    {
+     "key": "looked_up_on",
+     "name": "Date of the look-up",
+     "words": [
+      "checked on"
+     ],
+     "kind": "date",
+     "group": "N",
+     "question": "When did we look up Greyfold Pumps Ltd?"
+    }
+   ]
+  },
+  {
+   "key": "findings",
+   "name": "Finding",
+   "words": [
+    "unusual",
+    "to check",
+    "difference"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "What looks unusual in application AP-0021?"
+    },
+    {
+     "key": "finding_id",
+     "name": "Finding number",
+     "words": [],
+     "kind": "text",
+     "group": "N",
+     "question": "What is finding 1?"
+    },
+    {
+     "key": "about",
+     "name": "Paper or person",
+     "words": [
+      "which paper"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Is there a finding about a passport?"
+    },
+    {
+     "key": "finding_code",
+     "name": "Rule that found it",
+     "words": [
+      "which rule"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which findings came from the rule about age?"
+    },
+    {
+     "key": "finding_kind",
+     "name": "Kind of finding",
+     "words": [
+      "type of finding"
+     ],
+     "kind": "choice",
+     "group": "N",
+     "question": "How many forms gave an order to the AI?",
+     "choices": [
+      "Value on the form",
+      "Order to the AI",
+      "Not our form",
+      "Main contact",
+      "Product rule",
+      "Who owns the money",
+      "Unusual paper",
+      "Two papers differ",
+      "Call the client",
+      "Reply after closing",
+      "Original papers",
+      "Opening check",
+      "Account set back",
+      "Question of the client",
+      "Change by the client",
+      "The client wants to stop",
+      "Will not say where the money comes from",
+      "Complaint, support or danger",
+      "Reply is not clear",
+      "Reply to read"
+     ]
+    },
+    {
+     "key": "paper_id",
+     "name": "File of the finding",
+     "words": [
+      "which file"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which file has an unusual sign?"
+    },
+    {
+     "key": "form_field",
+     "name": "Part of the form",
+     "words": [
+      "which part of the form"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which part of the form was read in two ways most often?"
+    },
+    {
+     "key": "sentences",
+     "name": "Sentences for the AI",
+     "words": [
+      "order to the AI"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which sentence on a form told the AI what to do?"
+    },
+    {
+     "key": "by_model",
+     "name": "Read by the AI model",
+     "words": [
+      "what the AI read"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "What did the AI model read as the first payment of AP-0002, before a person looked?"
+    },
+    {
+     "key": "by_second",
+     "name": "Read by the second tool",
+     "words": [
+      "what the second tool read"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "What did the second tool read as the first payment of AP-0002, before a person looked?"
+    },
+    {
+     "key": "what",
+     "name": "What looks unusual",
+     "words": [
+      "unusual",
+      "why it needs a person"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which papers were changed after they were made?"
+    },
+    {
+     "key": "decided_by",
+     "name": "Who looked at it",
+     "words": [
+      "checked by"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which findings did Gethin Rowe look at?"
+    },
+    {
+     "key": "decided_on",
+     "name": "Date it was looked at",
+     "words": [
+      "checked on"
+     ],
+     "kind": "date",
+     "group": "N",
+     "question": "Which findings were looked at today?"
+    },
+    {
+     "key": "decision",
+     "name": "What the person decided",
+     "words": [
+      "result"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which unusual papers were found to be fine?"
+    },
+    {
+     "key": "change_of",
+     "name": "Whose detail the client changes",
+     "words": [
+      "whose detail"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "Whose address changed in the reply of AP-0012?"
+    },
+    {
+     "key": "draft",
+     "name": "Prepared message",
+     "words": [
+      "draft"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "What did the tool prepare as an answer to AP-0013?"
+    },
+    {
+     "key": "draft_from",
+     "name": "Where the prepared message comes from",
+     "words": [
+      "source of the answer"
+     ],
+     "kind": "text",
+     "group": "N",
+     "question": "Which document does the prepared answer to AP-0013 come from?"
+    },
+    {
+     "key": "draft_state",
+     "name": "What became of the prepared message",
+     "words": [
+      "sent or not"
+     ],
+     "kind": "choice",
+     "group": "N",
+     "question": "Which prepared explanations were not sent?",
+     "choices": [
+      "Sent",
+      "Not sent"
+     ]
+    },
+    {
+     "key": "draft_on",
+     "name": "Date the prepared message was sent or dropped",
+     "words": [
+      "explained on"
+     ],
+     "kind": "date",
+     "group": "N",
+     "question": "When did we explain to the client of AP-0016 why the product is not possible?"
+    }
+   ]
+  },
+  {
+   "key": "messages",
+   "name": "Message to the applicant",
+   "words": [
+    "message",
+    "reminder",
+    "request",
+    "outbox"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "O",
+     "question": "Which messages did we send for application AP-0001?"
+    },
+    {
+     "key": "message_id",
+     "name": "Message number",
+     "words": [],
+     "kind": "text",
+     "group": "O",
+     "question": "What does message 1 say?"
+    },
+    {
+     "key": "kind",
+     "name": "Kind of message",
+     "words": [
+      "reminder",
+      "welcome"
+     ],
+     "kind": "choice",
+     "group": "O",
+     "question": "Which clients got a second reminder?",
+     "choices": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6",
+      "Written by a person"
+     ]
+    },
+    {
+     "key": "sent_on",
+     "name": "Date sent",
+     "words": [
+      "sent on"
+     ],
+     "kind": "date",
+     "group": "O",
+     "question": "Which messages went out on 4 January 2027?"
+    },
+    {
+     "key": "sent_how",
+     "name": "Way it was sent",
+     "words": [
+      "email or letter"
+     ],
+     "kind": "choice",
+     "group": "O",
+     "question": "How many messages went out as a letter?",
+     "choices": [
+      "Email",
+      "Letter",
+      "Letter in large print"
+     ]
+    },
+    {
+     "key": "sent_to",
+     "name": "Sent to",
+     "words": [
+      "address",
+      "email"
+     ],
+     "kind": "text",
+     "group": "O",
+     "question": "What did we send to rowan.ackerley@mail.example?"
+    },
+    {
+     "key": "words",
+     "name": "Words of the message",
+     "words": [
+      "text"
+     ],
+     "kind": "text",
+     "group": "O",
+     "question": "Which messages ask for a trust deed?"
+    },
+    {
+     "key": "sent_by",
+     "name": "Sent by",
+     "words": [
+      "who sent it"
+     ],
+     "kind": "text",
+     "group": "O",
+     "question": "Which messages did a person send?"
+    },
+    {
+     "key": "message_state",
+     "name": "State of the message",
+     "words": [
+      "waits for a person",
+      "waiting to be sent"
+     ],
+     "kind": "choice",
+     "group": "O",
+     "question": "Which messages wait for a click?",
+     "choices": [
+      "Waits for a person",
+      "Sent",
+      "Not sent"
+     ]
+    },
+    {
+     "key": "waits_because",
+     "name": "Why the message waits",
+     "words": [
+      "why not sent"
+     ],
+     "kind": "text",
+     "group": "O",
+     "question": "Why did the message to this client not go out?"
+    }
+   ]
+  },
+  {
+   "key": "replies",
+   "name": "Reply from the applicant",
+   "words": [
+    "reply",
+    "answer from the client"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "O",
+     "question": "What did the client of application AP-0009 reply?"
+    },
+    {
+     "key": "reply_id",
+     "name": "Reply number",
+     "words": [],
+     "kind": "text",
+     "group": "O",
+     "question": "What was reply 1?"
+    },
+    {
+     "key": "replied_on",
+     "name": "Date of the reply",
+     "words": [
+      "wrote on"
+     ],
+     "kind": "date",
+     "group": "O",
+     "question": "Who replied this week?"
+    },
+    {
+     "key": "reply_kind",
+     "name": "Kind of reply",
+     "words": [
+      "what the client wants"
+     ],
+     "kind": "choice",
+     "group": "O",
+     "question": "Which applicants asked a question?",
+     "choices": [
+      "Papers",
+      "A question",
+      "Asks which product or option is best",
+      "Changes something",
+      "Wants to stop",
+      "Will not say where the money comes from",
+      "A complaint, a sign that the client needs support, or danger",
+      "Not clear"
+     ]
+    },
+    {
+     "key": "done_with_it",
+     "name": "What the tool did with the reply",
+     "words": [
+      "what happened"
+     ],
+     "kind": "text",
+     "group": "O",
+     "question": "Which replies wait for New Business?"
+    }
+   ]
+  },
+  {
+   "key": "hand_overs",
+   "name": "Start of the checks",
+   "words": [
+    "checks started",
+    "sent for checks"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "AJ",
+     "question": "How often did the checks of application AP-0001 start?"
+    },
+    {
+     "key": "handed_on",
+     "name": "Date the checks started",
+     "words": [
+      "started on"
+     ],
+     "kind": "date",
+     "group": "AJ",
+     "question": "Which checks started today?"
+    },
+    {
+     "key": "handed_papers",
+     "name": "Papers that are checked",
+     "words": [
+      "papers in the checks"
+     ],
+     "kind": "text",
+     "group": "AJ",
+     "question": "Which papers are in the checks of AP-0001?"
+    },
+    {
+     "key": "handed_data",
+     "name": "Mark of the details that are checked",
+     "words": [
+      "mark of the details"
+     ],
+     "kind": "text",
+     "group": "AJ",
+     "question": "Did the details of AP-0001 change since the checks started?"
+    }
+   ]
+  },
+  {
+   "key": "aml_answers",
+   "name": "Result of the checks",
+   "words": [
+    "result",
+    "approval"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "AJ",
+     "question": "Is there a result of the checks for application AP-0001?"
+    },
+    {
+     "key": "aml_answer",
+     "name": "Result",
+     "words": [
+      "approved"
+     ],
+     "kind": "choice",
+     "group": "AJ",
+     "question": "Which applications were approved?",
+     "choices": [
+      "More papers needed",
+      "Approved"
+     ]
+    },
+    {
+     "key": "answered_on",
+     "name": "Date of the result",
+     "words": [
+      "result came on"
+     ],
+     "kind": "date",
+     "group": "AJ",
+     "question": "Which results came today?"
+    },
+    {
+     "key": "approval_number",
+     "name": "Approval number",
+     "words": [
+      "approval"
+     ],
+     "kind": "text",
+     "group": "AJ",
+     "question": "Which application has the approval number TEST-01?"
+    }
+   ]
+  },
+  {
+   "key": "ready_for_core_admin",
+   "name": "Opened account for the core admin system",
+   "words": [
+    "ready for core admin",
+    "opened account"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "Is application AP-0001 on the list for the core admin system?"
+    },
+    {
+     "key": "client_id",
+     "name": "Client ID",
+     "words": [
+      "client number"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "Which clients are on the list for the core admin system?"
+    },
+    {
+     "key": "product",
+     "name": "Product",
+     "words": [
+      "account type"
+     ],
+     "kind": "text",
+     "group": "K",
+     "question": "How many ISAs are on the list for the core admin system?"
+    },
+    {
+     "key": "opened_on",
+     "name": "Date opened",
+     "words": [
+      "account opened"
+     ],
+     "kind": "date",
+     "group": "K",
+     "question": "Which accounts on the list for the core admin system were opened today?"
+    },
+    {
+     "key": "first_kind",
+     "name": "Kind of first payment",
+     "words": [
+      "single or monthly"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "Which opened accounts wait for a monthly payment?"
+    },
+    {
+     "key": "first_amount",
+     "name": "First payment",
+     "words": [
+      "first amount"
+     ],
+     "kind": "money",
+     "group": "L",
+     "question": "How much first money do we expect for the opened accounts?"
+    },
+    {
+     "key": "option",
+     "name": "Investment option",
+     "words": [
+      "fund"
+     ],
+     "kind": "text",
+     "group": "L",
+     "question": "Which opened accounts chose Growth?"
+    },
+    {
+     "key": "transfer_wanted",
+     "name": "Transfer wanted",
+     "words": [
+      "transfer"
+     ],
+     "kind": "choice",
+     "group": "L",
+     "question": "Which opened accounts want a transfer?",
+     "choices": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "key": "opening_charge",
+     "name": "Opening charge",
+     "words": [
+      "charge for opening"
+     ],
+     "kind": "money",
+     "group": "K",
+     "question": "Which opened accounts pay an opening charge?"
+    }
+   ]
+  },
+  {
+   "key": "looks_again",
+   "name": "Look again later",
+   "words": [
+    "looked at again",
+    "put off"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which applications does somebody look at again later?"
+    },
+    {
+     "key": "looked_on",
+     "name": "Date of the click",
+     "words": [
+      "looked on"
+     ],
+     "kind": "date",
+     "group": "P",
+     "question": "Which applications were put off this month?"
+    },
+    {
+     "key": "looked_by",
+     "name": "Clicked by",
+     "words": [
+      "who put it off"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Who put AP-0003 off?"
+    }
+   ]
+  },
+  {
+   "key": "account_openings",
+   "name": "Opening of an account in the policy admin system",
+   "words": [
+    "opening",
+    "account asked for"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "AJ",
+     "question": "Was the account of AP-0001 asked for in the policy admin system?"
+    },
+    {
+     "key": "opening",
+     "name": "Number of the opening",
+     "words": [
+      "which opening"
+     ],
+     "kind": "number",
+     "group": "AJ",
+     "question": "How often was the account of AP-0003 opened?"
+    },
+    {
+     "key": "opening_asked_on",
+     "name": "Date asked for",
+     "words": [
+      "asked for on"
+     ],
+     "kind": "date",
+     "group": "AJ",
+     "question": "Which accounts did we ask for today?"
+    },
+    {
+     "key": "opening_state",
+     "name": "State of the opening",
+     "words": [
+      "account made"
+     ],
+     "kind": "choice",
+     "group": "AJ",
+     "question": "Which accounts could not be made yet?",
+     "choices": [
+      "Asked",
+      "Made",
+      "Taken back"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "set_backs",
+   "name": "Account set back",
+   "words": [
+    "set back",
+    "undone opening"
+   ],
+   "fields": [
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which applications were set back to not open yet?"
+    },
+    {
+     "key": "set_back_on",
+     "name": "Date set back",
+     "words": [
+      "set back on"
+     ],
+     "kind": "date",
+     "group": "P",
+     "question": "Which accounts were set back this month?"
+    },
+    {
+     "key": "set_back_by",
+     "name": "Set back by",
+     "words": [
+      "who set back"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Who set the account of AP-0003 back?"
+    },
+    {
+     "key": "set_back_because",
+     "name": "Reason for setting back",
+     "words": [
+      "reason"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "Why was the account of AP-0003 set back?",
+     "choices": [
+      "A detail is wrong",
+      "A paper is not right",
+      "The client asked for it",
+      "Other"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ai_saves",
+   "name": "Done alone",
+   "words": [
+    "done by the AI",
+    "automatic"
+   ],
+   "fields": [
+    {
+     "key": "save_id",
+     "name": "Number",
+     "words": [],
+     "kind": "text",
+     "group": "P",
+     "question": "What was the first thing that the onboarding tool did alone?"
+    },
+    {
+     "key": "tool",
+     "name": "Tool",
+     "words": [
+      "app"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What did the onboarding tool do alone?"
+    },
+    {
+     "key": "saved_on",
+     "name": "When",
+     "words": [
+      "time"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What did the AI do today?"
+    },
+    {
+     "key": "what_was_done",
+     "name": "What the AI did",
+     "words": [
+      "action"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which accounts did the AI open?"
+    },
+    {
+     "key": "client_id",
+     "name": "For which client",
+     "words": [
+      "client"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What did the AI do for FW1016?"
+    },
+    {
+     "key": "from_what",
+     "name": "From what",
+     "words": [
+      "source"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What did the AI do because of a reply?"
+    },
+    {
+     "key": "checks_true",
+     "name": "Which fixed checks were true",
+     "words": [
+      "checks"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which checks were true when the account was opened?"
+    },
+    {
+     "key": "second_check",
+     "name": "Second check",
+     "words": [
+      "checked by a person"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which automatic actions still need a second check?"
+    },
+    {
+     "key": "undone",
+     "name": "Undone",
+     "words": [
+      "set back"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which automatic actions were undone?"
+    },
+    {
+     "key": "line_number",
+     "name": "Line number",
+     "words": [
+      "count"
+     ],
+     "kind": "number",
+     "group": "P",
+     "question": "What is line 12 about the work of the AI?"
+    },
+    {
+     "key": "job",
+     "name": "Job",
+     "words": [
+      "ONB-1",
+      "ONB-2",
+      "ONB-3",
+      "ONB-4"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What was done alone for job ONB-2?"
+    },
+    {
+     "key": "made_by",
+     "name": "Made by",
+     "words": [
+      "AI or rule"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "Which actions were made by a fixed rule only?",
+     "choices": [
+      "AI model",
+      "Fixed rule",
+      "Both"
+     ]
+    },
+    {
+     "key": "model",
+     "name": "AI model",
+     "words": [
+      "which model"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which model read the form of AP-0002?"
+    },
+    {
+     "key": "rules_version",
+     "name": "Version of the rules",
+     "words": [
+      "rules"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "With which version of the rules was the account of FW3001 opened?"
+    }
+   ]
+  },
+  {
+   "key": "suggestions",
+   "name": "Suggestion",
+   "words": [
+    "suggested by the AI",
+    "taken or not"
+   ],
+   "fields": [
+    {
+     "key": "suggestion_id",
+     "name": "Suggestion ID",
+     "words": [
+      "suggestion number"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What is suggestion U001 of the onboarding tool?"
+    },
+    {
+     "key": "client_id",
+     "name": "For which client",
+     "words": [
+      "client"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What was suggested for FW3002?"
+    },
+    {
+     "key": "line_number",
+     "name": "Line number of the suggestion",
+     "words": [
+      "count"
+     ],
+     "kind": "number",
+     "group": "P",
+     "question": "Which suggestion has line number 13?"
+    },
+    {
+     "key": "tool",
+     "name": "Tool that suggested it",
+     "words": [
+      "app"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which suggestions came from the onboarding tool?"
+    },
+    {
+     "key": "suggested_on",
+     "name": "When",
+     "words": [
+      "when"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which suggestions were decided on today?"
+    },
+    {
+     "key": "application_id",
+     "name": "Application number",
+     "words": [
+      "application"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What was suggested for application AP-0002?"
+    },
+    {
+     "key": "detail",
+     "name": "Which detail",
+     "words": [
+      "which part"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which suggestions were about the tax year?"
+    },
+    {
+     "key": "about",
+     "name": "About which item",
+     "words": [
+      "item"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which suggestions were about the first payment?"
+    },
+    {
+     "key": "suggested",
+     "name": "What was suggested",
+     "words": [
+      "suggestion"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What did the AI suggest for the tax year of AP-0002?"
+    },
+    {
+     "key": "value_group",
+     "name": "Group of the suggested value",
+     "words": [
+      "who may see it"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "Which suggestions are hidden from Compliance?",
+     "choices": [
+      "K",
+      "L",
+      "M",
+      "N",
+      "O"
+     ]
+    },
+    {
+     "key": "from_words",
+     "name": "From which words",
+     "words": [
+      "source"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "From which line of the form did this suggestion come?"
+    },
+    {
+     "key": "decided",
+     "name": "What the person decided",
+     "words": [
+      "taken",
+      "changed",
+      "not used"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "How many suggestions were changed by a person?",
+     "choices": [
+      "Taken",
+      "Changed",
+      "Not used"
+     ]
+    },
+    {
+     "key": "changed_to",
+     "name": "Changed to",
+     "words": [
+      "new value"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What did New Business use in place of the suggestion?"
+    },
+    {
+     "key": "decided_by",
+     "name": "Who decided",
+     "words": [
+      "person"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which suggestions did Gethin Rowe decide on?"
+    },
+    {
+     "key": "opened_at",
+     "name": "Time when the item was opened",
+     "words": [
+      "opened"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "When was the item about the tax year opened?"
+    },
+    {
+     "key": "seconds",
+     "name": "Seconds to decide",
+     "words": [
+      "how long"
+     ],
+     "kind": "number",
+     "group": "P",
+     "question": "What is the middle time to decide on a suggestion?"
+    },
+    {
+     "key": "job",
+     "name": "Job",
+     "words": [
+      "ONB-1",
+      "ONB-2",
+      "ONB-3",
+      "ONB-4"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which suggestions belong to job ONB-4?"
+    },
+    {
+     "key": "made_by",
+     "name": "Made by",
+     "words": [
+      "AI or rule"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "How many suggestions came from the AI model and a rule together?",
+     "choices": [
+      "AI model",
+      "Fixed rule",
+      "Both"
+     ]
+    },
+    {
+     "key": "model",
+     "name": "AI model",
+     "words": [
+      "which model"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which model made the suggestion about the tax year?"
+    },
+    {
+     "key": "rules_version",
+     "name": "Version of the rules",
+     "words": [
+      "rules"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which version of the rules was used for this suggestion?"
+    }
+   ]
+  },
+  {
+   "key": "second_checks",
+   "name": "Second check",
+   "words": [
+    "second check",
+    "checked again"
+   ],
+   "fields": [
+    {
+     "key": "line_number",
+     "name": "Number of the line",
+     "words": [
+      "which line"
+     ],
+     "kind": "number",
+     "group": "P",
+     "question": "Was line 1 checked a second time?"
+    },
+    {
+     "key": "check_result",
+     "name": "Result of the second check",
+     "words": [
+      "right or wrong"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "How many second checks were wrong?",
+     "choices": [
+      "Right",
+      "Wrong"
+     ]
+    },
+    {
+     "key": "mistake",
+     "name": "Kind of mistake",
+     "words": [
+      "what was wrong"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "Which kind of mistake did the second checks find most?",
+     "choices": [
+      "Wrong client",
+      "Should have gone to a person",
+      "Money or bank account wrong",
+      "Told something to the wrong person",
+      "Wrong detail",
+      "Something missing",
+      "Wrong words",
+      "Too late",
+      "Other"
+     ]
+    },
+    {
+     "key": "checked_by",
+     "name": "Checked by",
+     "words": [
+      "second checker"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Who did the second check of line 1?"
+    },
+    {
+     "key": "checked_on",
+     "name": "Time of the second check",
+     "words": [
+      "when checked"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which second checks were done today?"
+    }
+   ]
+  },
+  {
+   "key": "undos",
+   "name": "Undo",
+   "words": [
+    "taken back",
+    "undone"
+   ],
+   "fields": [
+    {
+     "key": "line_number",
+     "name": "Number of the undone line",
+     "words": [
+      "undone line"
+     ],
+     "kind": "number",
+     "group": "P",
+     "question": "Which lines were undone?"
+    },
+    {
+     "key": "undone_by",
+     "name": "Undone by",
+     "words": [
+      "who undid it"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Who undid line 1?"
+    },
+    {
+     "key": "undone_at",
+     "name": "Time of the undo",
+     "words": [
+      "when undone"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "What was undone today?"
+    },
+    {
+     "key": "why",
+     "name": "Why it was undone",
+     "words": [
+      "reason for the undo"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "How often was something undone because the AI was wrong?",
+     "choices": [
+      "The AI was wrong",
+      "Another reason"
+     ]
+    },
+    {
+     "key": "undo_mistake",
+     "name": "Kind of mistake in the undo",
+     "words": [
+      "mistake of the ai"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "Which kind of mistake led to an undo most often?",
+     "choices": [
+      "Wrong client",
+      "Should have gone to a person",
+      "Money or bank account wrong",
+      "Told something to the wrong person",
+      "Wrong detail",
+      "Something missing",
+      "Wrong words",
+      "Too late",
+      "Other"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "switch_uses",
+   "name": "Use of a switch",
+   "words": [
+    "switched off",
+    "switched on"
+   ],
+   "fields": [
+    {
+     "key": "switch",
+     "name": "Switch",
+     "words": [
+      "which switch"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "Is automatic opening on?",
+     "choices": [
+      "Automatic messages and closing",
+      "Automatic opening"
+     ]
+    },
+    {
+     "key": "put",
+     "name": "On or off",
+     "words": [
+      "state"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "When was a switch put off?",
+     "choices": [
+      "On",
+      "Off"
+     ]
+    },
+    {
+     "key": "used_by",
+     "name": "Who used the switch",
+     "words": [
+      "person"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Who switched automatic opening off?"
+    },
+    {
+     "key": "used_at",
+     "name": "Time of the use",
+     "words": [
+      "when"
+     ],
+     "kind": "text",
+     "group": "P",
+     "question": "Which switches were used today?"
+    },
+    {
+     "key": "reason",
+     "name": "Reason for switching on",
+     "words": [
+      "why"
+     ],
+     "kind": "choice",
+     "group": "P",
+     "question": "Why was automatic opening switched on again?",
+     "choices": [
+      "The cause was put right and tested",
+      "The check was wrong",
+      "It was a test"
+     ]
+    }
+   ]
+  }
+ ]
+}

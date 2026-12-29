@@ -1,0 +1,222 @@
+{
+ "about": "Every field that the CRM can store. A field that is not here cannot be stored. The groups are the rows of the table in. Group G, the AML information, is never in \"parts\". \"other_sources\" lists what the Ask box reads in another tool at the moment of a question. The CRM stores nothing of it. Group H is the complaints, G the AML information, and J the connections between the tools, which hold no client data. The right answers to the test questions are in the tests folder.",
+ "groups": {"A": "Client, linked people, contact details", "B": "Contacts and tasks", "C": "Support notes, who may speak for the client", "D": "Withdrawals, transfers, charges, amount", "E": "ID, address, company and trust papers", "F": "Source of wealth, and the papers that prove it"},
+ "paper_groups": {"B": ["Note"], "E": ["Passport", "Driving licence", "Birth certificate", "Proof of address", "Certificate of incorporation", "List of directors", "List of owners", "Company register check", "Regulator register check", "Trust deed", "Permission form", "Power of attorney", "Change of details", "Letter"], "F": ["Source of wealth evidence", "Application form"]},
+ "ask_on_portal": {"Passport": "yes", "Driving licence": "yes", "Birth certificate": "no", "Proof of address": "yes", "Certificate of incorporation": "no", "List of directors": "no", "List of owners": "no", "Company register check": "no", "Regulator register check": "no", "Trust deed": "no", "Permission form": "no", "Power of attorney": "no", "Change of details": "no", "Letter": "no", "Source of wealth evidence": "no", "Application form": "no"},
+ "confirmed_by": [{"words": "way_called", "for_unknown_sender": "yes"}, {"words": "way_on_the_phone", "for_unknown_sender": "no"}, {"words": "way_signed_letter", "for_unknown_sender": "no"}],
+ "parts": [
+  {"key": "clients", "name": "Client", "words": ["customer", "investor", "account holder"], "fields": [
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "A", "question": "Which client is FW1019?"},
+    {"key": "client_name", "name": "Client name", "words": ["name", "who"], "kind": "text", "group": "A", "question": "Show me the record of Quayside Marine Supplies"},
+    {"key": "client_type", "name": "Client type", "words": ["kind of client", "individual, joint, company or trust"], "kind": "choice", "choices": ["Individual", "Joint clients", "Company", "Trust"], "group": "A", "question": "Which clients are trusts?"},
+    {"key": "product", "name": "Product", "words": ["account", "plan", "ISA", "pension"], "kind": "choice", "choices": ["Personal Pension", "Stocks and Shares ISA", "Investment Account"], "group": "A", "question": "Who has a Personal Pension?"},
+    {"key": "amount", "name": "Amount (pounds)", "words": ["money with us", "invested", "how much", "balance in our record"], "kind": "money", "group": "D", "question": "Which client has the largest amount with us?"},
+    {"key": "country", "name": "Country", "words": ["lives in", "based in", "where"], "kind": "text", "group": "A", "question": "Which client lives in Kenya?"},
+    {"key": "client_since", "name": "Client since", "words": ["joined", "start date", "became a client"], "kind": "date", "group": "A", "question": "Who became a client in 2017?"},
+    {"key": "how_met", "name": "How we met", "words": ["met in person", "how did we meet", "remote", "by post or online"], "kind": "choice", "choices": ["In person", "Remote"], "group": "A", "question": "Which clients did we meet in person?"},
+    {"key": "regulated", "name": "Regulated firm?", "words": ["financial firm", "authorised firm"], "kind": "choice", "choices": ["Yes", "No"], "group": "A", "question": "Which of our clients are regulated firms?"},
+    {"key": "status", "name": "Status", "words": ["open", "not open yet", "application not finished"], "kind": "choice", "choices": ["Open", "Not open yet"], "group": "A", "question": "Which client is not open yet?"},
+    {"key": "main_contact", "name": "Main contact", "words": ["who we speak to", "contact person"], "kind": "text", "group": "A", "question": "For which client is Simon Brackenfold the main contact?"},
+    {"key": "email", "name": "Email address", "words": ["email", "mail"], "kind": "text", "group": "A", "question": "Whose email address is priya.nambiar@mail.example?"},
+    {"key": "email_changed_on", "name": "Email address changed on", "words": ["new email since", "last change of the email"], "kind": "date", "group": "A", "question": "Which client has an email address that changed on 3 January 2027?"},
+    {"key": "phone", "name": "Phone number", "words": ["telephone", "mobile", "number"], "kind": "text", "group": "A", "question": "Who has the phone number 07700 900117?"},
+    {"key": "phone_changed_on", "name": "Phone number changed on", "words": ["new phone since", "last change of the phone"], "kind": "date", "group": "A", "question": "Which client has a phone number that changed on 2 January 2027?"},
+    {"key": "prefers", "name": "Prefers", "words": ["preferred way of contact", "likes to be contacted by"], "kind": "choice", "choices": ["Email", "Phone", "Letter"], "group": "A", "question": "Which clients prefer the phone?"},
+    {"key": "source_of_wealth", "name": "Source of wealth (as told by the client)", "words": ["where the money comes from", "source of funds"], "kind": "text", "group": "F", "question": "Whose money comes from the sale of a printing business?"},
+    {"key": "looked_after_by", "name": "Looked after by", "words": ["adviser", "client of", "looks after"], "kind": "text", "group": "A", "question": "Which clients does Ellis Marchbank look after?"}
+  ]},
+  {"key": "people", "name": "Linked person", "words": ["person", "director", "owner", "trustee", "settlor", "beneficiary"], "fields": [
+    {"key": "person_id", "name": "Person ID", "words": ["person number"], "kind": "text", "group": "A", "question": "Who is linked person FW1026-3?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "A", "question": "Which people are linked to FW1030?"},
+    {"key": "role", "name": "Role", "words": ["director", "owner", "trustee", "settlor", "beneficiary"], "kind": "choice", "choices": ["Client", "Director", "Owner", "Director and owner", "Settlor", "Trustee", "Beneficiary"], "group": "A", "question": "Who are the settlors of our trusts?"},
+    {"key": "full_name", "name": "Full name", "words": ["name"], "kind": "text", "group": "A", "question": "Which client is Priti Sandhar linked to?"},
+    {"key": "date_of_birth", "name": "Date of birth", "words": ["born", "birthday", "age"], "kind": "date", "group": "A", "question": "Who was born on 19 August 2004?"},
+    {"key": "nationality", "name": "Nationality", "words": ["citizen of", "passport country"], "kind": "text", "group": "A", "question": "Which linked person has Spain as nationality?"},
+    {"key": "country", "name": "Country", "words": ["lives in"], "kind": "text", "group": "A", "question": "Which linked people live in Cyprus?"},
+    {"key": "address", "name": "Address", "words": ["street", "postcode", "lives at", "home"], "kind": "text", "group": "A", "question": "Who lives at 152 Elm Terrace?"},
+    {"key": "address_changed_on", "name": "Address changed on", "words": ["moved on", "last change of the address"], "kind": "date", "group": "A", "question": "Which linked people have an address that changed on 9 December 2026?"},
+    {"key": "share_owned", "name": "Share owned (%)", "words": ["percent", "ownership", "stake"], "kind": "number", "group": "A", "question": "Who owns exactly 30 percent of a company?"},
+    {"key": "job", "name": "Job", "words": ["occupation", "works as", "profession"], "kind": "text", "group": "A", "question": "Which linked person is a vet?"}
+  ]},
+  {"key": "contacts", "name": "Contact", "words": ["call", "email", "letter", "message", "conversation"], "fields": [
+    {"key": "contact_id", "name": "Contact ID", "words": ["contact number"], "kind": "text", "group": "B", "question": "What is contact H057?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "B", "question": "Show all contacts with FW1026"},
+    {"key": "date", "name": "Date", "words": ["when", "day of the call"], "kind": "date", "group": "B", "question": "Who contacted us on 14 January 2026?"},
+    {"key": "how", "name": "How", "words": ["phone, email, letter or secure message", "channel"], "kind": "choice", "choices": ["Phone", "Email", "Letter", "Secure message", "Meeting"], "group": "B", "question": "Which of our contacts were letters?"},
+    {"key": "direction", "name": "Direction", "words": ["who contacted whom", "from the client", "from us"], "kind": "choice", "choices": ["From client", "To client"], "group": "B", "question": "Which messages did we send to clients?"},
+    {"key": "what_was_said", "name": "What was said or sent", "words": ["about", "asked", "told", "content", "note"], "kind": "text", "group": "B", "question": "Who asked what it costs to move an old pension?"},
+    {"key": "for_client", "name": "For the client", "words": ["message for the client"], "kind": "text", "group": "B", "question": "Which contact has a message for the client about the opening hours?"},
+    {"key": "reason", "name": "Reason", "words": ["topic", "subject", "why they called"], "kind": "choice", "choices": ["Portal sign-in", "Account value", "Yearly statement", "Paper statements", "Change of details", "Withdrawal", "Transfer", "Charge", "Product question", "Waiting for us", "Message from us", "Other"], "group": "B", "question": "Which contacts have the reason Product question?"},
+    {"key": "call_back_promised_for", "name": "Call back promised for", "words": ["promised to call", "call back due"], "kind": "date", "group": "B", "question": "Which call back was promised for 16 December 2026?"},
+    {"key": "call_back_made_on", "name": "Call back made on", "words": ["called back", "call back done"], "kind": "date", "group": "B", "question": "Which call back was made on 4 January 2027?"},
+    {"key": "answered_after", "name": "Answered after (seconds)", "words": ["waiting time", "how long until answered"], "kind": "number", "group": "B", "question": "Which calls were answered after more than 55 seconds?"},
+    {"key": "written_by", "name": "Written by", "words": ["added by", "who noted it"], "kind": "text", "group": "B", "question": "Which contacts did Farah Linton write?"}
+  ]},
+  {"key": "tasks", "name": "Task", "words": ["to do", "reminder", "promise"], "fields": [
+    {"key": "task_id", "name": "Task ID", "words": ["task number"], "kind": "text", "group": "B", "question": "What is task K002?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "B", "question": "Which tasks are there for FW1017?"},
+    {"key": "what", "name": "What", "words": ["to do", "job"], "kind": "text", "group": "B", "question": "Which task is about sending a transfer form?"},
+    {"key": "owner", "name": "Owner", "words": ["who does it", "given to", "assigned to"], "kind": "text", "group": "B", "question": "Which tasks does Gethin Rowe have?"},
+    {"key": "due", "name": "Due date", "words": ["deadline", "by when", "late"], "kind": "date", "group": "B", "question": "Which task is due on 8 January 2027?"},
+    {"key": "status", "name": "Status", "words": ["open", "done", "finished"], "kind": "choice", "choices": ["Open", "Done"], "group": "B", "question": "Which tasks are done?"},
+    {"key": "came_from", "name": "Where it came from", "words": ["source", "made from"], "kind": "text", "group": "B", "question": "Which task came from paper D2003?"}
+  ]},
+  {"key": "support_notes", "name": "Support note", "words": ["extra support", "help needed", "vulnerable"], "fields": [
+    {"key": "note_id", "name": "Support note ID", "words": ["note number"], "kind": "text", "group": "C", "question": "What is support note S001?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "C", "question": "Which support notes does FW2002 have?"},
+    {"key": "support", "name": "Support needed", "words": ["large print", "braille", "what we need to do"], "kind": "text", "group": "C", "question": "Who needs letters in braille?"},
+    {"key": "agreed_on", "name": "Date the client agreed", "words": ["consent", "agreed"], "kind": "date", "group": "C", "question": "Which support note did the client agree to on 9 November 2026?"},
+    {"key": "next_check", "name": "Date of the next check", "words": ["check due", "review the note"], "kind": "date", "group": "C", "question": "Which support note must be checked on 1 March 2027?"}
+  ]},
+  {"key": "permissions", "name": "Permission to speak", "words": ["may speak for the client", "power of attorney", "someone else", "authorised person"], "fields": [
+    {"key": "permission_id", "name": "Permission ID", "words": ["permission number"], "kind": "text", "group": "C", "question": "What is permission R002?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "C", "question": "Who may speak for FW2006?"},
+    {"key": "person", "name": "Person", "words": ["who may speak", "daughter", "son", "helper"], "kind": "text", "group": "C", "question": "For which client may Cerys Treharne speak?"},
+    {"key": "kind", "name": "Kind", "words": ["signed form", "power of attorney"], "kind": "choice", "choices": ["Signed permission form", "Power of attorney"], "group": "C", "question": "Where do we hold a power of attorney?"},
+    {"key": "checked_on", "name": "Date checked", "words": ["checked", "verified"], "kind": "date", "group": "C", "question": "Which permission was checked on 15 December 2026?"},
+    {"key": "checked_by", "name": "Checked by", "words": ["who checked"], "kind": "text", "group": "C", "question": "Which permissions did Maren Holloway check?"}
+  ]},
+  {"key": "withdrawals", "name": "Withdrawal", "words": ["payment out", "take money out", "payout"], "fields": [
+    {"key": "withdrawal_id", "name": "Withdrawal ID", "words": ["withdrawal number"], "kind": "text", "group": "D", "question": "What is withdrawal W012?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "D", "question": "Which withdrawals did FW2001 make?"},
+    {"key": "product", "name": "Product", "words": ["from which account"], "kind": "choice", "choices": ["Personal Pension", "Stocks and Shares ISA", "Investment Account"], "group": "D", "question": "Which withdrawals came from a Personal Pension?"},
+    {"key": "amount_asked", "name": "Amount asked for (pounds)", "words": ["how much they wanted", "size"], "kind": "money", "group": "D", "question": "Which withdrawal was for 16,500 pounds?"},
+    {"key": "date_asked", "name": "Date asked", "words": ["requested on", "when they asked"], "kind": "date", "group": "D", "question": "Which withdrawal was asked for on 24 June 2026?"},
+    {"key": "same_day", "name": "Same-day payment?", "words": ["urgent", "express", "same day"], "kind": "choice", "choices": ["Yes", "No"], "group": "D", "question": "Which withdrawals were same-day payments?"},
+    {"key": "time_approved", "name": "Time approved", "words": ["approved at"], "kind": "text", "group": "D", "question": "Which withdrawal was approved at 11:20?"},
+    {"key": "date_paid", "name": "Date paid", "words": ["paid on", "when it was paid", "not paid yet"], "kind": "date", "group": "D", "question": "Which withdrawal was paid on 3 November 2026?"},
+    {"key": "amount_paid", "name": "Amount paid (pounds)", "words": ["how much we paid"], "kind": "money", "group": "D", "question": "For which withdrawal did we pay 8,900 pounds?"},
+    {"key": "status", "name": "Status", "words": ["paid", "in progress", "on hold", "waiting"], "kind": "choice", "choices": ["Paid", "In progress", "On hold"], "group": "D", "question": "Which withdrawal is in progress?"},
+    {"key": "note", "name": "Note", "words": ["comment", "remark"], "kind": "text", "group": "D", "question": "Which withdrawal has a note about a new bank account?"}
+  ]},
+  {"key": "transfers", "name": "Transfer", "words": ["pension transfer", "move a pension", "provider"], "fields": [
+    {"key": "transfer_id", "name": "Transfer ID", "words": ["transfer number"], "kind": "text", "group": "D", "question": "What is transfer T002?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "D", "question": "Which transfers does FW1003 have?"},
+    {"key": "in_or_out", "name": "In or out", "words": ["to us", "away from us", "leaving"], "kind": "choice", "choices": ["In", "Out"], "group": "D", "question": "Which transfers went away from us?"},
+    {"key": "amount", "name": "Amount (pounds)", "words": ["how much", "size"], "kind": "money", "group": "D", "question": "Which transfer was for 23,500 pounds?"},
+    {"key": "papers_received", "name": "Full papers received", "words": ["started", "papers complete"], "kind": "date", "group": "D", "question": "For which transfer did we have the full papers on 16 November 2026?"},
+    {"key": "date_finished", "name": "Date finished", "words": ["completed", "done on"], "kind": "date", "group": "D", "question": "Which transfer was finished on 14 December 2026?"},
+    {"key": "status", "name": "Status", "words": ["done", "in progress"], "kind": "choice", "choices": ["Done", "In progress"], "group": "D", "question": "Which transfers are done?"},
+    {"key": "last_update", "name": "Last update sent to client", "words": ["told the client", "last news"], "kind": "date", "group": "D", "question": "For which transfer was the last update sent on 18 March 2026?"}
+  ]},
+  {"key": "charges", "name": "Charge", "words": ["fee", "cost", "charged"], "fields": [
+    {"key": "charge_id", "name": "Charge ID", "words": ["charge number"], "kind": "text", "group": "D", "question": "What is charge C005?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "D", "question": "Which charges did FW2005 have?"},
+    {"key": "service", "name": "Service", "words": ["what for", "kind of charge"], "kind": "text", "group": "D", "question": "Which charges were for paper statements?"},
+    {"key": "date_taken", "name": "Date taken", "words": ["charged on", "when"], "kind": "date", "group": "D", "question": "Which charge was taken on 5 October 2026?"},
+    {"key": "amount", "name": "Amount (pounds)", "words": ["how much"], "kind": "money", "group": "D", "question": "Which charges were 25 pounds?"},
+    {"key": "client_asked", "name": "Did the client ask for the service?", "words": ["requested", "asked for it"], "kind": "choice", "choices": ["Yes", "No"], "group": "D", "question": "Which charge was for something the client did not ask for?"},
+    {"key": "note", "name": "Note", "words": ["comment", "remark"], "kind": "text", "group": "D", "question": "Which charge has the note 'Same charge as the day before'?"}
+  ]},
+  {"key": "address_changes", "name": "Address change", "words": ["moved house", "new address"], "fields": [
+    {"key": "address_change_id", "name": "Address change ID", "words": ["change number"], "kind": "text", "group": "A", "question": "What is address change A002?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "A", "question": "Which address changes did FW1009 ask for?"},
+    {"key": "new_address", "name": "New address", "words": ["moved to"], "kind": "text", "group": "A", "question": "Who asked us to change the address to 36 Orchard View?"},
+    {"key": "date_asked", "name": "Date asked", "words": ["told us on"], "kind": "date", "group": "A", "question": "Which address change was asked for on 5 October 2026?"},
+    {"key": "date_changed", "name": "Date changed", "words": ["done on", "updated on"], "kind": "date", "group": "A", "question": "Which address change was made on 9 December 2026?"}
+  ]},
+  {"key": "papers", "name": "Paper", "words": ["document", "file", "ID", "proof", "scan"], "fields": [
+    {"key": "paper_id", "name": "Paper ID", "words": ["document number"], "kind": "text", "group": "E", "question": "What is paper D2022?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "E", "question": "Which papers do we hold for FW1031?"},
+    {"key": "person_id", "name": "Person ID", "words": ["whose paper"], "kind": "text", "group": "E", "question": "Which papers belong to person FW1018-2?"},
+    {"key": "type", "name": "Type of paper", "words": ["kind of document", "passport", "licence", "trust deed"], "kind": "choice", "choices": ["Passport", "Driving licence", "Birth certificate", "Proof of address", "Certificate of incorporation", "List of directors", "List of owners", "Company register check", "Regulator register check", "Trust deed", "Permission form", "Power of attorney", "Change of details", "Letter", "Source of wealth evidence", "Application form"], "group": "E", "question": "Which client gave us a birth certificate?"},
+    {"key": "issue_date", "name": "Issue date", "words": ["dated", "date on the paper"], "kind": "date", "group": "E", "question": "Which paper was issued on 11 February 2019?"},
+    {"key": "expiry_date", "name": "Expiry date", "words": ["expires", "valid until", "out of date"], "kind": "date", "group": "E", "question": "Which paper expires on 31 December 2026?"},
+    {"key": "added_on", "name": "Date added", "words": ["filed on", "received"], "kind": "date", "group": "E", "question": "Which paper was added on 4 January 2027?"},
+    {"key": "added_by", "name": "Added by", "words": ["who filed it"], "kind": "text", "group": "E", "question": "Which paper did Gethin Rowe add?"},
+    {"key": "file", "name": "File", "words": ["file name"], "kind": "text", "group": "E", "question": "Which paper is the file 'D2009 Source of wealth evidence.pdf'?"},
+    {"key": "original_by_post", "name": "Original sent by post", "words": ["original paper", "came by post"], "kind": "choice", "choices": ["Yes", "No", "Not recorded"], "group": "E", "question": "Which original papers were sent by post?"},
+    {"key": "came_with_email", "name": "Came with email", "words": ["attachment of email", "number of the email"], "kind": "number", "group": "E", "question": "Which paper came with email 12?"}
+  ]},
+  {"key": "changes", "name": "Change", "words": ["history", "edited", "updated", "old value"], "row_group": "Each row has the group of the field it is about", "fields": [
+    {"key": "change_id", "name": "Change ID", "words": ["change number"], "kind": "text", "group": "A", "question": "What is change V001?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "A", "question": "Which changes were made for FW1005?"},
+    {"key": "field", "name": "Field", "words": ["what was changed"], "kind": "text", "group": "A", "question": "Which change was made to a phone number?"},
+    {"key": "old_value", "name": "Old value", "words": ["before", "was"], "kind": "text", "group": "A", "question": "Which change replaced 07700 900105?"},
+    {"key": "new_value", "name": "New value", "words": ["after", "now"], "kind": "text", "group": "A", "question": "Which change has the new value bryn.r@mail.example?"},
+    {"key": "changed_by", "name": "Who", "words": ["changed by"], "kind": "text", "group": "A", "question": "Which changes did Ellis Marchbank make?"},
+    {"key": "changed_on", "name": "When", "words": ["changed on"], "kind": "date", "group": "A", "question": "Which change was made on 2 January 2027?"},
+    {"key": "reason", "name": "Why", "words": ["how we know", "proof"], "kind": "text", "group": "A", "question": "Which change was made after a signed letter?"},
+    {"key": "paper_id", "name": "The paper behind it", "words": ["letter behind it"], "kind": "text", "group": "A", "question": "Which change is based on paper D3002?"}
+  ]},
+  {"key": "ai_saves", "name": "Saved by the AI", "words": ["done alone", "automatic", "added by the AI"], "row_group": "Each row has the group of the data it is about", "fields": [
+    {"key": "save_id", "name": "Saved item ID", "words": ["item number"], "kind": "text", "group": "B", "question": "What is item B002 that the AI saved?"},
+    {"key": "tool", "name": "Tool", "words": ["which app"], "kind": "text", "group": "B", "question": "What did the CRM save alone?"},
+    {"key": "saved_on", "name": "When", "words": ["saved at"], "kind": "date", "group": "B", "question": "What did the AI save on 3 January 2027?"},
+    {"key": "what_was_done", "name": "What the AI did", "words": ["action"], "kind": "text", "group": "B", "question": "When did the AI file a passport?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "A", "question": "What did the AI save alone for FW1002?"},
+    {"key": "from_what", "name": "From what", "words": ["source", "note or file"], "kind": "text", "group": "B", "question": "What did the AI save from the file scan-07.jpg?"},
+    {"key": "checks_true", "name": "Which fixed checks were true", "words": ["save checks"], "kind": "text", "group": "B", "question": "Which items did the AI save with all 6 save checks true?"},
+    {"key": "second_check", "name": "Second check", "words": ["checked by a person", "1 in 5"], "kind": "text", "group": "B", "question": "Which item did Maren Holloway check a second time?"},
+    {"key": "undone", "name": "Undone", "words": ["undo", "taken back"], "kind": "text", "group": "B", "question": "Which item saved by the AI was undone?"},
+    {"key": "line_number", "name": "Line number", "words": ["number of the record", "without a gap"], "kind": "number", "group": "B", "question": "What is line 2 of what the AI saved alone?"},
+    {"key": "job", "name": "Job", "words": ["job of the AI", "CRM-1 or CRM-2"], "kind": "text", "group": "B", "question": "What did the AI save alone in the job CRM-1?"},
+    {"key": "made_by", "name": "Made by", "words": ["AI model or fixed rule"], "kind": "choice", "choices": ["AI model", "Fixed rule", "Both"], "group": "B", "question": "What did the AI model save without a fixed rule?"},
+    {"key": "model", "name": "Model", "words": ["AI model", "which model"], "kind": "text", "group": "B", "question": "What was saved with the model gemma4:12b?"},
+    {"key": "rules_version", "name": "Version of the rules", "words": ["rules", "crm version"], "kind": "text", "group": "B", "question": "What did the AI save with version crm-1.5 of the rules?"}
+  ]},
+  {"key": "suggestions", "name": "Suggestion of the AI", "words": ["proposal", "prepared by the AI"], "row_group": "Each row has the group of the detail it is about",
+   "fields": [
+    {"key": "suggestion_id", "name": "Suggestion ID", "words": ["suggestion number"], "kind": "text", "group": "B", "question": "What is suggestion U002 of the AI?"},
+    {"key": "client_id", "name": "Client ID", "words": ["client number", "reference"], "kind": "text", "group": "A", "question": "What did the AI suggest for FW1001?"},
+    {"key": "tool", "name": "Tool and model", "words": ["which app", "which AI model"], "kind": "text", "group": "B", "question": "Which suggestions came from the model gemma4:e4b?"},
+    {"key": "suggested_on", "name": "When", "words": ["suggested on"], "kind": "date", "group": "B", "question": "What did the AI suggest on 2 January 2027?"},
+    {"key": "about", "name": "About which item", "words": ["which paper or client"], "kind": "text", "group": "B", "question": "What did the AI suggest about a proof of address?"},
+    {"key": "detail", "name": "Which detail", "words": ["which field"], "kind": "text", "group": "B", "question": "Which suggestion of the AI was about a date of birth?"},
+    {"key": "suggested", "name": "What it suggested", "words": ["value from the AI"], "kind": "text", "group": "B", "question": "Which suggestion of the AI was the 4th of May 1961?"},
+    {"key": "from_words", "name": "From which words", "words": ["line on the paper"], "kind": "text", "group": "B", "question": "Which suggestion came from a line with the words 'Tax band'?"},
+    {"key": "decided", "name": "What the person decided", "words": ["taken, changed or not used", "accepted", "rejected"], "kind": "choice", "choices": ["Taken", "Changed", "Not used"], "group": "B", "question": "Which suggestions of the AI were not used?"},
+    {"key": "changed_to", "name": "Changed to", "words": ["corrected to"], "kind": "text", "group": "B", "question": "Which suggestion of the AI was changed to 21 Larkfield Row?"},
+    {"key": "decided_by", "name": "Who decided", "words": ["who took or changed it"], "kind": "text", "group": "B", "question": "Which suggestions did Farah Linton decide on?"},
+    {"key": "seconds", "name": "After how many seconds", "words": ["how long the person needed"], "kind": "number", "group": "B", "question": "Which suggestion took a person more than 100 seconds?"},
+    {"key": "line_number", "name": "Line number", "words": ["number of the record", "without a gap"], "kind": "number", "group": "B", "question": "Which suggestion of the AI has line number 4?"},
+    {"key": "job", "name": "Job", "words": ["job of the AI", "CRM-1 or CRM-2"], "kind": "text", "group": "B", "question": "Which suggestions belong to the job CRM-2?"},
+    {"key": "made_by", "name": "Made by", "words": ["AI model or fixed rule"], "kind": "choice", "choices": ["AI model", "Fixed rule", "Both"], "group": "B", "question": "Which suggestion came from a fixed rule?"},
+    {"key": "model", "name": "Model", "words": ["AI model", "which model"], "kind": "text", "group": "B", "question": "Which suggestions were made with the model gemma4:12b?"},
+    {"key": "rules_version", "name": "Version of the rules", "words": ["rules", "crm version"], "kind": "text", "group": "B", "question": "Which suggestions were made with version crm-1.5 of the rules?"}
+  ]}
+ ],
+ "other_sources": [
+  {"key": "complaints", "name": "Complaint", "words": ["complained", "unhappy client", "complaint case"], "fields": [
+   {"key": "complaint", "name": "Complaint number", "words": ["case number"], "kind": "text", "group": "H", "question": "What is CMP-0003 about?"},
+   {"key": "client_id", "name": "Client ID", "words": ["client number"], "kind": "text", "group": "H", "question": "Which client does CMP-0003 belong to?"},
+   {"key": "open", "name": "Open?", "words": ["not closed", "still open", "due", "waiting"], "kind": "choice", "choices": ["Yes", "No"], "group": "H", "question": "Which complaints are still open?"},
+   {"key": "handler", "name": "Handler", "words": ["who handles it", "looked into by"], "kind": "text", "group": "H", "question": "Who handles the complaint of Colin Strathdee?"},
+   {"key": "subject", "name": "Subject", "words": ["about", "title"], "kind": "text", "group": "H", "question": "Which complaints have a pension in the subject?"},
+   {"key": "client_wrote", "name": "What the client wrote", "words": ["what it is about", "what happened", "reason for the complaint"], "kind": "text", "group": "H", "question": "What is Colin Strathdee's complaint about?"},
+   {"key": "type", "name": "Type of complaint", "words": ["kind of complaint"], "kind": "text", "group": "H", "question": "How many complaints are about poor service?"},
+   {"key": "received", "name": "Date received", "words": ["arrived", "came in"], "kind": "date", "group": "H", "question": "Which complaints came in December 2026?"},
+   {"key": "status", "name": "Status", "words": ["stage"], "kind": "text", "group": "H", "question": "Which complaints wait for approval?"},
+   {"key": "next_step", "name": "Next step", "words": ["what must happen next"], "kind": "text", "group": "H", "question": "Which complaints still need an acknowledgement?"},
+   {"key": "next_deadline", "name": "Next deadline", "words": ["due date", "due"], "kind": "date", "group": "H", "question": "Which complaint has the nearest deadline?"},
+   {"key": "final_response_by", "name": "Final response by", "words": ["8 weeks", "last day to answer"], "kind": "date", "group": "H", "question": "Which complaints need a final response in January 2027?"},
+   {"key": "closed_on", "name": "Closed on", "words": ["date closed", "finished"], "kind": "date", "group": "H", "question": "Which complaints were closed in December 2026?"}
+  ]},
+  {"key": "aml", "name": "AML review", "words": ["rating", "risk", "high risk", "review", "money laundering check"], "fields": [
+   {"key": "client_id", "name": "Client ID", "words": ["client number"], "kind": "text", "group": "G", "question": "Is FW1010 rated High?"},
+   {"key": "last_rating", "name": "Last rating", "words": ["rated", "risk level"], "kind": "choice", "choices": ["High", "Standard"], "group": "G", "question": "Which clients are rated High?"},
+   {"key": "last_review", "name": "Last review", "words": ["reviewed on"], "kind": "date", "group": "G", "question": "Which clients were last reviewed in 2025?"},
+   {"key": "next_review", "name": "Next review", "words": ["review due"], "kind": "date", "group": "G", "question": "Which reviews are due in January 2027?"},
+   {"key": "late", "name": "Late?", "words": ["overdue", "past its date"], "kind": "choice", "choices": ["Yes", "No"], "group": "G", "question": "Which reviews are late?"},
+   {"key": "on_work_list", "name": "On the work list?", "words": ["needs a review"], "kind": "choice", "choices": ["Yes", "No"], "group": "G", "question": "Which clients need a review?"},
+   {"key": "reasons", "name": "Reasons for the review", "words": ["why a review is needed"], "kind": "text", "group": "G", "question": "For which clients did the photo ID run out?"},
+   {"key": "review_status", "name": "Status of the review", "words": ["stage of the review"], "kind": "text", "group": "G", "question": "Which reviews wait for papers?"},
+   {"key": "who_decides", "name": "Who decides", "words": ["approver"], "kind": "text", "group": "G", "question": "Which reviews must the MLRO decide?"}
+  ]},
+  {"key": "connections", "name": "Connection", "words": ["tool", "system", "app", "connected"], "fields": [
+   {"key": "tool", "name": "Tool", "words": ["which tools", "which systems"], "kind": "text", "group": "J", "question": "Which tools use document 15?"},
+   {"key": "about", "name": "Field or document", "words": ["affected if it changes", "information used by a tool"], "kind": "text", "group": "J", "question": "Which tools use a client's address?"},
+   {"key": "kind", "name": "Kind", "words": ["field or document"], "kind": "choice", "choices": ["Field", "Document"], "group": "J", "question": "Which documents does the AML agent use?"},
+   {"key": "does", "name": "What the tool does with it", "words": ["uses", "reads", "changes"], "kind": "text", "group": "J", "question": "Which tool changes the phone number of a client?"},
+   {"key": "part", "name": "List", "words": ["part of the client record"], "kind": "text", "group": "J", "question": "Which tools use the list of withdrawals?"},
+   {"key": "who_may_change", "name": "Who may change it", "words": ["allowed to change"], "kind": "text", "group": "J", "question": "Who may change a support note?"}
+  ]},
+  {"key": "applications", "name": "Application", "words": ["wants to become a client", "new client"], "fields": [
+   {"key": "application_id", "name": "Application number", "words": [], "kind": "text", "group": "N", "question": "Which client does application AP-0001 belong to?"},
+   {"key": "client_id", "name": "Client ID", "words": ["client number"], "kind": "text", "group": "N", "question": "Does FW1016 have an application?"},
+   {"key": "status", "name": "Stage", "words": ["how far", "waiting for the client", "being checked", "status of the application"], "kind": "choice", "choices": ["Application in progress", "New", "Waiting for the client", "Needs you", "Being checked", "Ready to open", "Open", "Application closed"], "group": "N", "question": "Which applications are waiting for the client?"},
+   {"key": "received_on", "name": "Application received", "words": ["applied on"], "kind": "date", "group": "N", "question": "Which applications came in since last week?"},
+   {"key": "missing", "name": "Still missing", "words": ["papers we wait for"], "kind": "text", "group": "N", "question": "What is still missing from Rowan Ackerley's application?"}
+  ]}
+ ]
+}

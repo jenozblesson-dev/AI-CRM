@@ -1,0 +1,943 @@
+{
+ "tool": "5 Onboarding",
+ "rules_version": 7,
+ "documents": {
+  "02": "9",
+  "05": "7",
+  "06": "4",
+  "07": "6",
+  "09": "6",
+  "10": "5",
+  "15": "4",
+  "16": "10",
+  "18": "6"
+ },
+ "rules": {
+  "pension_holders": {
+   "what": "Who can hold a pension",
+   "unit": "client types",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": [
+      "Individual"
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "section": "Who can open one",
+     "line": "One person only. Joint clients, companies and trusts cannot hold a pension."
+    },
+    {
+     "document": "09",
+     "section": "Which product can each client type hold?",
+     "line": "Joint clients | No | No | Yes"
+    }
+   ]
+  },
+  "pension_youngest": {
+   "what": "Youngest age for opening a pension",
+   "unit": "years",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": "lower",
+   "values": [
+    {
+     "from": null,
+     "value": 18
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "section": "Who can open one",
+     "line": "Aged 18 to 74 and living in the UK."
+    }
+   ]
+  },
+  "pension_oldest": {
+   "what": "Oldest age for opening a pension",
+   "unit": "years",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 74
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "section": "Who can open one",
+     "line": "Aged 18 to 74 and living in the UK."
+    }
+   ]
+  },
+  "pension_first_monthly": {
+   "what": "Smallest first monthly payment into a pension",
+   "unit": "pounds",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 50
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "section": "Paying in",
+     "line": "Smallest monthly payment 50 pounds"
+    }
+   ]
+  },
+  "pension_first_payment": {
+   "what": "Smallest first single payment into a pension",
+   "unit": "pounds",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 1000
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "section": "Paying in",
+     "line": "Smallest single payment 1,000 pounds"
+    }
+   ]
+  },
+  "pension_year": {
+   "what": "Yearly allowance of a pension, with tax relief",
+   "unit": "pounds",
+   "counts_by": "the tax year of the day of the check",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": "2026-04-06",
+     "value": 60000
+    },
+    {
+     "from": "2027-04-06",
+     "value": null
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "section": "Paying in",
+     "line": "Yearly allowance, 2026 to 2027 60,000 pounds, including tax relief and employer payments"
+    }
+   ],
+   "gives": [
+    "The largest single pension payment that needs no person is the yearly allowance less the tax relief"
+   ]
+  },
+  "pension_tax_relief": {
+   "what": "Tax relief that we claim for a pension payment",
+   "unit": "percent",
+   "counts_by": "the tax year of the day of the check",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": "2026-04-06",
+     "value": 20
+    },
+    {
+     "from": "2027-04-06",
+     "value": null
+    }
+   ],
+   "cites": [
+    {
+     "document": "05",
+     "section": "Paying in",
+     "line": "Tax relief we claim 20%."
+    }
+   ],
+   "gives": [
+    "The largest single pension payment that needs no person is the yearly allowance less the tax relief"
+   ]
+  },
+  "isa_holders": {
+   "what": "Who can hold an ISA",
+   "unit": "client types",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": [
+      "Individual"
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "06",
+     "section": "Who can open one",
+     "line": "A joint ISA is not allowed. A company or a trust cannot hold an ISA."
+    },
+    {
+     "document": "09",
+     "section": "Which product can each client type hold?",
+     "line": "Joint clients | No | No | Yes"
+    }
+   ]
+  },
+  "isa_youngest": {
+   "what": "Youngest age for opening an ISA",
+   "unit": "years",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": "lower",
+   "values": [
+    {
+     "from": null,
+     "value": 18
+    }
+   ],
+   "cites": [
+    {
+     "document": "06",
+     "section": "Who can open one",
+     "line": "One person only, aged 18 or over."
+    }
+   ]
+  },
+  "isa_first_monthly": {
+   "what": "Smallest first monthly payment into an ISA",
+   "unit": "pounds",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 25
+    }
+   ],
+   "cites": [
+    {
+     "document": "06",
+     "section": "How much can be paid in",
+     "line": "Smallest monthly payment 25 pounds"
+    }
+   ]
+  },
+  "isa_first_payment": {
+   "what": "Smallest first payment into an ISA",
+   "unit": "pounds",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 500
+    }
+   ],
+   "cites": [
+    {
+     "document": "06",
+     "section": "How much can be paid in",
+     "line": "Smallest single payment 500 pounds"
+    }
+   ]
+  },
+  "isa_year": {
+   "what": "Most that can go into an ISA in a tax year",
+   "unit": "pounds",
+   "counts_by": "the tax year on the form",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": "2026-04-06",
+     "value": 20000
+    },
+    {
+     "from": "2027-04-06",
+     "value": null
+    }
+   ],
+   "cites": [
+    {
+     "document": "06",
+     "section": "How much can be paid in",
+     "line": "Most in the 2026 to 2027 tax year, across all adult ISAs 20,000 pounds"
+    }
+   ]
+  },
+  "account_holders": {
+   "what": "Who can hold an Investment Account",
+   "unit": "client types",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": [
+      "Individual",
+      "Joint clients",
+      "Company",
+      "Trust"
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "09",
+     "section": "Which product can each client type hold?",
+     "line": "Individual | Yes | Yes | Yes"
+    },
+    {
+     "document": "09",
+     "section": "Which product can each client type hold?",
+     "line": "Joint clients | No | No | Yes"
+    },
+    {
+     "document": "09",
+     "section": "Which product can each client type hold?",
+     "line": "Company | No | No | Yes"
+    },
+    {
+     "document": "09",
+     "section": "Which product can each client type hold?",
+     "line": "Trust | No | No | Yes"
+    }
+   ]
+  },
+  "account_first_payment": {
+   "what": "Smallest first payment into an Investment Account",
+   "unit": "pounds",
+   "counts_by": "the day on which the application came in",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 1000
+    }
+   ],
+   "cites": [
+    {
+     "document": "09",
+     "section": "Which product can each client type hold?",
+     "line": "The smallest first payment into an Investment Account is 1,000 pounds."
+    }
+   ]
+  },
+  "photo_id": {
+   "what": "What counts as photo ID",
+   "unit": "papers",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": [
+      "Passport",
+      "Driving licence",
+      "National identity card"
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "10",
+     "section": "Accepted papers",
+     "line": "Photo ID | Passport, UK driving licence or national identity card"
+    }
+   ]
+  },
+  "child_photo_id": {
+   "what": "What a child can use in place of photo ID",
+   "unit": "papers",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": [
+      "Birth certificate"
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "10",
+     "section": "Accepted papers",
+     "line": "Birth certificate | Only for a child who is a beneficiary of a trust"
+    }
+   ]
+  },
+  "adult_at": {
+   "what": "A person is a child below this age",
+   "unit": "years",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 18
+    }
+   ],
+   "cites": [
+    {
+     "document": "10",
+     "section": "Papers needed",
+     "line": "A child can use a birth certificate"
+    },
+    {
+     "document": "Specification",
+     "section": "The rules file and the texts file",
+     "line": "Below which age a person is a child and may use a birth certificate (18, a rule of its own and not the ISA age)"
+    }
+   ]
+  },
+  "company_papers": {
+   "what": "Papers that a company sends",
+   "unit": "papers",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": [
+      "Certificate of incorporation",
+      "List of directors",
+      "List of owners"
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "10",
+     "section": "Papers needed",
+     "line": "Company | The company | Certificate of incorporation | Always"
+    },
+    {
+     "document": "10",
+     "section": "Papers needed",
+     "line": "Company | The company | List of directors | Always"
+    },
+    {
+     "document": "10",
+     "section": "Papers needed",
+     "line": "Company | The company | List of owners | Always"
+    }
+   ]
+  },
+  "trust_papers": {
+   "what": "Papers that a trust sends",
+   "unit": "papers",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": [
+      "Trust deed"
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "document": "10",
+     "section": "Papers needed",
+     "line": "Trust | The trust | Trust deed | Always"
+    }
+   ]
+  },
+  "owner_above": {
+   "what": "An owner needs ID above this share",
+   "unit": "percent",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 25
+    }
+   ],
+   "cites": [
+    {
+     "document": "10",
+     "section": "Papers needed",
+     "line": "Each owner with more than 25% | Photo ID"
+    },
+    {
+     "document": "10",
+     "section": "Papers needed",
+     "line": "Each owner with more than 25% | Proof of address"
+    }
+   ]
+  },
+  "proof_of_address": {
+   "what": "Longest age of a proof of address",
+   "unit": "months",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 3
+    }
+   ],
+   "cites": [
+    {
+     "document": "10",
+     "section": "Accepted papers",
+     "line": "Proof of address | Bank statement, council tax bill or gas, electricity or water bill | No more than 3 months old."
+    }
+   ]
+  },
+  "register_check": {
+   "what": "Longest age of a register check",
+   "unit": "months",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 3
+    }
+   ],
+   "cites": [
+    {
+     "document": "10",
+     "section": "Accepted papers",
+     "line": "A note of what the public company register shows | No more than 3 months old"
+    },
+    {
+     "document": "10",
+     "section": "Accepted papers",
+     "line": "A note of what the regulator's public register shows | No more than 3 months old"
+    }
+   ]
+  },
+  "days_open": {
+   "what": "Time to open a complete application",
+   "unit": "working days",
+   "counts_by": "the day on which it was complete",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "section": "Standards",
+     "line": "Open a complete application | 5 working days"
+    },
+    {
+     "document": "09",
+     "section": "Taking on a new client",
+     "line": "The aim is to open a complete application within 5 working days."
+    }
+   ]
+  },
+  "days_reply": {
+   "what": "Time to answer a client's question",
+   "unit": "working days",
+   "counts_by": "the day on which the question came",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 1
+    }
+   ],
+   "cites": [
+    {
+     "document": "15",
+     "section": "Standards",
+     "line": "Reply to an email or secure message | 1 working day"
+    }
+   ]
+  },
+  "first_reminder": {
+   "what": "First reminder after",
+   "unit": "working days",
+   "counts_by": "the day of the last request",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [
+    {
+     "document": "09",
+     "section": "If the client does not reply",
+     "line": "Send a reminder after 5 working days and a second after 10."
+    }
+   ]
+  },
+  "second_reminder": {
+   "what": "Second reminder after",
+   "unit": "working days",
+   "counts_by": "the day of the last request",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 10
+    }
+   ],
+   "cites": [
+    {
+     "document": "09",
+     "section": "If the client does not reply",
+     "line": "Send a reminder after 5 working days and a second after 10."
+    }
+   ]
+  },
+  "close_after": {
+   "what": "An application without a reply is closed after",
+   "unit": "calendar days",
+   "counts_by": "the day of the last request",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 30
+    }
+   ],
+   "cites": [
+    {
+     "document": "09",
+     "section": "If the client does not reply",
+     "line": "If there is still no reply after 30 calendar days, close the application"
+    }
+   ]
+  },
+  "keep_closed": {
+   "what": "A closed application is kept, and can come back, for",
+   "unit": "months",
+   "counts_by": "the day of the closing",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 12
+    }
+   ],
+   "cites": [
+    {
+     "document": "18",
+     "section": "How long we keep data",
+     "line": "Applications that did not go ahead | 12 months"
+    }
+   ]
+  },
+  "look_again": {
+   "what": "An application without a step is shown again after",
+   "unit": "calendar days",
+   "counts_by": "today",
+   "may_change": "yes",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 30
+    }
+   ],
+   "cites": [
+    {
+     "document": "Specification",
+     "section": "When New Business has written and the client says nothing",
+     "line": "an application without a step for 30 calendar days comes under"
+    }
+   ]
+  },
+  "file_waits": {
+   "what": "A file that waits for a person in the CRM is shown under \"Needs you\" after",
+   "unit": "working days",
+   "counts_by": "today",
+   "may_change": "yes",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 2
+    }
+   ],
+   "cites": [
+    {
+     "document": "Specification",
+     "section": "Step 7. Understand the reply",
+     "line": "When a file has waited for 2 working days, counted from the day the email came"
+    }
+   ]
+  },
+  "not_right_times": {
+   "what": "The tool stops writing when the same paper was not right this often",
+   "unit": "times",
+   "counts_by": "the day of the check",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 3
+    }
+   ],
+   "cites": [
+    {
+     "document": "Specification",
+     "section": "Step 6. Ask, remind, close",
+     "line": "When the same paper was not right 3 times, the tool stops writing."
+    }
+   ]
+  },
+  "company_opening": {
+   "what": "Charge for opening an account for a company or trust",
+   "unit": "pounds",
+   "counts_by": "the day of the opening",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 150
+    }
+   ],
+   "cites": [
+    {
+     "document": "07",
+     "section": "Other charges",
+     "line": "Opening an Investment Account for a company or trust | 150"
+    }
+   ]
+  },
+  "mlro_extension": {
+   "what": "Extension of the Money Laundering Reporting Officer",
+   "unit": "phone extension",
+   "counts_by": "today",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": "4310"
+    }
+   ],
+   "cites": [
+    {
+     "document": "02",
+     "section": "People",
+     "line": "Money Laundering Reporting Officer (MLRO) | Tobias Wren | 4310"
+    }
+   ]
+  },
+  "messages_a_day": {
+   "what": "Most automatic messages for one application in a day",
+   "unit": "messages",
+   "counts_by": "today",
+   "may_change": "never",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 1
+    }
+   ],
+   "cites": [
+    {
+     "document": "Specification",
+     "section": "Step 6. Ask, remind, close",
+     "line": "One application gets at most one automatic message in a day."
+    }
+   ]
+  },
+  "second_check_every": {
+   "what": "One in this many gets a second check",
+   "unit": "things done alone",
+   "counts_by": "the day on which it was done",
+   "may_change": "never",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 5
+    }
+   ],
+   "cites": [
+    {
+     "document": "Specification",
+     "section": "Second checks, switches and putting things right",
+     "line": "The first account that the tool opens, and then every fifth one, gets a second check"
+    }
+   ]
+  },
+  "second_check_days": {
+   "what": "Time for a second check",
+   "unit": "working days",
+   "counts_by": "the day on which it was done",
+   "may_change": "never",
+   "weaker_when": "higher",
+   "values": [
+    {
+     "from": null,
+     "value": 2
+    }
+   ],
+   "cites": [
+    {
+     "document": "Specification",
+     "section": "Second checks, switches and putting things right",
+     "line": "gets a second check by the Head of New Business within 2 working days"
+    }
+   ]
+  },
+  "holidays_told_before": {
+   "what": "The Head of New Business is told this long before the list of bank holidays ends",
+   "unit": "months",
+   "counts_by": "the day on which the line is shown",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 6
+    }
+   ],
+   "cites": [
+    {
+     "document": "Specification",
+     "section": "The rules file and the texts file",
+     "line": "From 6 months before the end"
+    }
+   ]
+  },
+  "tax_year_told_before": {
+   "what": "The Head of New Business is told this long before the numbers of a tax year end",
+   "unit": "months",
+   "counts_by": "the day on which the line is shown",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": null,
+     "value": 2
+    }
+   ],
+   "cites": [
+    {
+     "document": "Specification",
+     "section": "The rules file and the texts file",
+     "line": "The Head of New Business is told 2 months before"
+    }
+   ]
+  },
+  "bank_holidays_england": {
+   "what": "Bank holidays in England, which are no working days",
+   "unit": "days",
+   "counts_by": "the year of the day that is counted",
+   "may_change": "yes",
+   "weaker_when": null,
+   "values": [
+    {
+     "from": "2026-01-01",
+     "value": [
+      "2026-01-01",
+      "2026-04-03",
+      "2026-04-06",
+      "2026-05-04",
+      "2026-05-25",
+      "2026-08-31",
+      "2026-12-25",
+      "2026-12-28"
+     ]
+    },
+    {
+     "from": "2027-01-01",
+     "value": [
+      "2027-01-01",
+      "2027-03-26",
+      "2027-03-29",
+      "2027-05-03",
+      "2027-05-31",
+      "2027-08-30",
+      "2027-12-27",
+      "2027-12-28"
+     ]
+    },
+    {
+     "from": "2028-01-01",
+     "value": [
+      "2028-01-03",
+      "2028-04-14",
+      "2028-04-17",
+      "2028-05-01",
+      "2028-05-29",
+      "2028-08-28",
+      "2028-12-25",
+      "2028-12-26"
+     ]
+    },
+    {
+     "from": "2029-01-01",
+     "value": [
+      "2029-01-01",
+      "2029-03-30",
+      "2029-04-02",
+      "2029-05-07",
+      "2029-05-28",
+      "2029-08-27",
+      "2029-12-25",
+      "2029-12-26"
+     ]
+    },
+    {
+     "from": "2030-01-01",
+     "value": null
+    }
+   ],
+   "cites": [
+    {
+     "document": "https://www.gov.uk/bank-holidays",
+     "section": "England and Wales",
+     "line": null
+    }
+   ]
+  }
+ }
+}

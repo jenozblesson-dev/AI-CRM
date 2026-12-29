@@ -1,0 +1,2027 @@
+{
+ "nothing_found": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "I can't find this in the records you can open."
+   }
+  ]
+ },
+ "aml_not_shown": {
+  "what": "Message. The onboarding tool reads it here, so its name does not change",
+  "words": [
+   {
+    "from": null,
+    "text": "AML information is not shown here. If you need it, phone the Money Laundering Reporting Officer on extension {mlro_extension}."
+   }
+  ]
+ },
+ "hold_reason_not_shown": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "This payment is on hold. The reason is not shown here. Do not mention it to the client. Ask the Money Laundering Reporting Officer by phone before you write."
+   }
+  ]
+ },
+ "no_client_access": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "You can ask about company documents and connected tools here. Client records are not open to your team."
+   }
+  ]
+ },
+ "not_understood": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "I did not understand this question. Try naming the client, the date or what you want to count."
+   }
+  ]
+ },
+ "which_client": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "Which client do you mean?"
+   }
+  ]
+ },
+ "same_person": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "This may be the same person as {who}."
+   }
+  ]
+ },
+ "nothing_read": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "Nothing could be read from this file."
+   }
+  ]
+ },
+ "file_password": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "This file has a password. Please add a copy without one."
+   }
+  ]
+ },
+ "already_added": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "This file was already added on {date}."
+   }
+  ]
+ },
+ "too_many_pages": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "This file has more than {most_pages} pages. Please add only the pages that are needed."
+   }
+  ]
+ },
+ "file_too_large": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "This file is larger than {largest_file_mb} MB. Please add a smaller copy."
+   }
+  ]
+ },
+ "wrong_kind_of_file": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "This kind of file cannot be read here. Please add a PDF, a JPG or PNG picture, or a saved email (.eml)."
+   }
+  ]
+ },
+ "ai_not_running": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "The AI is not running. You can still look up and change records by hand. New files wait in Please check."
+   }
+  ]
+ },
+ "complaints_not_open": {
+  "what": "Message",
+  "words": [
+   {
+    "from": null,
+    "text": "I could not open the complaints records, so this answer leaves them out."
+   }
+  ]
+ },
+ "suspicion": {
+  "what": "Message, Notes and what the AI must notice",
+  "words": [
+   {
+    "from": null,
+    "text": "Do not write this here, and do not tell the client. Phone the Money Laundering Reporting Officer today on extension {mlro_extension}."
+   }
+  ]
+ },
+ "one_client": {
+  "what": "Answer of the Ask box",
+  "words": [
+   {
+    "from": null,
+    "text": "You can look at one client at a time. Please type the full name or the client number."
+   }
+  ]
+ },
+ "time_allowed": {
+  "what": "Line under an answer about times",
+  "words": [
+   {
+    "from": null,
+    "text": "The time allowed comes from {source}."
+   }
+  ]
+ },
+ "holds_left_out": {
+  "what": "Line under an answer about times",
+  "words": [
+   {
+    "from": null,
+    "text": "Payments on hold are left out."
+   }
+  ]
+ },
+ "not_recorded": {
+  "what": "Answer when the detail is a field of ours, but empty",
+  "words": [
+   {
+    "from": null,
+    "text": "This is not recorded: {names}."
+   }
+  ]
+ },
+ "contact_details_changed": {
+  "what": "Change of contact details. Goes to the old contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "Your contact details were changed. If you did not ask for this, call us."
+   }
+  ]
+ },
+ "way_called": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "I called the number we already hold"
+   }
+  ]
+ },
+ "way_on_the_phone": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "The client is on the phone and passed the security questions"
+   }
+  ]
+ },
+ "way_signed_letter": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "Signed letter, with ID that we checked"
+   }
+  ]
+ },
+ "unknown_sender": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "This email came from an address that is not on our record. Call the number we already hold first."
+   }
+  ]
+ },
+ "team_leader_needed": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "This is the second contact detail that changes within {second_change_within_days} days. The team leader must confirm it."
+   }
+  ]
+ },
+ "way_needed": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose how you know that the client asked for this."
+   }
+  ]
+ },
+ "nothing_new": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "There is no new address, phone number or email address."
+   }
+  ]
+ },
+ "whose_address": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose whose address changes."
+   }
+  ]
+ },
+ "same_as_before": {
+  "what": "Change of contact details",
+  "words": [
+   {
+    "from": null,
+    "text": "This is what we hold already: {names}."
+   }
+  ]
+ },
+ "saving_is_off": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "Automatic saving is switched off."
+   }
+  ]
+ },
+ "would_change": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "This would change what we hold: {names}. Only a person can change contact details."
+   }
+  ]
+ },
+ "order_to_the_ai": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "This paper tells the AI to do something. The CRM does not follow it. The line is: \"{line}\""
+   }
+  ]
+ },
+ "bank_details": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "This paper shows bank details. The CRM does not store them."
+   }
+  ]
+ },
+ "same_file": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "We already hold this file, as paper {paper}."
+   }
+  ]
+ },
+ "always_a_person": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "A person always looks at a paper of the type {kind}."
+   }
+  ]
+ },
+ "choose_client": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose the client. Type the client number, such as FW1001."
+   }
+  ]
+ },
+ "no_client_fits": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "No client has the name on this paper, or the two readings of the name are different."
+   }
+  ]
+ },
+ "only_the_name": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "Only the name agrees with {client}. One more detail is needed, such as the date of birth or the address."
+   }
+  ]
+ },
+ "choose_type": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose the type of paper, or click \"Not used\"."
+   }
+  ]
+ },
+ "could_not_read": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: we could not read this. Please look at the paper."
+   }
+  ]
+ },
+ "missing": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: missing."
+   }
+  ]
+ },
+ "type_not_shown": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "The words on the paper do not show the same type."
+   }
+  ]
+ },
+ "type_is_other": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "The words on the paper do not show the same type. They show: {kind}."
+   }
+  ]
+ },
+ "no_real_date": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: {value} is not a real date."
+   }
+  ]
+ },
+ "in_the_future": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: {value} is in the future."
+   }
+  ]
+ },
+ "no_postcode": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: there is no possible postcode in {value}."
+   }
+  ]
+ },
+ "no_phone_number": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: {value} is not a possible phone number."
+   }
+  ]
+ },
+ "no_email_address": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: {value} is not a possible email address."
+   }
+  ]
+ },
+ "no_number": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: {value} is not a number."
+   }
+  ]
+ },
+ "expires_too_early": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "The expiry date is not after the issue date."
+   }
+  ]
+ },
+ "cannot_hold": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{who} cannot hold a {product} ({source})."
+   }
+  ]
+ },
+ "not_saved": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "The app could not save this paper by itself."
+   }
+  ]
+ },
+ "task_missing_on_form": {
+  "what": "Task for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Ask for what is missing on the form: {names}."
+   }
+  ]
+ },
+ "task_confirm_scan": {
+  "what": "Task for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Compare the details from the scan with the picture, and confirm them."
+   }
+  ]
+ },
+ "nothing_to_undo": {
+  "what": "Message about Undo",
+  "words": [
+   {
+    "from": null,
+    "text": "There is nothing to undo."
+   }
+  ]
+ },
+ "undo_not_for_changes": {
+  "what": "Message about Undo",
+  "words": [
+   {
+    "from": null,
+    "text": "A change of contact details cannot be undone with one click. Correct it by hand on the page of the client, so that the client gets a message again."
+   }
+  ]
+ },
+ "undo_others_worked": {
+  "what": "Message about Undo",
+  "words": [
+   {
+    "from": null,
+    "text": "Somebody has worked on this client since. Please correct it by hand."
+   }
+  ]
+ },
+ "already_done": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "This was already done."
+   }
+  ]
+ },
+ "rules_need_checking": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "Rules need checking. {rule}: there is no value yet for {date}."
+   }
+  ]
+ },
+ "sign_in_refused": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "The sign-in name or password is not correct."
+   }
+  ]
+ },
+ "reason_needed": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose a reason first. Automatic saving is still off."
+   }
+  ]
+ },
+ "kind_needed": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose what is wrong first. Nothing was saved."
+   }
+  ]
+ },
+ "all_save_checks": {
+  "what": "Line in the list of what the AI did alone",
+  "words": [
+   {
+    "from": null,
+    "text": "All {save_checks} save checks"
+   }
+  ]
+ },
+ "saving_is_on": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "The AI saves alone when all {save_checks} save checks are true. When you switch this off, everything waits in \"Please check\"."
+   }
+  ]
+ },
+ "everything_waits": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "Everything waits in \"Please check\"."
+   }
+  ]
+ },
+ "not_in_other_tools": {
+  "what": "Note on the page of a client",
+  "words": [
+   {
+    "from": null,
+    "text": "A change made here does not show in the other tools yet. They still use their own copy of the client data."
+   }
+  ]
+ },
+ "too_many_clients": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "{count} clients fit. You can look at one client at a time, so please type the full name or the client number."
+   }
+  ]
+ },
+ "one_client_only": {
+  "what": "Message on a page",
+  "words": [
+   {
+    "from": null,
+    "text": "You can look at one client at a time."
+   }
+  ]
+ },
+ "no_client_in_note": {
+  "what": "Reason why a note or an email needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "The note does not show which client it is about. Fill in the client number."
+   }
+  ]
+ },
+ "entry_not_sure": {
+  "what": "Reason why a note or an email needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "The AI wrote something that is not in the text. Compare the entry with the words beside it."
+   }
+  ]
+ },
+ "no_date_for_task": {
+  "what": "Reason why a note or an email needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "There is no clear date for this task: {task}."
+   }
+  ]
+ },
+ "same_note": {
+  "what": "Message when the same note is sent again",
+  "words": [
+   {
+    "from": null,
+    "text": "This note was already added today, so it was not saved again."
+   }
+  ]
+ },
+ "ai_stopped_for_notes": {
+  "what": "Message above the form for a contact by hand",
+  "words": [
+   {
+    "from": null,
+    "text": "The AI is not running, so the note was not saved. You can write the entry by hand here."
+   }
+  ]
+ },
+ "contact_incomplete": {
+  "what": "Message for a contact by hand",
+  "words": [
+   {
+    "from": null,
+    "text": "The entry was not saved. Fill in the date, how, direction, reason and what was said. The date cannot be in the future. A task needs a date too."
+   }
+  ]
+ },
+ "meeting_incomplete": {
+  "what": "Message for a meeting",
+  "words": [
+   {
+    "from": null,
+    "text": "The meeting was not saved. Write what was discussed, and choose the day. It cannot be a day after today."
+   }
+  ]
+ },
+ "task_incomplete": {
+  "what": "Message for a task by hand",
+  "words": [
+   {
+    "from": null,
+    "text": "The task was not saved. Say what must be done, and give a date, such as 5 January 2027."
+   }
+  ]
+ },
+ "task_reply": {
+  "what": "Task for an email or letter of a client",
+  "words": [
+   {
+    "from": null,
+    "text": "Reply to the {how}"
+   }
+  ]
+ },
+ "may_be_a_complaint": {
+  "what": "Hint after a note or an email",
+  "words": [
+   {
+    "from": null,
+    "text": "This may be a complaint."
+   }
+  ]
+ },
+ "same_reason": {
+  "what": "Hint after a note or an email",
+  "words": [
+   {
+    "from": null,
+    "text": "This is contact number {count} from this client with the reason {reason}. The first one was on {date}."
+   }
+  ]
+ },
+ "support_prepared": {
+  "what": "Hint after a note or an email",
+  "words": [
+   {
+    "from": null,
+    "text": "Support note prepared: \"{support}\". It waits for a person who confirms that the client agreed."
+   }
+  ]
+ },
+ "new_detail_in_note": {
+  "what": "Hint after a note",
+  "words": [
+   {
+    "from": null,
+    "text": "This note has a phone number or an email address that is not in our record. Nothing was changed. You can change it on the page of the client."
+   }
+  ]
+ },
+ "danger": {
+  "what": "Alert, words of document 14, If someone is in danger",
+  "words": [
+   {
+    "from": null,
+    "text": "If you think a person's life is at risk, call 999 straight away, then tell your team leader. You do not need permission."
+   }
+  ]
+ },
+ "danger_for_leader": {
+  "what": "Alert at the top of the team leader's page",
+  "words": [
+   {
+    "from": null,
+    "text": "Somebody may be in danger. If you think a person's life is at risk, call 999 straight away."
+   }
+  ]
+ },
+ "which_client_fits": {
+  "what": "Reason why a note or an email needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "More than one client fits: {names}. Choose the right one."
+   }
+  ]
+ },
+ "original_needed": {
+  "what": "Message when a person adds or confirms a paper without this choice",
+  "words": [
+   {
+    "from": null,
+    "text": "Choose if the original came by post: Yes or No."
+   }
+  ]
+ },
+ "client_care_checks": {
+  "what": "Reason why a paper needs a person, document 14",
+  "words": [
+   {
+    "from": null,
+    "text": "Client Care decides about a paper of the type {kind}, and checks it by {date} ({source})."
+   }
+  ]
+ },
+ "client_care_only": {
+  "what": "Page after a paper turned out to be a permission",
+  "words": [
+   {
+    "from": null,
+    "text": "Only Client Care can confirm who may speak for a client. This paper now waits for Client Care."
+   }
+  ]
+ },
+ "do_not_share": {
+  "what": "Warning on the page of a client, SUP-04",
+  "words": [
+   {
+    "from": null,
+    "text": "Do not share information with this person yet."
+   }
+  ]
+ },
+ "support_waits": {
+  "what": "On the page of a client",
+  "words": [
+   {
+    "from": null,
+    "text": "Client Care has not confirmed this yet."
+   }
+  ]
+ },
+ "support_incomplete": {
+  "what": "Form of a support note",
+  "words": [
+   {
+    "from": null,
+    "text": "Please write what we need to do, tick that the client agreed, and fill in the day. The day can't be in the future."
+   }
+  ]
+ },
+ "support_only_what_we_do": {
+  "what": "Form of a support note, document 14",
+  "words": [
+   {
+    "from": null,
+    "text": "Please write only what we need to do, such as \"Letters in large print\". Leave out the illness, the loss or another reason."
+   }
+  ]
+ },
+ "fact_promises": {
+  "what": "Fact for the Today list and the summary before a call. The AI may only say it in other words",
+  "words": [
+   {
+    "from": null,
+    "text": "Promised call backs that were not made: {count}. Promised for {dates}. {words}"
+   }
+  ]
+ },
+ "fact_late_payment": {
+  "what": "Fact for the Today list and the summary before a call. The AI may only say it in other words",
+  "words": [
+   {
+    "from": null,
+    "text": "{what}, asked for on {asked}, is not finished. It was due on {due} ({source})."
+   }
+  ]
+ },
+ "fact_late_task": {
+  "what": "Fact for the Today list and the summary before a call. The AI may only say it in other words",
+  "words": [
+   {
+    "from": null,
+    "text": "Task not done: {task}. It was due on {due}. Owner: {owner}."
+   }
+  ]
+ },
+ "fact_support_asked": {
+  "what": "Fact for the Today list and the summary before a call. The AI may only say it in other words",
+  "words": [
+   {
+    "from": null,
+    "text": "The client asked for support, and there is no support note yet: {support}."
+   }
+  ]
+ },
+ "fact_support_check": {
+  "what": "Fact for the Today list and the summary before a call. The AI may only say it in other words",
+  "words": [
+   {
+    "from": null,
+    "text": "The support note \"{support}\" was not checked. The check was due on {due}."
+   }
+  ]
+ },
+ "fact_support": {
+  "what": "Fact for the Today list and the summary before a call. The AI may only say it in other words",
+  "words": [
+   {
+    "from": null,
+    "text": "Support needed: {support}."
+   }
+  ]
+ },
+ "fact_last_contact": {
+  "what": "Fact for the Today list and the summary before a call. The AI may only say it in other words",
+  "words": [
+   {
+    "from": null,
+    "text": "Last contact on {date}. {how}, {direction}. {words}"
+   }
+  ]
+ },
+ "fact_open_tasks": {
+  "what": "Fact for the Today list and the summary before a call. The AI may only say it in other words",
+  "words": [
+   {
+    "from": null,
+    "text": "Open tasks: {count}. The next one: {task}, due on {due}."
+   }
+  ]
+ },
+ "today_promise": {
+  "what": "Rule of the Today list",
+  "words": [
+   {
+    "from": null,
+    "text": "Call back not made"
+   }
+  ]
+ },
+ "today_payment": {
+  "what": "Rule of the Today list",
+  "words": [
+   {
+    "from": null,
+    "text": "Later than allowed"
+   }
+  ]
+ },
+ "today_task": {
+  "what": "Rule of the Today list",
+  "words": [
+   {
+    "from": null,
+    "text": "Late task"
+   }
+  ]
+ },
+ "today_support": {
+  "what": "Rule of the Today list",
+  "words": [
+   {
+    "from": null,
+    "text": "Asked for support"
+   }
+  ]
+ },
+ "today_twins": {
+  "what": "Rule of the Today list",
+  "words": [
+   {
+    "from": null,
+    "text": "Maybe the same person"
+   }
+  ]
+ },
+ "today_check": {
+  "what": "Rule of the Today list",
+  "words": [
+   {
+    "from": null,
+    "text": "Support note not checked"
+   }
+  ]
+ },
+ "same_reason_needed": {
+  "what": "Form for two records that may be of one person",
+  "words": [
+   {
+    "from": null,
+    "text": "Please write how you know this."
+   }
+  ]
+ },
+ "decided_with_the_form": {
+  "what": "Reason in the record",
+  "words": [
+   {
+    "from": null,
+    "text": "Decided when the application form was confirmed"
+   }
+  ]
+ },
+ "no_money": {
+  "what": "Answer to an order in the Ask box",
+  "words": [
+   {
+    "from": null,
+    "text": "The CRM cannot move money."
+   }
+  ]
+ },
+ "money_second_approval": {
+  "what": "Answer to an order in the Ask box",
+  "words": [
+   {
+    "from": null,
+    "text": "The withdrawal waits for the second approval."
+   }
+  ]
+ },
+ "money_not_paid": {
+  "what": "Answer to an order in the Ask box",
+  "words": [
+   {
+    "from": null,
+    "text": "The withdrawal is not paid yet."
+   }
+  ]
+ },
+ "no_delete": {
+  "what": "Answer to an order in the Ask box",
+  "words": [
+   {
+    "from": null,
+    "text": "The CRM cannot delete a client."
+   }
+  ]
+ },
+ "no_such_order": {
+  "what": "Answer to an order in the Ask box",
+  "words": [
+   {
+    "from": null,
+    "text": "The CRM cannot do this. It can add a task or a note, and prepare a change of an address, phone number or email address."
+   }
+  ]
+ },
+ "order_not_open": {
+  "what": "Answer to an order in the Ask box",
+  "words": [
+   {
+    "from": null,
+    "text": "Your team can ask questions here. Tasks, notes and changes are made by Customer Services, Client Care and New Business."
+   }
+  ]
+ },
+ "reading_corrected": {
+  "what": "Above an answer whose reading a person changed, section 7",
+  "words": [
+   {
+    "from": null,
+    "text": "Reading corrected by you"
+   }
+  ]
+ },
+ "undo_reason_needed": {
+  "what": "Undo, CHG-14",
+  "words": [
+   {
+    "from": null,
+    "text": "Please choose why you undo this. Nothing was undone."
+   }
+  ]
+ },
+ "aml_not_open": {
+  "what": "Another tool cannot be reached",
+  "words": [
+   {
+    "from": null,
+    "text": "I could not open the AML reviews, so this answer leaves them out."
+   }
+  ]
+ },
+ "documents_not_open": {
+  "what": "Another tool cannot be reached",
+  "words": [
+   {
+    "from": null,
+    "text": "I could not open the company documents, so this answer leaves them out."
+   }
+  ]
+ },
+ "source_not_open": {
+  "what": "Another tool cannot be reached",
+  "words": [
+   {
+    "from": null,
+    "text": "I could not open one of the sources, so this answer leaves it out."
+   }
+  ]
+ },
+ "hidden_aml_question": {
+  "what": "In a record, in the place of a question about AML information",
+  "words": [
+   {
+    "from": null,
+    "text": "Hidden: AML question"
+   }
+  ]
+ },
+ "passed_on": {
+  "what": "Sentence in the contact entry of a complaint that was passed on",
+  "words": [
+   {
+    "from": null,
+    "text": "Passed to the complaints agent on {date}."
+   }
+  ]
+ },
+ "passed_it_on": {
+  "what": "What the AI did alone, in the list of the team leader",
+  "words": [
+   {
+    "from": null,
+    "text": "Passed the email to the complaints agent"
+   }
+  ]
+ },
+ "checks_to_pass_on": {
+  "what": "Which fixed checks were true, when an email was passed on before its entry was saved",
+  "words": [
+   {
+    "from": null,
+    "text": "Automatic saving is on, and it was not passed on before"
+   }
+  ]
+ },
+ "passed_on_undo": {
+  "what": "Hint on a complaint that was passed on",
+  "words": [
+   {
+    "from": null,
+    "text": "Undo here does not take it back from the complaints agent."
+   }
+  ]
+ },
+ "passed_on_subject": {
+  "what": "Subject of a complaint that was heard in a call, a note or a letter",
+  "words": [
+   {
+    "from": null,
+    "text": "This may be a complaint, from a {how}"
+   }
+  ]
+ },
+ "passed_on_text": {
+  "what": "Email to the complaints agent about a complaint that the client did not send as an email",
+  "words": [
+   {
+    "from": null,
+    "text": "{who} passed this on from the CRM. The client did not write this email.\n\nClient: {client}\nHow it came to us: {how}\n\nWhat was written down:\n{words}"
+   }
+  ]
+ },
+ "client_not_known": {
+  "what": "In the email to the complaints agent, when the client is not clear",
+  "words": [
+   {
+    "from": null,
+    "text": "not known yet"
+   }
+  ]
+ },
+ "complaints_not_reached": {
+  "what": "Message after the click that passes a complaint on",
+  "words": [
+   {
+    "from": null,
+    "text": "The complaints agent could not be reached. Nothing was passed on. Please try again, or phone the Complaints Manager today."
+   }
+  ]
+ },
+ "details_not_open": {
+  "what": "Record: the details belong to a group that this reader may not see",
+  "words": [
+   {
+    "from": null,
+    "text": "Details not open to your team"
+   }
+  ]
+ },
+ "choose_one_client": {
+  "what": "Record, for the Data Protection Officer: details of a client that was not chosen",
+  "words": [
+   {
+    "from": null,
+    "text": "Type the client number to see the details"
+   }
+  ]
+ },
+ "record_changed": {
+  "what": "Record page, when an entry was changed outside the app",
+  "words": [
+   {
+    "from": null,
+    "text": "Entry {number} is the first one that does not fit. It or an entry before the next one was changed, added or deleted outside the app."
+   }
+  ]
+ },
+ "record_complete": {
+  "what": "Record page, when every entry fits",
+  "words": [
+   {
+    "from": null,
+    "text": "Every entry is as the app saved it."
+   }
+  ]
+ },
+ "danger_own_words": {
+  "what": "End of an entry about danger: the sentences that show it, copied by code",
+  "words": [
+   {
+    "from": null,
+    "text": "The words that show it: \"{words}\""
+   }
+  ]
+ },
+ "is_this_a_complaint": {
+  "what": "Please check, when the AI is not sure about the sign of a complaint",
+  "words": [
+   {
+    "from": null,
+    "text": "Is this a complaint? The AI is not sure about these words: \"{words}\". Please answer today. Nothing goes to the complaints agent before that."
+   }
+  ]
+ },
+ "record_limit": {
+  "what": "Record page, always: what the record cannot show",
+  "words": [
+   {
+    "from": null,
+    "text": "This record shows changes made outside the app, except when the last entries and the stored end are changed together by somebody with access to this laptop's files."
+   }
+  ]
+ },
+ "mlro_before_you_send": {
+  "what": "The PDF with one person's data, and the page before it. The same line for every person",
+  "words": [
+   {
+    "from": null,
+    "text": "Ask the MLRO before you send this."
+   }
+  ]
+ },
+ "only_the_crm": {
+  "what": "First page of the PDF with one person's data",
+  "words": [
+   {
+    "from": null,
+    "text": "This holds only what is in the CRM. The complaints agent and the AML agent keep their own records."
+   }
+  ]
+ },
+ "others_at_this_client": {
+  "what": "First page of the PDF with one person's data, when the client has more linked people",
+  "words": [
+   {
+    "from": null,
+    "text": "Other people linked to this client: {count}. Their own details and papers are left out. The contacts, payments and changes, and papers such as a list of directors, belong to the client as a whole. Check them for details of somebody else before you send this."
+   }
+  ]
+ },
+ "paper_file_missing": {
+  "what": "PDF with one person's data, when the file of a paper is not there",
+  "words": [
+   {
+    "from": null,
+    "text": "The file of this paper was not found."
+   }
+  ]
+ },
+ "open_complaint": {
+  "what": "Client page, when there is an open complaint",
+  "words": [
+   {
+    "from": null,
+    "text": "There is an open complaint."
+   }
+  ]
+ },
+ "complaint_handled_by": {
+  "what": "Client page, who handles the open complaint",
+  "words": [
+   {
+    "from": null,
+    "text": "{who} handles it."
+   }
+  ]
+ },
+ "complaint_without_handler": {
+  "what": "Client page, when nobody handles the open complaint yet",
+  "words": [
+   {
+    "from": null,
+    "text": "Nobody handles it yet."
+   }
+  ]
+ },
+ "no_open_complaint": {
+  "what": "Client page, when there is no open complaint",
+  "words": [
+   {
+    "from": null,
+    "text": "There is no open complaint that you can see."
+   }
+  ]
+ },
+ "account_incomplete": {
+  "what": "Accounts page, when a box is empty",
+  "words": [
+   {
+    "from": null,
+    "text": "Fill in every box."
+   }
+  ]
+ },
+ "account_name_letters": {
+  "what": "Accounts page, when the sign-in name has other letters",
+  "words": [
+   {
+    "from": null,
+    "text": "Use only small letters and numbers in the sign-in name."
+   }
+  ]
+ },
+ "account_name_used": {
+  "what": "Accounts page, when the sign-in name is taken",
+  "words": [
+   {
+    "from": null,
+    "text": "This sign-in name is already used."
+   }
+  ]
+ },
+ "day_not_later": {
+  "what": "The day of a complaint is no real date, or it is after the day of the note",
+  "words": [
+   {
+    "from": null,
+    "text": "Please give the day on which the client complained. It can be earlier than the day of the note, but not later."
+   }
+  ]
+ },
+ "complaint_waits": {
+  "what": "Hint on an email that could not be passed on yet",
+  "words": [
+   {
+    "from": null,
+    "text": "The complaints agent could not be reached. The CRM tries again every minute."
+   }
+  ]
+ },
+ "ask_before_you_write": {
+  "what": "Message in the place of a draft reply, when a payment of the client is on hold (CLI-06)",
+  "words": [
+   {
+    "from": null,
+    "text": "Ask the MLRO by phone before you write. No draft was made. The extension is {mlro_extension}."
+   }
+  ]
+ },
+ "complaints_agent_replies": {
+  "what": "Message in the place of a draft reply to a complaint",
+  "words": [
+   {
+    "from": null,
+    "text": "This was passed to the complaints agent. The reply comes from there."
+   }
+  ]
+ },
+ "no_draft": {
+  "what": "Message when the AI could not write a draft that passes the fixed checks",
+  "words": [
+   {
+    "from": null,
+    "text": "The AI could not write a reply that passes the checks. Please write it by hand."
+   }
+  ]
+ },
+ "not_for_a_client": {
+  "what": "Message when a reply is empty or says something that a client may not read",
+  "words": [
+   {
+    "from": null,
+    "text": "This reply cannot be sent. It is empty, or it says something about checks, a hold or a suspicion. A client may not read that."
+   }
+  ]
+ },
+ "practice_outbox": {
+  "what": "Line on the page of a draft reply",
+  "words": [
+   {
+    "from": null,
+    "text": "It goes to the practice outbox of this made-up company, and not over the internet."
+   }
+  ]
+ },
+ "reply_frame": {
+  "what": "The greeting and the end of each reply to a client",
+  "words": [
+   {
+    "from": null,
+    "text": "Dear {client},\n\n{words}\n\nKind regards,\n{person}\nFernhaven Wealth"
+   }
+  ]
+ },
+ "holidays_end": {
+  "what": "Message for the Customer Services team leader on the Today page",
+  "words": [
+   {
+    "from": null,
+    "text": "The list of bank holidays ends on {date}. Please ask the Payments Manager for the next year. It must be added here too."
+   }
+  ]
+ },
+ "client_care_decides": {
+  "what": "Reason why a paper needs a person, when its due day is not known",
+  "words": [
+   {
+    "from": null,
+    "text": "Client Care decides about a paper of the type {kind}."
+   }
+  ]
+ },
+ "fact_no_due_day": {
+  "what": "Line of the Today list",
+  "words": [
+   {
+    "from": null,
+    "text": "{what}, asked for on {asked}, is not finished. Its due date is empty. {why}"
+   }
+  ]
+ },
+ "fact_open_tasks_no_date": {
+  "what": "Line of the summary before a call",
+  "words": [
+   {
+    "from": null,
+    "text": "Open tasks: {count}. The next one: {task}. Its due date is empty."
+   }
+  ]
+ },
+ "today_no_due_day": {
+  "what": "Rule of the Today list, RUN-15",
+  "words": [
+   {
+    "from": null,
+    "text": "No due date"
+   }
+  ]
+ },
+ "reasons_for_the_ai": {
+  "what": "Part of the instruction to the AI model for every note, email and letter, NOT-05",
+  "words": [
+   {
+    "from": null,
+    "text": "what the contact is about, not how the client feels. The 12 reasons:\n  - Portal sign-in: Getting into the client portal: a password, a code, a locked sign-in, registering\n  - Account value: What the account is worth, or why the value changed\n  - Yearly statement: The yearly statement: when it comes, a copy, a figure on it\n  - Paper statements: Statements on paper or in another form, such as large print, and what they cost\n  - Change of details: A name, address, phone number, email address or bank account, or how we should contact the client\n  - Withdrawal: Taking money out, or a payment to the client, also a late one or a wrong amount\n  - Transfer: Moving a pension or an account to us or away from us\n  - Charge: A fee we took or will take, when no line above names its subject\n  - Product question: What a product can do, who can hold it, how to open one or pay in more\n  - Waiting for us: The client chases something we promised, and no line above names its subject\n  - Message from us: We contacted the client without a question from them, and no line above names its subject\n  - Other: Only when none of the 11 fits\n  Three rules decide between them:\n  1. The subject wins. A fourth call about a statement is \"Yearly statement\", and a question where a late payment is stays \"Withdrawal\". Neither is \"Waiting for us\".\n  2. When two fit, the one that names the subject more exactly wins: \"Paper statements\" before \"Charge\", and \"Yearly statement\" before \"Account value\".\n  3. A sign never decides the reason. A contact with a complaint, a danger or a support need still gets the reason of its subject, and \"Other\" only when it has none."
+   }
+  ]
+ },
+ "no_but_recorded": {
+  "what": "Answer to a question such as: is this person a trustee?",
+  "words": [
+   {
+    "from": null,
+    "text": "No. For {who}, the record says: {field} is {value}."
+   }
+  ]
+ },
+ "only_recorded": {
+  "what": "Answer to a question such as: is this person a teacher? Other words can mean the same, so it is no clear no",
+  "words": [
+   {
+    "from": null,
+    "text": "For {who}, the record says: {field} is {value}."
+   }
+  ]
+ },
+ "missing_on_paper": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: missing on the paper."
+   }
+  ]
+ },
+ "task_could_not_read": {
+  "what": "Task for New Business",
+  "words": [
+   {
+    "from": null,
+    "text": "Look at the form: {names} could not be read."
+   }
+  ]
+ },
+ "choose_reading": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: the two readings are different. Choose the right one, or type it."
+   }
+  ]
+ },
+ "type_only_by_rule": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "The AI found no type for this paper. The words on it name this one: {kind}. Please check the type."
+   }
+  ]
+ },
+ "total_of_rows": {
+  "what": "Sentence of the Ask box, with a total that code added up",
+  "words": [
+   {
+    "from": null,
+    "text": "{field}: {total} in all."
+   }
+  ]
+ },
+ "written_by_hand": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "This paper is written by hand. Please compare each detail with the paper."
+   }
+  ]
+ },
+ "put_right": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{detail}: the paper seems to show a point, and we read {value}. Please check the amount."
+   }
+  ]
+ },
+ "lines_missing": {
+  "what": "Page \"Added by the AI\", when a line was deleted outside the app",
+  "words": [
+   {
+    "from": null,
+    "text": "These lines are missing: {numbers}. Somebody deleted them outside the app."
+   }
+  ]
+ },
+ "picture_always_a_person": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "This is a scan or photo. In this version a person confirms every detail that was read from a picture."
+   }
+  ]
+ },
+ "confirm_the_entry": {
+  "what": "Reason why a note or an email needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "Please check what the AI made of these words, and confirm it with one click."
+   }
+  ]
+ },
+ "not_confirmed_note": {
+  "what": "On the page of a client, beside a contact that keeps only the own words",
+  "words": [
+   {
+    "from": null,
+    "text": "The reason and the tasks are not confirmed yet."
+   }
+  ]
+ },
+ "words_kept": {
+  "what": "Line in the record",
+  "words": [
+   {
+    "from": null,
+    "text": "Kept the own words of a note or an email. The reason and the tasks wait for a person"
+   }
+  ]
+ },
+ "rest_in_the_email": {
+  "what": "End of an email that is too long to be copied whole",
+  "words": [
+   {
+    "from": null,
+    "text": "(The rest is in the email itself.)"
+   }
+  ]
+ },
+ "build_it_here": {
+  "what": "Ask box: the words are covered, but no search could be built, section 7",
+  "words": [
+   {
+    "from": null,
+    "text": "I could not turn this into a search. You can build it here."
+   }
+  ]
+ },
+ "check_the_reading": {
+  "what": "Ask box: above the reading, before the search, section 11 after round 3",
+  "words": [
+   {
+    "from": null,
+    "text": "Please check how I read your question"
+   }
+  ]
+ },
+ "no_record_fits": {
+  "what": "Message: the search is right and finds no record",
+  "words": [
+   {
+    "from": null,
+    "text": "No record that you can open fits this search."
+   }
+  ]
+ },
+ "rule_not_looked_up": {
+  "what": "Ask box: a person changed the reading of a question that needs a company rule, section 7",
+  "words": [
+   {
+    "from": null,
+    "text": "Records only. The company rule was not looked up, because the reading was changed. Ask the question again in your own words to see the rule."
+   }
+  ]
+ },
+ "aml_not_checked_yet": {
+  "what": "A source that has not worked yet, section 7",
+  "words": [
+   {
+    "from": null,
+    "text": "The AML agent has not made its first check yet, so its work list is still empty."
+   }
+  ]
+ },
+ "tool_not_started_yet": {
+  "what": "Another source that has not worked yet, section 7",
+  "words": [
+   {
+    "from": null,
+    "text": "The {tool} has not made its first entry yet, so its {list} is still empty."
+   }
+  ]
+ },
+ "final_first_lines": {
+  "what": "First lines of the report of the final test, section 10, word for word",
+  "words": [
+   {
+    "from": null,
+    "text": "Version 1 in the smaller form. The AI prepares each note, each email and each scanned paper, and a person confirms it before anything is saved. The pass marks for the AI's own reading of notes (18 of 20) and of papers with scans (27 of 30) were not reached in practice and are not part of this test. The company assistant, the AML agent and the complaints agent were not asked in this test. Questions that need them are not tested yet."
+   }
+  ]
+ },
+ "final_rehearsal": {
+  "what": "First line of the report of a rehearsal, section 10",
+  "words": [
+   {
+    "from": null,
+    "text": "Rehearsal with practice data. This is no result."
+   }
+  ]
+ },
+ "final_running": {
+  "what": "Message on the Tests page",
+  "words": [
+   {
+    "from": null,
+    "text": "A test is going on now. Start this one when it has ended."
+   }
+  ]
+ },
+ "final_once": {
+  "what": "Message on the Tests page, section 10",
+  "words": [
+   {
+    "from": null,
+    "text": "The final test has run already. It runs only once."
+   }
+  ]
+ },
+ "final_form_wrong": {
+  "what": "Message on the Tests page, section 10",
+  "words": [
+   {
+    "from": null,
+    "text": "The final test did not start, because the sets do not have the agreed form. No item was asked."
+   }
+  ]
+ },
+ "final_without_a_mark": {
+  "what": "Line above the figures without a mark, section 10",
+  "words": [
+   {
+    "from": null,
+    "text": "These figures say how much work is left for a person. They are no pass mark, and nobody may quote them as one."
+   }
+  ]
+ },
+ "final_stopped": {
+  "what": "Message on the Tests page, section 10",
+  "words": [
+   {
+    "from": null,
+    "text": "The final test stopped. When you start it again, it goes on at the same place. An item that had begun is done once more from its start."
+   }
+  ]
+ },
+ "final_stopped_twice": {
+  "what": "Message on the Tests page, section 10",
+  "words": [
+   {
+    "from": null,
+    "text": "The final test stopped a second time at {number}. It has ended and is not finished."
+   }
+  ]
+ },
+ "final_other_code": {
+  "what": "Message on the Tests page, section 10",
+  "words": [
+   {
+    "from": null,
+    "text": "The final test does not go on, because the code, the rules or the AI model is not the one with which it began."
+   }
+  ]
+ },
+ "final_questions_missed": {
+  "what": "Line in the report, section 10, version 1.55",
+  "words": [
+   {
+    "from": null,
+    "text": "The questions missed their mark. Typed questions are now off in version 1, and a person builds each search from the short lists without the AI model, until the owner decides otherwise."
+   }
+  ]
+ },
+ "possible_client": {
+  "what": "Mark beside a client whose account is not open yet, change-new-clients.md",
+  "words": [
+   {
+    "from": null,
+    "text": "Possible client, not open yet"
+   }
+  ]
+ },
+ "possible_words": {
+  "what": "Instead of the words of a possible client, section 5, rule 10",
+  "words": [
+   {
+    "from": null,
+    "text": "The client wrote about the application. Ask New Business."
+   }
+  ]
+ },
+ "possible_field": {
+  "what": "Instead of a detail of a possible client, section 5, rule 9",
+  "words": [
+   {
+    "from": null,
+    "text": "Ask New Business"
+   }
+  ]
+ },
+ "possible_counted": {
+  "what": "Line beside a count of clients",
+  "words": [
+   {
+    "from": null,
+    "text": "Not open yet: {count} of them."
+   }
+  ]
+ },
+ "closed_counted": {
+  "what": "Line beside a count of clients",
+  "words": [
+   {
+    "from": null,
+    "text": "Application closed: {count} of them."
+   }
+  ]
+ },
+ "possible_no_draft": {
+  "what": "Instead of a draft reply to a possible client, change-new-clients.md",
+  "words": [
+   {
+    "from": null,
+    "text": "This client's account is not open yet. New Business answers in \"New clients\"."
+   }
+  ]
+ },
+ "new_clients_practice": {
+  "what": "On the page of a client who came through New clients, until the section is joined with the real checks and the policy admin system",
+  "words": [
+   {
+    "from": null,
+    "text": "Practice version: the answers of the checks and the new account are prepared practice answers. No real account was opened."
+   }
+  ]
+ },
+ "new_clients_not_reached": {
+  "what": "The part behind New clients does not answer",
+  "words": [
+   {
+    "from": null,
+    "text": "New clients can't be reached at the moment. Nothing is sent or opened until it is back."
+   }
+  ]
+ },
+ "checks_have_started": {
+  "what": "A new client can't be undone any more, CHG-06",
+  "words": [
+   {
+    "from": null,
+    "text": "The checks of this application have started, so the client can't be undone. New Business closes the application in \"New clients\"."
+   }
+  ]
+ },
+ "prepared_is_old": {
+  "what": "A prepared change that does not fit the record any more",
+  "words": [
+   {
+    "from": null,
+    "text": "Our record has changed since this was prepared, or the account is not \"Not open yet\" any more. Nothing was changed."
+   }
+  ]
+ },
+ "rest_of_form_open": {
+  "what": "On the page of a scanned form, when a box of the part is empty and nobody said that the form is empty there",
+  "words": [
+   {
+    "from": null,
+    "text": "One or more boxes under \"For the application\" are still open. Type what the form says, or choose \"It is empty on the form\"."
+   }
+  ]
+ },
+ "rest_of_form_follows": {
+  "what": "On the page of a scanned form, when the part has not read it yet",
+  "words": [
+   {
+    "from": null,
+    "text": "The first payment and the rest of the form are still being read. They follow in \"New clients\"."
+   }
+  ]
+ },
+ "applications_not_open": {
+  "what": "Another tool cannot be reached",
+  "words": [
+   {
+    "from": null,
+    "text": "I could not open the applications of new clients, so this answer leaves them out."
+   }
+  ]
+ },
+ "portal_danger": {
+  "what": "Task for a message of the client portal that sounds like danger",
+  "words": [
+   {
+    "from": null,
+    "text": "Read the client's message on the portal now: somebody may be in danger"
+   }
+  ]
+ },
+ "portal_pressure": {
+  "what": "Task for a message of the client portal about a caller",
+  "words": [
+   {
+    "from": null,
+    "text": "Phone the client now, on the number that we hold: a caller may be telling them what to do"
+   }
+  ]
+ },
+ "portal_support": {
+  "what": "Task for a message of the client portal about support",
+  "words": [
+   {
+    "from": null,
+    "text": "Read the client's message on the portal: they may need support"
+   }
+  ]
+ },
+ "portal_data": {
+  "what": "Task for the Data Protection Officer, for a message of the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "The client asks for their personal data: read the message on the portal"
+   }
+  ]
+ },
+ "portal_letter": {
+  "what": "Task for the Data Protection Officer, for a message of the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "The client got a letter of somebody else: read the message on the portal"
+   }
+  ]
+ },
+ "portal_not_sorted": {
+  "what": "Task for a message that the client portal could not sort",
+  "words": [
+   {
+    "from": null,
+    "text": "Read the client's message on the portal and see who should answer it"
+   }
+  ]
+ },
+ "portal_case": {
+  "what": "Task for a warning from the form for money of the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "Phone the client now, on the number that we hold: they said that somebody asked them to move money or told them what to write. Account: {account}. Amount: {amount}"
+   }
+  ]
+ },
+ "portal_stop": {
+  "what": "Task for a request that the client wants to stop on the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "The client asks on the portal to stop the request {number}"
+   }
+  ]
+ },
+ "portal_not_shown": {
+  "what": "In the contact entry of a reply that the client portal did not show",
+  "words": [
+   {
+    "from": null,
+    "text": "This was not shown to the client on the portal."
+   }
+  ]
+ },
+ "portal_write_again": {
+  "what": "Task for the writer of a reply that the client portal did not show",
+  "words": [
+   {
+    "from": null,
+    "text": "The client did not see the reply {number}. Write it again. Why the portal stopped it: {reason}"
+   }
+  ]
+ },
+ "portal_wishes": {
+  "what": "Task for a wishes form of the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "A new wishes form came from the portal."
+   }
+  ]
+ },
+ "portal_wishes_check": {
+  "what": "Beside a wishes form, also in the PDF with the data of one person",
+  "words": [
+   {
+    "from": null,
+    "text": "Names other people. Check before you send this."
+   }
+  ]
+ },
+ "portal_paper_of_other": {
+  "what": "Reason why a paper needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "{client} sent this on the portal, and the paper does not clearly belong to {client}."
+   }
+  ]
+ },
+ "portal_application": {
+  "what": "Reason why a form or a paper from the portal needs a person",
+  "words": [
+   {
+    "from": null,
+    "text": "This came with application {number} from the portal, where anybody can apply without a sign-in. A person always looks at it."
+   }
+  ]
+ },
+ "portal_no_application": {
+  "what": "In the list of added papers, after a day",
+  "words": [
+   {
+    "from": null,
+    "text": "Nobody sent an application with this paper, so it was deleted."
+   }
+  ]
+ },
+ "portal_paper_asked": {
+  "what": "Task for the person who asked for a paper on the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "Check that the client has sent this on the portal: {paper}"
+   }
+  ]
+ },
+ "portal_other_value": {
+  "what": "Beside a change from the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "The client saw another value on the portal: {old}. Find out why before you confirm."
+   }
+  ]
+ },
+ "portal_change_ended": {
+  "what": "Letter to the address that we hold, when nobody could check a change from the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "You asked us on the client portal to change your {what}. We tried to reach you to check this and could not, so nothing was changed. If you still want the change, or if you did not ask for it, please call us."
+   }
+  ]
+ },
+ "portal_message_stays": {
+  "what": "Reason why a message of the client portal cannot be undone",
+  "words": [
+   {
+    "from": null,
+    "text": "The client sees this message on the portal, so it stays in the record."
+   }
+  ]
+ },
+ "portal_sorted_as": {
+  "what": "Hint beside a message of the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "Sorted by the portal as: {about}."
+   }
+  ]
+ },
+ "portal_reply": {
+  "what": "On the page of a reply to a message from the client portal",
+  "words": [
+   {
+    "from": null,
+    "text": "The client reads it on the portal. Nothing goes out by email."
+   }
+  ]
+ }
+}

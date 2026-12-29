@@ -1,0 +1,234 @@
+{
+ "about": "Which tool uses which field and which company document, and who may change each field. No client data. The Ask box reads it like any other source. Check F30 compares it with the real files of each tool. The CRM holds every list and field of fields.json.",
+ "who_may_change": {
+  "Client": "Customer Services, Client Care and New Business",
+  "Linked person": "Customer Services, Client Care and New Business",
+  "Contact": "Customer Services, Client Care and New Business",
+  "Task": "Customer Services, Client Care and New Business",
+  "Support note": "Client Care",
+  "Permission to speak": "Client Care, after a person checked the paper",
+  "Paper": "Customer Services, Client Care and New Business",
+  "Withdrawal": "Nobody for now",
+  "Transfer": "Nobody for now",
+  "Charge": "Nobody for now",
+  "Address change": "Customer Services, Client Care and New Business",
+  "Change": "Nobody. The app writes it",
+  "Saved by the AI": "Nobody. The app writes it",
+  "Suggestion of the AI": "Nobody. The app writes it"
+ },
+ "documents": {
+  "01": "Welcome guide",
+  "02": "Teams and who does what",
+  "03": "Staff handbook",
+  "04": "Expenses policy",
+  "05": "Personal pension guide",
+  "06": "Stocks and shares ISA guide",
+  "07": "Fees and charges",
+  "08": "New product launch plan",
+  "09": "Taking on a new client",
+  "10": "Client document checklist",
+  "11": "Withdrawals procedure",
+  "12": "Pension transfers procedure",
+  "13": "Complaints procedure",
+  "14": "Helping vulnerable clients",
+  "15": "Service standards",
+  "16": "Anti-money laundering policy",
+  "17": "Client risk scoring method",
+  "18": "Data protection policy",
+  "19": "Rules for adverts and marketing",
+  "20": "Reporting suspicious activity",
+  "21": "How we run change",
+  "22": "Client portal requirements",
+  "23": "Workshop notes withdrawal limit",
+  "24": "Project list and budgets",
+  "25": "Sanctions and PEP screening procedure",
+  "26": "Client review procedure"
+ },
+ "tools": {
+  "CRM": {
+   "fields": "all",
+   "documents": [
+    "02",
+    "09",
+    "10",
+    "11",
+    "14",
+    "15",
+    "16"
+   ]
+  },
+  "AML agent": {
+   "fields": {
+    "Client": [
+     "Client ID",
+     "Client name",
+     "Client type",
+     "Product",
+     "Amount (pounds)",
+     "Country",
+     "Client since",
+     "How we met",
+     "Regulated firm?",
+     "Source of wealth (as told by the client)"
+    ],
+    "Linked person": [
+     "Person ID",
+     "Client ID",
+     "Role",
+     "Full name",
+     "Date of birth",
+     "Nationality",
+     "Country",
+     "Address",
+     "Share owned (%)",
+     "Job"
+    ],
+    "Paper": [
+     "Paper ID",
+     "Client ID",
+     "Person ID",
+     "Type of paper",
+     "Issue date",
+     "Expiry date",
+     "File"
+    ]
+   },
+   "documents": [
+    "09",
+    "10",
+    "16",
+    "17",
+    "25",
+    "26"
+   ]
+  },
+  "Complaints agent": {
+   "fields": {
+    "Client": [
+     "Client ID",
+     "Client name",
+     "Client type",
+     "Product",
+     "Client since",
+     "Main contact",
+     "Email address",
+     "Phone number",
+     "Prefers"
+    ],
+    "Linked person": [
+     "Client ID",
+     "Role",
+     "Full name",
+     "Date of birth",
+     "Address"
+    ],
+    "Contact": [
+     "Contact ID",
+     "Client ID",
+     "Date",
+     "How",
+     "Direction",
+     "What was said or sent",
+     "Call back promised for",
+     "Call back made on",
+     "Answered after (seconds)"
+    ],
+    "Withdrawal": [
+     "Withdrawal ID",
+     "Client ID",
+     "Product",
+     "Amount asked for (pounds)",
+     "Date asked",
+     "Same-day payment?",
+     "Time approved",
+     "Date paid",
+     "Amount paid (pounds)",
+     "Status",
+     "Note"
+    ],
+    "Transfer": [
+     "Transfer ID",
+     "Client ID",
+     "In or out",
+     "Amount (pounds)",
+     "Full papers received",
+     "Date finished",
+     "Status",
+     "Last update sent to client"
+    ],
+    "Charge": [
+     "Charge ID",
+     "Client ID",
+     "Service",
+     "Date taken",
+     "Amount (pounds)",
+     "Did the client ask for the service?",
+     "Note"
+    ],
+    "Address change": [
+     "Address change ID",
+     "Client ID",
+     "New address",
+     "Date asked",
+     "Date changed"
+    ]
+   },
+   "documents": [
+    "07",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "18",
+    "23"
+   ]
+  },
+  "Company assistant": {
+   "fields": {},
+   "documents": "all"
+  }
+ },
+ "about_prepared_for": "Tools that will read the CRM through its link, but are not connected yet. The Ask box does not count them. Core admin asks for the days of the last changes (CHG-13), and onboarding for the papers (ADD-19, ADD-20). More fields come with their change specifications.",
+ "prepared_for": {
+  "Core admin system": {
+   "fields": {
+    "Client": [
+     "Client ID",
+     "Client name",
+     "Client type",
+     "Product",
+     "Main contact",
+     "Email address",
+     "Email address changed on",
+     "Phone number",
+     "Phone number changed on"
+    ],
+    "Linked person": [
+     "Person ID",
+     "Client ID",
+     "Role",
+     "Full name",
+     "Date of birth",
+     "Address",
+     "Address changed on"
+    ]
+   }
+  },
+  "Onboarding": {
+   "fields": {
+    "Paper": [
+     "Paper ID",
+     "Client ID",
+     "Person ID",
+     "Type of paper",
+     "Issue date",
+     "Expiry date",
+     "File",
+     "Original sent by post",
+     "Came with email"
+    ]
+   }
+  }
+ }
+}

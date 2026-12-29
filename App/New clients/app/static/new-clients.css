@@ -1,0 +1,35 @@
+/* The CRM shows our pages inside its own frame, with its colors, sizes, tables, buttons and boxes to type in (base.css, staff.css and crm.css there).
+   Here is only what the CRM does not have, or what it uses for something else. Every line begins with .new-clients, so nothing of the CRM changes. */
+.new-clients h1{margin-bottom:.8rem}
+.new-clients .row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;align-items:end}
+
+/* One sentence says what is needed, and the path shows where the application stands */
+.new-clients .why{list-style:none;margin:0 0 1rem;font-size:1.05rem;font-weight:600;max-width:60rem}
+.new-clients .path{display:flex;list-style:none;padding:0;margin:0 0 1.8rem;max-width:60rem}
+.new-clients .path li{position:relative;flex:1 1 0;padding:1.7rem .8rem 0 0;color:var(--soft)}
+.new-clients .path li:before{content:"";position:absolute;left:0;top:0;width:1.1rem;height:1.1rem;border:2px solid var(--edge);border-radius:.6rem 0 .6rem 0;background:#fff}.new-clients .path li:not(:last-child):after{content:"";position:absolute;left:1.5rem;right:.4rem;top:.5rem;height:2px;background:var(--line)}
+.new-clients .path strong{display:block;font-weight:600}.new-clients .path .done{color:var(--ink)}.new-clients .path [aria-current]{color:var(--main)}.new-clients .path :is(.done,[aria-current]):before{background:var(--main);border-color:var(--main)}
+
+/* Small grey labels and bold details, as in "Key information" of the CRM */
+.new-clients .facts dt{font-size:.86rem;font-weight:400;color:var(--soft);padding-top:.6rem}.new-clients .facts dd{font-weight:600}
+
+/* The form or an email on the left, and what a person decides on the right */
+.new-clients .two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:2.4rem;align-items:start}
+.new-clients .two>section>h2:first-child{margin-top:0}.new-clients .two>section>:last-child{margin-bottom:0}
+.new-clients .paper{position:static;display:block;max-width:100%;border:1px solid var(--line);border-radius:var(--r);margin-bottom:.8rem}
+.new-clients .words{white-space:pre-wrap;overflow-wrap:anywhere;max-width:60rem;padding:.8rem 1rem;border-radius:var(--r);background:var(--mist);margin-bottom:1rem}
+
+/* Boxes to choose from. A long sentence stays beside its box */
+.new-clients .choice{display:flex;gap:.6rem;align-items:start;margin:0;padding:.4rem 0;overflow-wrap:anywhere}
+.new-clients .choice input{flex:none;width:1.1rem;height:1.1rem;min-height:0;margin:.2rem 0 0;accent-color:var(--main)}.new-clients .choice small{display:block;color:var(--soft);font-size:.92rem}
+.new-clients .other{margin:0 0 .6rem 1.7rem}.new-clients .other input,.new-clients .below{display:block;margin:.2rem 0 0;font-weight:400}.new-clients .other input{width:100%}
+.new-clients fieldset{max-width:60rem}.new-clients legend{font-weight:600;padding:0 .4rem}.new-clients label select{font-weight:400}
+.new-clients textarea{max-width:60rem;min-height:9rem}.new-clients details{margin-bottom:.8rem}.new-clients summary{padding:.3rem 0}
+.new-clients ul:not([class]){list-style:disc;padding-left:1.3rem;margin-bottom:.8rem;max-width:60rem}
+.new-clients td .quiet{min-height:2.15rem;padding:.1rem .8rem;white-space:nowrap}.new-clients td form{display:inline-block;margin:0 0 0 .6rem}
+
+@media(max-width:860px){.new-clients .two{grid-template-columns:minmax(0,1fr)}.new-clients td .quiet{min-height:2.95rem}.new-clients .choice{padding:.6rem 0}}
+@media(max-width:600px){.new-clients .path{display:block}.new-clients .path li{display:flex;justify-content:space-between;padding:0 0 .9rem 2rem}.new-clients .path li:not(:last-child):after{left:.5rem;right:auto;top:1.3rem;bottom:0;height:auto;width:2px}}
+
+/* A date or "Not complete yet" at the end of a line, without breaking into three */
+.new-clients .list td:last-child{min-width:8.5rem}

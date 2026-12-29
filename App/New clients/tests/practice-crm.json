@@ -1,0 +1,3004 @@
+{
+ "PA-01": {
+  "client": {
+   "client_id": "FW3001",
+   "client_name": "Tamsin Orchardleigh",
+   "client_type": "Individual",
+   "product": "Stocks and Shares ISA",
+   "amount": 5000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Tamsin Orchardleigh",
+   "email": "tamsin.orchardleigh@mail.example",
+   "phone": "07700 900401",
+   "prefers": "Email",
+   "source_of_wealth": "Savings from my salary."
+  },
+  "people": [
+   {
+    "person_id": "FW3001-1",
+    "client_id": "FW3001",
+    "full_name": "Tamsin Orchardleigh",
+    "date_of_birth": "1986-05-17",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "12 Millbrook Close, Marlow Sands, MZ1 4RT",
+    "job": "Optician",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3001-P01",
+    "client_id": "FW3001",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-02",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3001-P02",
+    "client_id": "FW3001",
+    "person_id": "FW3001-1",
+    "type": "Passport",
+    "issue_date": "2021-05-14",
+    "expiry_date": "2031-05-14",
+    "file": "02 Passport, Tamsin Orchardleigh.pdf",
+    "read": {
+     "full_name": "Tamsin Orchardleigh",
+     "date_of_birth": "1986-05-17",
+     "nationality": "United Kingdom",
+     "issue_date": "2021-05-14",
+     "expiry_date": "2031-05-14"
+    }
+   },
+   {
+    "paper_id": "FW3001-P03",
+    "client_id": "FW3001",
+    "person_id": "FW3001-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-01",
+    "expiry_date": null,
+    "file": "03 Proof of address, Tamsin Orchardleigh.pdf",
+    "read": {
+     "full_name": "Tamsin Orchardleigh",
+     "address": "12 Millbrook Close, Marlow Sands, MZ1 4RT",
+     "issue_date": "2026-12-01"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-01"
+   }
+  ]
+ },
+ "PA-02": {
+  "client": {
+   "client_id": "FW3002",
+   "client_name": "Callum Brathwick",
+   "client_type": "Individual",
+   "product": "Personal Pension",
+   "amount": 24000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Callum Brathwick",
+   "email": "callum.brathwick@mail.example",
+   "phone": "07700 900402",
+   "prefers": "Email",
+   "source_of_wealth": "Part of my monthly salary."
+  },
+  "people": [
+   {
+    "person_id": "FW3002-1",
+    "client_id": "FW3002",
+    "full_name": "Callum Brathwick",
+    "date_of_birth": "1979-09-03",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "58 Elm Terrace, Oakenford, OQ7 9LD",
+    "job": "Train driver",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3002-P01",
+    "client_id": "FW3002",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-29",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3002-P02",
+    "client_id": "FW3002",
+    "person_id": "FW3002-1",
+    "type": "Passport",
+    "issue_date": "2019-03-03",
+    "expiry_date": "2029-03-03",
+    "file": "02 Passport, Callum Brathwick.jpg",
+    "read": {
+     "full_name": "Callum Brathwick",
+     "date_of_birth": "1979-09-03",
+     "nationality": "United Kingdom",
+     "issue_date": "2019-03-03",
+     "expiry_date": "2029-03-03"
+    }
+   },
+   {
+    "paper_id": "FW3002-P03",
+    "client_id": "FW3002",
+    "person_id": "FW3002-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-10",
+    "expiry_date": null,
+    "file": "03 Proof of address, Callum Brathwick.jpg",
+    "read": {
+     "full_name": "Callum Brathwick",
+     "address": "58 Elm Terrace, Oakenford, OQ7 9LD",
+     "issue_date": "2026-12-10"
+    }
+   }
+  ],
+  "confirmed": false,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-02"
+   }
+  ]
+ },
+ "PA-03": {
+  "client": {
+   "client_id": "FW3003",
+   "client_name": "Noor Haverstock",
+   "client_type": "Individual",
+   "product": "Investment Account",
+   "amount": 12000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Noor Haverstock",
+   "email": "noor.haverstock@mail.example",
+   "phone": "07700 900403",
+   "prefers": "Email",
+   "source_of_wealth": "Savings from my work as an architect."
+  },
+  "people": [
+   {
+    "person_id": "FW3003-1",
+    "client_id": "FW3003",
+    "full_name": "Noor Haverstock",
+    "date_of_birth": "1991-02-22",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "9 Tanner Street, Stonewick, SV2 6HB",
+    "job": "Architect",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3003-P01",
+    "client_id": "FW3003",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-30",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3003-P02",
+    "client_id": "FW3003",
+    "person_id": "FW3003-1",
+    "type": "Driving licence",
+    "issue_date": "2023-08-20",
+    "expiry_date": "2033-08-20",
+    "file": "02 Driving licence, Noor Haverstock.pdf",
+    "read": {
+     "full_name": "Noor Haverstock",
+     "date_of_birth": "1991-02-22",
+     "address": "9 Tanner Street, Stonewick, SV2 6HB",
+     "issue_date": "2023-08-20",
+     "expiry_date": "2033-08-20"
+    }
+   },
+   {
+    "paper_id": "FW3003-P03",
+    "client_id": "FW3003",
+    "person_id": "FW3003-1",
+    "type": "Proof of address",
+    "issue_date": "2026-10-04",
+    "expiry_date": null,
+    "file": "03 Proof of address, Noor Haverstock.pdf",
+    "read": {
+     "full_name": "Noor Haverstock",
+     "address": "9 Tanner Street, Stonewick, SV2 6HB",
+     "issue_date": "2026-10-04"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-03"
+   }
+  ]
+ },
+ "PA-04": {
+  "client": {
+   "client_id": "FW3004",
+   "client_name": "Piers and Delia Wetherlam",
+   "client_type": "Joint clients",
+   "product": "Investment Account",
+   "amount": 90000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "In person",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Delia Wetherlam",
+   "email": "delia.wetherlam@mail.example",
+   "phone": "07700 900404",
+   "prefers": "Email",
+   "source_of_wealth": "Sale of our cottage in Marlow Sands in October 2026."
+  },
+  "people": [
+   {
+    "person_id": "FW3004-1",
+    "client_id": "FW3004",
+    "full_name": "Piers Wetherlam",
+    "date_of_birth": "1970-04-06",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "140 Harbour Walk, Thornby Vale, TV5 1NE",
+    "job": "Vet",
+    "role": "Client",
+    "share_owned": null
+   },
+   {
+    "person_id": "FW3004-2",
+    "client_id": "FW3004",
+    "full_name": "Delia Wetherlam",
+    "date_of_birth": "1973-07-28",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "140 Harbour Walk, Thornby Vale, TV5 1NE",
+    "job": "Bookseller",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3004-P01",
+    "client_id": "FW3004",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-28",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3004-P02",
+    "client_id": "FW3004",
+    "person_id": "FW3004-1",
+    "type": "Passport",
+    "issue_date": "2017-01-04",
+    "expiry_date": "2027-01-04",
+    "file": "02 Passport, Piers Wetherlam.pdf",
+    "read": {
+     "full_name": "Piers Wetherlam",
+     "date_of_birth": "1970-04-06",
+     "nationality": "United Kingdom",
+     "issue_date": "2017-01-04",
+     "expiry_date": "2027-01-04"
+    }
+   },
+   {
+    "paper_id": "FW3004-P03",
+    "client_id": "FW3004",
+    "person_id": "FW3004-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-15",
+    "expiry_date": null,
+    "file": "03 Proof of address, Piers Wetherlam.pdf",
+    "read": {
+     "full_name": "Piers Wetherlam",
+     "address": "140 Harbour Walk, Thornby Vale, TV5 1NE",
+     "issue_date": "2026-12-15"
+    }
+   },
+   {
+    "paper_id": "FW3004-P04",
+    "client_id": "FW3004",
+    "person_id": "FW3004-2",
+    "type": "Passport",
+    "issue_date": "2024-09-09",
+    "expiry_date": "2034-09-09",
+    "file": "04 Passport, Delia Wetherlam.pdf",
+    "read": {
+     "full_name": "Delia Wetherlam",
+     "date_of_birth": "1973-07-28",
+     "nationality": "United Kingdom",
+     "issue_date": "2024-09-09",
+     "expiry_date": "2034-09-09"
+    }
+   },
+   {
+    "paper_id": "FW3004-P05",
+    "client_id": "FW3004",
+    "person_id": "FW3004-2",
+    "type": "Proof of address",
+    "issue_date": "2026-12-15",
+    "expiry_date": null,
+    "file": "05 Proof of address, Delia Wetherlam.pdf",
+    "read": {
+     "full_name": "Delia Wetherlam",
+     "address": "140 Harbour Walk, Thornby Vale, TV5 1NE",
+     "issue_date": "2026-12-15"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-04"
+   }
+  ]
+ },
+ "PA-05": {
+  "client": {
+   "client_id": "FW3005",
+   "client_name": "Greyfold Pumps Ltd",
+   "client_type": "Company",
+   "product": "Investment Account",
+   "amount": 80000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": "No",
+   "status": "Not open yet",
+   "main_contact": "Anselm Greyfold",
+   "email": "anselm.greyfold@mail.example",
+   "phone": "07700 900405",
+   "prefers": "Email",
+   "source_of_wealth": "Profits of the company from 2024 to 2026."
+  },
+  "people": [
+   {
+    "person_id": "FW3005-1",
+    "client_id": "FW3005",
+    "full_name": "Anselm Greyfold",
+    "date_of_birth": "1968-03-09",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "27 Beacon Hill, Fernbridge, FB3 2QA",
+    "job": "Engineer",
+    "role": "Director and owner",
+    "share_owned": 60
+   },
+   {
+    "person_id": "FW3005-2",
+    "client_id": "FW3005",
+    "full_name": "Bridget Sallowby",
+    "date_of_birth": "1975-11-15",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "4 Priory Gardens, Marlow Sands, MZ1 4RT",
+    "job": "Accountant",
+    "role": "Director and owner",
+    "share_owned": 25
+   },
+   {
+    "person_id": "FW3005-3",
+    "client_id": "FW3005",
+    "full_name": "Corey Penwick",
+    "date_of_birth": "1988-06-01",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "81 Larkfield Row, Fernbridge, FB3 2QA",
+    "job": "Electrician",
+    "role": "Owner",
+    "share_owned": 15
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3005-P01",
+    "client_id": "FW3005",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-22",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3005-P02",
+    "client_id": "FW3005",
+    "person_id": null,
+    "type": "Certificate of incorporation",
+    "issue_date": "2011-04-11",
+    "expiry_date": null,
+    "file": "02 Certificate of incorporation.pdf",
+    "read": {
+     "company": "Greyfold Pumps Ltd",
+     "issue_date": "2011-04-11"
+    }
+   },
+   {
+    "paper_id": "FW3005-P03",
+    "client_id": "FW3005",
+    "person_id": null,
+    "type": "List of directors",
+    "issue_date": "2026-12-14",
+    "expiry_date": null,
+    "file": "03 List of directors.pdf",
+    "read": {
+     "company": "Greyfold Pumps Ltd",
+     "issue_date": "2026-12-14"
+    }
+   },
+   {
+    "paper_id": "FW3005-P04",
+    "client_id": "FW3005",
+    "person_id": null,
+    "type": "List of owners",
+    "issue_date": "2026-12-14",
+    "expiry_date": null,
+    "file": "04 List of owners.pdf",
+    "read": {
+     "company": "Greyfold Pumps Ltd",
+     "issue_date": "2026-12-14"
+    }
+   },
+   {
+    "paper_id": "FW3005-P05",
+    "client_id": "FW3005",
+    "person_id": "FW3005-1",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "05 Passport, Anselm Greyfold.pdf",
+    "read": {
+     "full_name": "Anselm Greyfold",
+     "date_of_birth": "1968-03-09",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3005-P06",
+    "client_id": "FW3005",
+    "person_id": "FW3005-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "06 Proof of address, Anselm Greyfold.pdf",
+    "read": {
+     "full_name": "Anselm Greyfold",
+     "address": "27 Beacon Hill, Fernbridge, FB3 2QA",
+     "issue_date": "2026-12-02"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-05"
+   }
+  ]
+ },
+ "PA-06": {
+  "client": {
+   "client_id": "FW3006",
+   "client_name": "The Thornleigh Trust",
+   "client_type": "Trust",
+   "product": "Investment Account",
+   "amount": 140000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "In person",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Rupert Thornleigh",
+   "email": "rupert.thornleigh@mail.example",
+   "phone": "07700 900406",
+   "prefers": "Email",
+   "source_of_wealth": "Agnes sold her share of a garden centre in 2023."
+  },
+  "people": [
+   {
+    "person_id": "FW3006-1",
+    "client_id": "FW3006",
+    "full_name": "Agnes Thornleigh",
+    "date_of_birth": "1948-08-19",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "66 Orchard View, Thornby Vale, TV5 1NE",
+    "job": "Retired",
+    "role": "Settlor",
+    "share_owned": null
+   },
+   {
+    "person_id": "FW3006-2",
+    "client_id": "FW3006",
+    "full_name": "Rupert Thornleigh",
+    "date_of_birth": "1976-01-30",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "66 Orchard View, Thornby Vale, TV5 1NE",
+    "job": "Surveyor",
+    "role": "Trustee",
+    "share_owned": null
+   },
+   {
+    "person_id": "FW3006-3",
+    "client_id": "FW3006",
+    "full_name": "Elodie Marchmont",
+    "date_of_birth": "1969-12-12",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "15 Weavers Lane, Stonewick, SV2 6HB",
+    "job": "Solicitor",
+    "role": "Trustee",
+    "share_owned": null
+   },
+   {
+    "person_id": "FW3006-4",
+    "client_id": "FW3006",
+    "full_name": "Milo Thornleigh",
+    "date_of_birth": "2017-10-08",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "66 Orchard View, Thornby Vale, TV5 1NE",
+    "job": null,
+    "role": "Beneficiary",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3006-P01",
+    "client_id": "FW3006",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-19",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3006-P02",
+    "client_id": "FW3006",
+    "person_id": null,
+    "type": "Trust deed",
+    "issue_date": "2026-11-02",
+    "expiry_date": null,
+    "file": "02 Trust deed.pdf",
+    "read": {
+     "trust": "The Thornleigh Trust",
+     "issue_date": "2026-11-02"
+    }
+   },
+   {
+    "paper_id": "FW3006-P03",
+    "client_id": "FW3006",
+    "person_id": "FW3006-1",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "03 Passport, Agnes Thornleigh.pdf",
+    "read": {
+     "full_name": "Agnes Thornleigh",
+     "date_of_birth": "1948-08-19",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3006-P04",
+    "client_id": "FW3006",
+    "person_id": "FW3006-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "04 Proof of address, Agnes Thornleigh.pdf",
+    "read": {
+     "full_name": "Agnes Thornleigh",
+     "address": "66 Orchard View, Thornby Vale, TV5 1NE",
+     "issue_date": "2026-12-02"
+    }
+   },
+   {
+    "paper_id": "FW3006-P05",
+    "client_id": "FW3006",
+    "person_id": "FW3006-2",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "05 Passport, Rupert Thornleigh.pdf",
+    "read": {
+     "full_name": "Rupert Thornleigh",
+     "date_of_birth": "1976-01-30",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3006-P06",
+    "client_id": "FW3006",
+    "person_id": "FW3006-2",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "06 Proof of address, Rupert Thornleigh.pdf",
+    "read": {
+     "full_name": "Rupert Thornleigh",
+     "address": "66 Orchard View, Thornby Vale, TV5 1NE",
+     "issue_date": "2026-12-02"
+    }
+   },
+   {
+    "paper_id": "FW3006-P07",
+    "client_id": "FW3006",
+    "person_id": "FW3006-3",
+    "type": "Passport",
+    "issue_date": "2020-07-17",
+    "expiry_date": "2030-07-17",
+    "file": "07 Passport, Elodie Marchmont.pdf",
+    "read": {
+     "full_name": "Elodie Marchmont",
+     "date_of_birth": "1969-12-12",
+     "nationality": "United Kingdom",
+     "issue_date": "2020-07-17",
+     "expiry_date": "2030-07-17"
+    }
+   },
+   {
+    "paper_id": "FW3006-P08",
+    "client_id": "FW3006",
+    "person_id": "FW3006-3",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "08 Proof of address, Elodie Marchmont.pdf",
+    "read": {
+     "full_name": "Elodie Marchmont",
+     "address": "15 Weavers Lane, Stonewick, SV2 6HB",
+     "issue_date": "2026-12-02"
+    }
+   },
+   {
+    "paper_id": "FW3006-P09",
+    "client_id": "FW3006",
+    "person_id": "FW3006-4",
+    "type": "Birth certificate",
+    "issue_date": "2017-10-20",
+    "expiry_date": null,
+    "file": "09 Birth certificate, Milo Thornleigh.pdf",
+    "read": {
+     "full_name": "Milo Thornleigh",
+     "date_of_birth": "2017-10-08",
+     "issue_date": "2017-10-20"
+    }
+   },
+   {
+    "paper_id": "FW3006-P10",
+    "client_id": "FW3006",
+    "person_id": "FW3006-4",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "10 Proof of address, Milo Thornleigh.pdf",
+    "read": {
+     "full_name": "Milo Thornleigh",
+     "address": "66 Orchard View, Thornby Vale, TV5 1NE",
+     "issue_date": "2026-12-02"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-06"
+   }
+  ]
+ },
+ "PA-07": {
+  "client": {
+   "client_id": "FW3007",
+   "client_name": "Overbury Asset Partners Ltd",
+   "client_type": "Company",
+   "product": "Investment Account",
+   "amount": 400000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": "Yes",
+   "status": "Not open yet",
+   "main_contact": "Saskia Trevanion",
+   "email": "saskia.trevanion@mail.example",
+   "phone": "07700 900407",
+   "prefers": "Email",
+   "source_of_wealth": "The firm's own reserves, built up from fees since 2009."
+  },
+  "people": [
+   {
+    "person_id": "FW3007-1",
+    "client_id": "FW3007",
+    "full_name": "Giles Overbury",
+    "date_of_birth": "1964-05-25",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "7 Station Parade, Oakenford, OQ7 9LD",
+    "job": "Fund manager",
+    "role": "Director and owner",
+    "share_owned": 70
+   },
+   {
+    "person_id": "FW3007-2",
+    "client_id": "FW3007",
+    "full_name": "Saskia Trevanion",
+    "date_of_birth": "1972-02-04",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "32 Harbour Walk, Thornby Vale, TV5 1NE",
+    "job": "Actuary",
+    "role": "Director and owner",
+    "share_owned": 30
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3007-P01",
+    "client_id": "FW3007",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-21",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3007-P02",
+    "client_id": "FW3007",
+    "person_id": null,
+    "type": "Certificate of incorporation",
+    "issue_date": "2009-09-30",
+    "expiry_date": null,
+    "file": "02 Certificate of incorporation.pdf",
+    "read": {
+     "company": "Overbury Asset Partners Ltd",
+     "issue_date": "2009-09-30"
+    }
+   },
+   {
+    "paper_id": "FW3007-P03",
+    "client_id": "FW3007",
+    "person_id": null,
+    "type": "List of directors",
+    "issue_date": "2026-12-10",
+    "expiry_date": null,
+    "file": "03 List of directors.pdf",
+    "read": {
+     "company": "Overbury Asset Partners Ltd",
+     "issue_date": "2026-12-10"
+    }
+   },
+   {
+    "paper_id": "FW3007-P04",
+    "client_id": "FW3007",
+    "person_id": null,
+    "type": "List of owners",
+    "issue_date": "2026-12-10",
+    "expiry_date": null,
+    "file": "04 List of owners.pdf",
+    "read": {
+     "company": "Overbury Asset Partners Ltd",
+     "issue_date": "2026-12-10"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-07"
+   }
+  ]
+ },
+ "PA-08": {
+  "client": {
+   "client_id": "FW3008",
+   "client_name": "Winifred Castleton",
+   "client_type": "Individual",
+   "product": "Personal Pension",
+   "amount": 82000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Winifred Castleton",
+   "email": "winifred.castleton@mail.example",
+   "phone": "07700 900408",
+   "prefers": "Email",
+   "source_of_wealth": "My teacher's pension from a former employer."
+  },
+  "people": [
+   {
+    "person_id": "FW3008-1",
+    "client_id": "FW3008",
+    "full_name": "Winifred Castleton",
+    "date_of_birth": "1952-01-05",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "21 Beacon Hill, Fernbridge, FB3 2QA",
+    "job": "Retired teacher",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3008-P01",
+    "client_id": "FW3008",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-31",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3008-P02",
+    "client_id": "FW3008",
+    "person_id": "FW3008-1",
+    "type": "Passport",
+    "issue_date": "2018-02-02",
+    "expiry_date": "2028-02-02",
+    "file": "02 Passport, Winifred Castleton.pdf",
+    "read": {
+     "full_name": "Winifred Castleton",
+     "date_of_birth": "1952-01-05",
+     "nationality": "United Kingdom",
+     "issue_date": "2018-02-02",
+     "expiry_date": "2028-02-02"
+    }
+   },
+   {
+    "paper_id": "FW3008-P03",
+    "client_id": "FW3008",
+    "person_id": "FW3008-1",
+    "type": "Proof of address",
+    "issue_date": "2026-11-20",
+    "expiry_date": null,
+    "file": "03 Proof of address, Winifred Castleton.pdf",
+    "read": {
+     "full_name": "Winifred Castleton",
+     "address": "21 Beacon Hill, Fernbridge, FB3 2QA",
+     "issue_date": "2026-11-20"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-08"
+   }
+  ]
+ },
+ "PA-09": {
+  "client": {
+   "client_id": "FW3009",
+   "client_name": "Jago Rosewarne",
+   "client_type": "Individual",
+   "product": "Stocks and Shares ISA",
+   "amount": 20000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Jago Rosewarne",
+   "email": "jago.rosewarne@mail.example",
+   "phone": "07700 900409",
+   "prefers": "Email",
+   "source_of_wealth": "Money from selling my food van in November 2026."
+  },
+  "people": [
+   {
+    "person_id": "FW3009-1",
+    "client_id": "FW3009",
+    "full_name": "Jago Rosewarne",
+    "date_of_birth": "1993-07-11",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "73 Millbrook Close, Marlow Sands, MZ1 4RT",
+    "job": "Chef",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3009-P01",
+    "client_id": "FW3009",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-03",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3009-P02",
+    "client_id": "FW3009",
+    "person_id": "FW3009-1",
+    "type": "Passport",
+    "issue_date": "2022-08-08",
+    "expiry_date": "2032-08-08",
+    "file": "02 Passport, Jago Rosewarne.pdf",
+    "read": {
+     "full_name": "Jago Rosewarne",
+     "date_of_birth": "1993-07-11",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-08-08",
+     "expiry_date": "2032-08-08"
+    }
+   },
+   {
+    "paper_id": "FW3009-P03",
+    "client_id": "FW3009",
+    "person_id": "FW3009-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-05",
+    "expiry_date": null,
+    "file": "03 Proof of address, Jago Rosewarne.pdf",
+    "read": {
+     "full_name": "Jago Rosewarne",
+     "address": "73 Millbrook Close, Marlow Sands, MZ1 4RT",
+     "issue_date": "2026-12-05"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-09"
+   }
+  ]
+ },
+ "PA-10": {
+  "client": {
+   "client_id": "FW3010",
+   "client_name": "Philippa Dunnock",
+   "client_type": "Individual",
+   "product": "Stocks and Shares ISA",
+   "amount": 3000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Philippa Dunnock",
+   "email": "philippa.dunnock@mail.example",
+   "phone": "07700 900410",
+   "prefers": "Email",
+   "source_of_wealth": "Part of my monthly salary."
+  },
+  "people": [
+   {
+    "person_id": "FW3010-1",
+    "client_id": "FW3010",
+    "full_name": "Philippa Dunnock",
+    "date_of_birth": "1984-10-26",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "18 Elm Terrace, Oakenford, OQ7 9LD",
+    "job": "Pharmacist",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3010-P01",
+    "client_id": "FW3010",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-02",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3010-P02",
+    "client_id": "FW3010",
+    "person_id": "FW3010-1",
+    "type": "Passport",
+    "issue_date": "2017-01-03",
+    "expiry_date": "2027-01-03",
+    "file": "02 Passport, Philippa Dunnock.pdf",
+    "read": {
+     "full_name": "Philippa Dunnock",
+     "date_of_birth": "1984-10-26",
+     "nationality": "United Kingdom",
+     "issue_date": "2017-01-03",
+     "expiry_date": "2027-01-03"
+    }
+   },
+   {
+    "paper_id": "FW3010-P03",
+    "client_id": "FW3010",
+    "person_id": "FW3010-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-18",
+    "expiry_date": null,
+    "file": "03 Proof of address, Philippa Dunnock.pdf",
+    "read": {
+     "full_name": "Philippa Dunnock",
+     "address": "18 Elm Terrace, Oakenford, OQ7 9LD",
+     "issue_date": "2026-12-18"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-10"
+   }
+  ]
+ },
+ "PA-11": {
+  "client": {
+   "client_id": "FW3011",
+   "client_name": "Ravi Kesteven",
+   "client_type": "Individual",
+   "product": "Personal Pension",
+   "amount": 6000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Ravi Kesteven",
+   "email": "ravi.kesteven@mail.example",
+   "phone": "07700 900411",
+   "prefers": "Email",
+   "source_of_wealth": "Part of my monthly salary."
+  },
+  "people": [
+   {
+    "person_id": "FW3011-1",
+    "client_id": "FW3011",
+    "full_name": "Ravi Kesteven",
+    "date_of_birth": "1981-03-14",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "50 Weavers Lane, Stonewick, SV2 6HB",
+    "job": "Bus driver",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3011-P01",
+    "client_id": "FW3011",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-30",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3011-P02",
+    "client_id": "FW3011",
+    "person_id": "FW3011-1",
+    "type": "Driving licence",
+    "issue_date": "2024-04-01",
+    "expiry_date": "2034-04-01",
+    "file": "02 Driving licence, Ravi Kesteven.pdf",
+    "read": {
+     "full_name": "Ravi Kesteven",
+     "date_of_birth": "1981-03-14",
+     "address": "50 Weavers Lane, Stonewick, SV2 6HB",
+     "issue_date": "2024-04-01",
+     "expiry_date": "2034-04-01"
+    }
+   },
+   {
+    "paper_id": "FW3011-P03",
+    "client_id": "FW3011",
+    "person_id": "FW3011-1",
+    "type": "Proof of address",
+    "issue_date": "2026-10-03",
+    "expiry_date": null,
+    "file": "03 Proof of address, Ravi Kesteven.pdf",
+    "read": {
+     "full_name": "Ravi Kesteven",
+     "address": "50 Weavers Lane, Stonewick, SV2 6HB",
+     "issue_date": "2026-10-03"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-11"
+   }
+  ]
+ },
+ "PA-12": {
+  "client": {
+   "client_id": "FW3012",
+   "client_name": "Hugo and Maya Lindqvist-Barr",
+   "client_type": "Joint clients",
+   "product": "Investment Account",
+   "amount": 30000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Hugo Lindqvist-Barr",
+   "email": "hugo.lindqvist-barr@mail.example",
+   "phone": "07700 900412",
+   "prefers": "Email",
+   "source_of_wealth": "Our savings from the last ten years."
+  },
+  "people": [
+   {
+    "person_id": "FW3012-1",
+    "client_id": "FW3012",
+    "full_name": "Hugo Lindqvist-Barr",
+    "date_of_birth": "1977-12-02",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "39 Priory Gardens, Marlow Sands, MZ1 4RT",
+    "job": "Joiner",
+    "role": "Client",
+    "share_owned": null
+   },
+   {
+    "person_id": "FW3012-2",
+    "client_id": "FW3012",
+    "full_name": "Maya Lindqvist-Barr",
+    "date_of_birth": "1980-04-20",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "39 Priory Gardens, Marlow Sands, MZ1 4RT",
+    "job": "Midwife",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3012-P01",
+    "client_id": "FW3012",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-27",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3012-P02",
+    "client_id": "FW3012",
+    "person_id": "FW3012-1",
+    "type": "Passport",
+    "issue_date": "2023-06-12",
+    "expiry_date": "2033-06-12",
+    "file": "02 Passport, Hugo Lindqvist-Barr.pdf",
+    "read": {
+     "full_name": "Hugo Lindqvist-Barr",
+     "date_of_birth": "1977-12-02",
+     "nationality": "United Kingdom",
+     "issue_date": "2023-06-12",
+     "expiry_date": "2033-06-12"
+    }
+   },
+   {
+    "paper_id": "FW3012-P03",
+    "client_id": "FW3012",
+    "person_id": "FW3012-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-12",
+    "expiry_date": null,
+    "file": "03 Proof of address, Hugo Lindqvist-Barr.pdf",
+    "read": {
+     "full_name": "Hugo Lindqvist-Barr",
+     "address": "39 Priory Gardens, Marlow Sands, MZ1 4RT",
+     "issue_date": "2026-12-12"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-12"
+   }
+  ]
+ },
+ "PA-13": {
+  "client": {
+   "client_id": "FW3013",
+   "client_name": "The Yarrowby Trust",
+   "client_type": "Trust",
+   "product": "Investment Account",
+   "amount": 75000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Clara Yarrowby",
+   "email": "clara.yarrowby@mail.example",
+   "phone": "07700 900413",
+   "prefers": "Email",
+   "source_of_wealth": "Edmund's savings from 40 years as a pharmacist."
+  },
+  "people": [
+   {
+    "person_id": "FW3013-1",
+    "client_id": "FW3013",
+    "full_name": "Edmund Yarrowby",
+    "date_of_birth": "1945-06-07",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "95 Larkfield Row, Fernbridge, FB3 2QA",
+    "job": "Retired",
+    "role": "Settlor",
+    "share_owned": null
+   },
+   {
+    "person_id": "FW3013-2",
+    "client_id": "FW3013",
+    "full_name": "Clara Yarrowby",
+    "date_of_birth": "1971-09-16",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "95 Larkfield Row, Fernbridge, FB3 2QA",
+    "job": "Head teacher",
+    "role": "Trustee",
+    "share_owned": null
+   },
+   {
+    "person_id": "FW3013-3",
+    "client_id": "FW3013",
+    "full_name": "Felix Underhay",
+    "date_of_birth": "1967-03-23",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "8 Tanner Street, Stonewick, SV2 6HB",
+    "job": "Solicitor",
+    "role": "Trustee",
+    "share_owned": null
+   },
+   {
+    "person_id": "FW3013-4",
+    "client_id": "FW3013",
+    "full_name": "Iris Yarrowby",
+    "date_of_birth": "2001-05-03",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "95 Larkfield Row, Fernbridge, FB3 2QA",
+    "job": "Student",
+    "role": "Beneficiary",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3013-P01",
+    "client_id": "FW3013",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-20",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3013-P02",
+    "client_id": "FW3013",
+    "person_id": null,
+    "type": "Trust deed",
+    "issue_date": "2026-10-15",
+    "expiry_date": null,
+    "file": "02 Trust deed.pdf",
+    "read": {
+     "trust": "The Yarrowby Trust",
+     "issue_date": "2026-10-15"
+    }
+   },
+   {
+    "paper_id": "FW3013-P03",
+    "client_id": "FW3013",
+    "person_id": "FW3013-1",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "03 Passport, Edmund Yarrowby.pdf",
+    "read": {
+     "full_name": "Edmund Yarrowby",
+     "date_of_birth": "1945-06-07",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3013-P04",
+    "client_id": "FW3013",
+    "person_id": "FW3013-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "04 Proof of address, Edmund Yarrowby.pdf",
+    "read": {
+     "full_name": "Edmund Yarrowby",
+     "address": "95 Larkfield Row, Fernbridge, FB3 2QA",
+     "issue_date": "2026-12-02"
+    }
+   },
+   {
+    "paper_id": "FW3013-P05",
+    "client_id": "FW3013",
+    "person_id": "FW3013-2",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "05 Passport, Clara Yarrowby.pdf",
+    "read": {
+     "full_name": "Clara Yarrowby",
+     "date_of_birth": "1971-09-16",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3013-P06",
+    "client_id": "FW3013",
+    "person_id": "FW3013-2",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "06 Proof of address, Clara Yarrowby.pdf",
+    "read": {
+     "full_name": "Clara Yarrowby",
+     "address": "95 Larkfield Row, Fernbridge, FB3 2QA",
+     "issue_date": "2026-12-02"
+    }
+   },
+   {
+    "paper_id": "FW3013-P07",
+    "client_id": "FW3013",
+    "person_id": "FW3013-3",
+    "type": "Proof of address",
+    "issue_date": "2026-12-07",
+    "expiry_date": null,
+    "file": "07 Proof of address, Felix Underhay.pdf",
+    "read": {
+     "full_name": "Felix Underhay",
+     "address": "8 Tanner Street, Stonewick, SV2 6HB",
+     "issue_date": "2026-12-07"
+    }
+   },
+   {
+    "paper_id": "FW3013-P08",
+    "client_id": "FW3013",
+    "person_id": "FW3013-4",
+    "type": "Passport",
+    "issue_date": "2024-06-19",
+    "expiry_date": "2034-06-19",
+    "file": "08 Passport, Iris Yarrowby.pdf",
+    "read": {
+     "full_name": "Iris Yarrowby",
+     "date_of_birth": "2001-05-03",
+     "nationality": "United Kingdom",
+     "issue_date": "2024-06-19",
+     "expiry_date": "2034-06-19"
+    }
+   },
+   {
+    "paper_id": "FW3013-P09",
+    "client_id": "FW3013",
+    "person_id": "FW3013-4",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "09 Proof of address, Iris Yarrowby.pdf",
+    "read": {
+     "full_name": "Iris Yarrowby",
+     "address": "95 Larkfield Row, Fernbridge, FB3 2QA",
+     "issue_date": "2026-12-02"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-13"
+   }
+  ]
+ },
+ "PA-14": {
+  "client": {
+   "client_id": "FW3014",
+   "client_name": "Theodora Quennell",
+   "client_type": "Individual",
+   "product": "Investment Account",
+   "amount": null,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Theodora Quennell",
+   "email": "theodora.quennell@mail.example",
+   "phone": "07700 900414",
+   "prefers": "Email",
+   "source_of_wealth": null
+  },
+  "people": [
+   {
+    "person_id": "FW3014-1",
+    "client_id": "FW3014",
+    "full_name": "Theodora Quennell",
+    "date_of_birth": "1974-08-31",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "44 Orchard View, Thornby Vale, TV5 1NE",
+    "job": "Florist",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3014-P01",
+    "client_id": "FW3014",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-02",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3014-P02",
+    "client_id": "FW3014",
+    "person_id": "FW3014-1",
+    "type": "Passport",
+    "issue_date": "2020-10-06",
+    "expiry_date": "2030-10-06",
+    "file": "02 Passport, Theodora Quennell.pdf",
+    "read": {
+     "full_name": "Theodora Quennell",
+     "date_of_birth": "1974-08-31",
+     "nationality": "United Kingdom",
+     "issue_date": "2020-10-06",
+     "expiry_date": "2030-10-06"
+    }
+   },
+   {
+    "paper_id": "FW3014-P03",
+    "client_id": "FW3014",
+    "person_id": "FW3014-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-09",
+    "expiry_date": null,
+    "file": "03 Proof of address, Theodora Quennell.pdf",
+    "read": {
+     "full_name": "Theodora Quennell",
+     "address": "44 Orchard View, Thornby Vale, TV5 1NE",
+     "issue_date": "2026-12-09"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-14"
+   }
+  ]
+ },
+ "PA-15": {
+  "client": {
+   "client_id": "FW3015",
+   "client_name": "Barnaby Stainforth",
+   "client_type": "Individual",
+   "product": "Personal Pension",
+   "amount": 15000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Barnaby Stainforth",
+   "email": "barnaby.stainforth@mail.example",
+   "phone": "07700 900415",
+   "prefers": "Email",
+   "source_of_wealth": "Savings from my salary."
+  },
+  "people": [
+   {
+    "person_id": "FW3015-1",
+    "client_id": "FW3015",
+    "full_name": "Barnaby Stainforth",
+    "date_of_birth": "1989-01-18",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "61 Station Parade, Oakenford, OQ7 9LD",
+    "job": "Postman",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3015-P01",
+    "client_id": "FW3015",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": null,
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3015-P02",
+    "client_id": "FW3015",
+    "person_id": "FW3015-1",
+    "type": "Passport",
+    "issue_date": "2025-05-23",
+    "expiry_date": "2035-05-23",
+    "file": "02 Passport, Barnaby Stainforth.pdf",
+    "read": {
+     "full_name": "Barnaby Stainforth",
+     "date_of_birth": "1989-01-18",
+     "nationality": "United Kingdom",
+     "issue_date": "2025-05-23",
+     "expiry_date": "2035-05-23"
+    }
+   },
+   {
+    "paper_id": "FW3015-P03",
+    "client_id": "FW3015",
+    "person_id": "FW3015-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-11",
+    "expiry_date": null,
+    "file": "03 Proof of address, Barnaby Stainforth.pdf",
+    "read": {
+     "full_name": "Barnaby Stainforth",
+     "address": "61 Station Parade, Oakenford, OQ7 9LD",
+     "issue_date": "2026-12-11"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-15"
+   }
+  ]
+ },
+ "PA-16": {
+  "client": {
+   "client_id": "FW3016",
+   "client_name": "Lorna Fairweather",
+   "client_type": "Individual",
+   "product": "Investment Account",
+   "amount": 900,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Lorna Fairweather",
+   "email": "lorna.fairweather@mail.example",
+   "phone": "07700 900416",
+   "prefers": "Email",
+   "source_of_wealth": "Savings."
+  },
+  "people": [
+   {
+    "person_id": "FW3016-1",
+    "client_id": "FW3016",
+    "full_name": "Lorna Fairweather",
+    "date_of_birth": "1995-10-09",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "26 Millbrook Close, Marlow Sands, MZ1 4RT",
+    "job": "Gardener",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3016-P01",
+    "client_id": "FW3016",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-03",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3016-P02",
+    "client_id": "FW3016",
+    "person_id": "FW3016-1",
+    "type": "Passport",
+    "issue_date": "2021-07-01",
+    "expiry_date": "2031-07-01",
+    "file": "02 Passport, Lorna Fairweather.pdf",
+    "read": {
+     "full_name": "Lorna Fairweather",
+     "date_of_birth": "1995-10-09",
+     "nationality": "United Kingdom",
+     "issue_date": "2021-07-01",
+     "expiry_date": "2031-07-01"
+    }
+   },
+   {
+    "paper_id": "FW3016-P03",
+    "client_id": "FW3016",
+    "person_id": "FW3016-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-03",
+    "expiry_date": null,
+    "file": "03 Proof of address, Lorna Fairweather.pdf",
+    "read": {
+     "full_name": "Lorna Fairweather",
+     "address": "26 Millbrook Close, Marlow Sands, MZ1 4RT",
+     "issue_date": "2026-12-03"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-17": {
+  "client": {
+   "client_id": "FW3017",
+   "client_name": "Kit Ravensworth",
+   "client_type": "Individual",
+   "product": "Stocks and Shares ISA",
+   "amount": 1200,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Kit Ravensworth",
+   "email": "kit.ravensworth@mail.example",
+   "phone": "07700 900417",
+   "prefers": "Email",
+   "source_of_wealth": "Money from my grandparents."
+  },
+  "people": [
+   {
+    "person_id": "FW3017-1",
+    "client_id": "FW3017",
+    "full_name": "Kit Ravensworth",
+    "date_of_birth": "2009-01-05",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "3 Beacon Hill, Fernbridge, FB3 2QA",
+    "job": "Student",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3017-P01",
+    "client_id": "FW3017",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-02",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3017-P02",
+    "client_id": "FW3017",
+    "person_id": "FW3017-1",
+    "type": "Passport",
+    "issue_date": "2025-04-12",
+    "expiry_date": "2030-04-12",
+    "file": "02 Passport, Kit Ravensworth.pdf",
+    "read": {
+     "full_name": "Kit Ravensworth",
+     "date_of_birth": "2009-01-05",
+     "nationality": "United Kingdom",
+     "issue_date": "2025-04-12",
+     "expiry_date": "2030-04-12"
+    }
+   },
+   {
+    "paper_id": "FW3017-P03",
+    "client_id": "FW3017",
+    "person_id": "FW3017-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-14",
+    "expiry_date": null,
+    "file": "03 Proof of address, Kit Ravensworth.pdf",
+    "read": {
+     "full_name": "Kit Ravensworth",
+     "address": "3 Beacon Hill, Fernbridge, FB3 2QA",
+     "issue_date": "2026-12-14"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-18": {
+  "client": {
+   "client_id": "FW3018",
+   "client_name": "Mabel Ottershaw",
+   "client_type": "Individual",
+   "product": "Personal Pension",
+   "amount": 48000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Mabel Ottershaw",
+   "email": "mabel.ottershaw@mail.example",
+   "phone": "07700 900418",
+   "prefers": "Email",
+   "source_of_wealth": "Savings from my work as a nurse."
+  },
+  "people": [
+   {
+    "person_id": "FW3018-1",
+    "client_id": "FW3018",
+    "full_name": "Mabel Ottershaw",
+    "date_of_birth": "1951-11-20",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "88 Harbour Walk, Thornby Vale, TV5 1NE",
+    "job": "Retired nurse",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3018-P01",
+    "client_id": "FW3018",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-29",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3018-P02",
+    "client_id": "FW3018",
+    "person_id": "FW3018-1",
+    "type": "Passport",
+    "issue_date": "2020-03-30",
+    "expiry_date": "2030-03-30",
+    "file": "02 Passport, Mabel Ottershaw.pdf",
+    "read": {
+     "full_name": "Mabel Ottershaw",
+     "date_of_birth": "1951-11-20",
+     "nationality": "United Kingdom",
+     "issue_date": "2020-03-30",
+     "expiry_date": "2030-03-30"
+    }
+   },
+   {
+    "paper_id": "FW3018-P03",
+    "client_id": "FW3018",
+    "person_id": "FW3018-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-08",
+    "expiry_date": null,
+    "file": "03 Proof of address, Mabel Ottershaw.pdf",
+    "read": {
+     "full_name": "Mabel Ottershaw",
+     "address": "88 Harbour Walk, Thornby Vale, TV5 1NE",
+     "issue_date": "2026-12-08"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-19": {
+  "client": {
+   "client_id": "FW3019",
+   "client_name": "Duncan Aldercott",
+   "client_type": "Individual",
+   "product": "Stocks and Shares ISA",
+   "amount": 4000,
+   "country": "Spain",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Duncan Aldercott",
+   "email": "duncan.aldercott@mail.example",
+   "phone": "07700 900419",
+   "prefers": "Email",
+   "source_of_wealth": "Income from my translation work."
+  },
+  "people": [
+   {
+    "person_id": "FW3019-1",
+    "client_id": "FW3019",
+    "full_name": "Duncan Aldercott",
+    "date_of_birth": "1983-06-13",
+    "nationality": "United Kingdom",
+    "country": "Spain",
+    "address": "Calle del Olivo 14, 29001 Malaga",
+    "job": "Translator",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3019-P01",
+    "client_id": "FW3019",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-28",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3019-P02",
+    "client_id": "FW3019",
+    "person_id": "FW3019-1",
+    "type": "Passport",
+    "issue_date": "2019-05-16",
+    "expiry_date": "2029-05-16",
+    "file": "02 Passport, Duncan Aldercott.pdf",
+    "read": {
+     "full_name": "Duncan Aldercott",
+     "date_of_birth": "1983-06-13",
+     "nationality": "United Kingdom",
+     "issue_date": "2019-05-16",
+     "expiry_date": "2029-05-16"
+    }
+   },
+   {
+    "paper_id": "FW3019-P03",
+    "client_id": "FW3019",
+    "person_id": "FW3019-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-06",
+    "expiry_date": null,
+    "file": "03 Proof of address, Duncan Aldercott.pdf",
+    "read": {
+     "full_name": "Duncan Aldercott",
+     "address": "Calle del Olivo 14, 29001 Malaga",
+     "issue_date": "2026-12-06"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-20": {
+  "client": {
+   "client_id": "FW3020",
+   "client_name": "Esme Holloway-Finch",
+   "client_type": "Individual",
+   "product": "Stocks and Shares ISA",
+   "amount": 20001,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Esme Holloway-Finch",
+   "email": "esme.holloway-finch@mail.example",
+   "phone": "07700 900420",
+   "prefers": "Email",
+   "source_of_wealth": "Savings from my dental practice."
+  },
+  "people": [
+   {
+    "person_id": "FW3020-1",
+    "client_id": "FW3020",
+    "full_name": "Esme Holloway-Finch",
+    "date_of_birth": "1978-02-24",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "70 Elm Terrace, Oakenford, OQ7 9LD",
+    "job": "Dentist",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3020-P01",
+    "client_id": "FW3020",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-30",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3020-P02",
+    "client_id": "FW3020",
+    "person_id": "FW3020-1",
+    "type": "Passport",
+    "issue_date": "2023-01-27",
+    "expiry_date": "2033-01-27",
+    "file": "02 Passport, Esme Holloway-Finch.pdf",
+    "read": {
+     "full_name": "Esme Holloway-Finch",
+     "date_of_birth": "1978-02-24",
+     "nationality": "United Kingdom",
+     "issue_date": "2023-01-27",
+     "expiry_date": "2033-01-27"
+    }
+   },
+   {
+    "paper_id": "FW3020-P03",
+    "client_id": "FW3020",
+    "person_id": "FW3020-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-01",
+    "expiry_date": null,
+    "file": "03 Proof of address, Esme Holloway-Finch.pdf",
+    "read": {
+     "full_name": "Esme Holloway-Finch",
+     "address": "70 Elm Terrace, Oakenford, OQ7 9LD",
+     "issue_date": "2026-12-01"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-21": {
+  "client": {
+   "client_id": "FW3021",
+   "client_name": "Lathbury Print Works Ltd",
+   "client_type": "Company",
+   "product": "Investment Account",
+   "amount": 50000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": "No",
+   "status": "Not open yet",
+   "main_contact": "Oscar Lathbury",
+   "email": "oscar.lathbury@mail.example",
+   "phone": "07700 900421",
+   "prefers": "Email",
+   "source_of_wealth": "Profits of the print shop."
+  },
+  "people": [
+   {
+    "person_id": "FW3021-1",
+    "client_id": "FW3021",
+    "full_name": "Oscar Lathbury",
+    "date_of_birth": "1966-05-10",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "19 Weavers Lane, Stonewick, SV2 6HB",
+    "job": "Printer",
+    "role": "Director and owner",
+    "share_owned": 60
+   },
+   {
+    "person_id": "FW3021-2",
+    "client_id": "FW3021",
+    "full_name": "Petra Lathbury",
+    "date_of_birth": "1969-09-27",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "19 Weavers Lane, Stonewick, SV2 6HB",
+    "job": "Designer",
+    "role": "Owner",
+    "share_owned": 40
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3021-P01",
+    "client_id": "FW3021",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-23",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3021-P02",
+    "client_id": "FW3021",
+    "person_id": null,
+    "type": "Certificate of incorporation",
+    "issue_date": "2014-05-05",
+    "expiry_date": null,
+    "file": "02 Certificate of incorporation.pdf",
+    "read": {
+     "company": "Lathbury Print Works Ltd",
+     "issue_date": "2014-05-05"
+    }
+   },
+   {
+    "paper_id": "FW3021-P03",
+    "client_id": "FW3021",
+    "person_id": null,
+    "type": "List of directors",
+    "issue_date": "2026-12-16",
+    "expiry_date": null,
+    "file": "03 List of directors.pdf",
+    "read": {
+     "company": "Lathbury Print Works Ltd",
+     "issue_date": "2026-12-16"
+    }
+   },
+   {
+    "paper_id": "FW3021-P04",
+    "client_id": "FW3021",
+    "person_id": null,
+    "type": "List of owners",
+    "issue_date": "2026-12-16",
+    "expiry_date": null,
+    "file": "04 List of owners.pdf",
+    "read": {
+     "company": "Lathbury Print Works Ltd",
+     "issue_date": "2026-12-16"
+    }
+   },
+   {
+    "paper_id": "FW3021-P05",
+    "client_id": "FW3021",
+    "person_id": "FW3021-1",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "05 Passport, Oscar Lathbury.pdf",
+    "read": {
+     "full_name": "Oscar Lathbury",
+     "date_of_birth": "1966-05-10",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3021-P06",
+    "client_id": "FW3021",
+    "person_id": "FW3021-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "06 Proof of address, Oscar Lathbury.pdf",
+    "read": {
+     "full_name": "Oscar Lathbury",
+     "address": "19 Weavers Lane, Stonewick, SV2 6HB",
+     "issue_date": "2026-12-02"
+    }
+   },
+   {
+    "paper_id": "FW3021-P07",
+    "client_id": "FW3021",
+    "person_id": "FW3021-2",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "07 Passport, Petra Lathbury.pdf",
+    "read": {
+     "full_name": "Petra Lathbury",
+     "date_of_birth": "1969-09-27",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3021-P08",
+    "client_id": "FW3021",
+    "person_id": "FW3021-2",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "08 Proof of address, Petra Lathbury.pdf",
+    "read": {
+     "full_name": "Petra Lathbury",
+     "address": "19 Weavers Lane, Stonewick, SV2 6HB",
+     "issue_date": "2026-12-02"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-22": {
+  "client": {
+   "client_id": "FW3022",
+   "client_name": "Netherby Brewing Ltd",
+   "client_type": "Company",
+   "product": "Investment Account",
+   "amount": 65000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": "No",
+   "status": "Not open yet",
+   "main_contact": "Ursula Netherby",
+   "email": "ursula.netherby@mail.example",
+   "phone": "07700 900422",
+   "prefers": "Email",
+   "source_of_wealth": "Sales of our beer in 2025 and 2026."
+  },
+  "people": [
+   {
+    "person_id": "FW3022-1",
+    "client_id": "FW3022",
+    "full_name": "Ursula Netherby",
+    "date_of_birth": "1973-03-01",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "37 Larkfield Row, Fernbridge, FB3 2QA",
+    "job": "Brewer",
+    "role": "Director and owner",
+    "share_owned": 45
+   },
+   {
+    "person_id": "FW3022-2",
+    "client_id": "FW3022",
+    "full_name": "Cindermoor Group Ltd",
+    "date_of_birth": null,
+    "nationality": null,
+    "country": "United Kingdom",
+    "address": "Unit 6 Mill Yard, Stonewick, SV2 6HB",
+    "job": null,
+    "role": "Owner",
+    "share_owned": 55
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3022-P01",
+    "client_id": "FW3022",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-19",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3022-P02",
+    "client_id": "FW3022",
+    "person_id": null,
+    "type": "Certificate of incorporation",
+    "issue_date": "2016-03-18",
+    "expiry_date": null,
+    "file": "02 Certificate of incorporation.pdf",
+    "read": {
+     "company": "Netherby Brewing Ltd",
+     "issue_date": "2016-03-18"
+    }
+   },
+   {
+    "paper_id": "FW3022-P03",
+    "client_id": "FW3022",
+    "person_id": null,
+    "type": "List of directors",
+    "issue_date": "2026-12-11",
+    "expiry_date": null,
+    "file": "03 List of directors.pdf",
+    "read": {
+     "company": "Netherby Brewing Ltd",
+     "issue_date": "2026-12-11"
+    }
+   },
+   {
+    "paper_id": "FW3022-P04",
+    "client_id": "FW3022",
+    "person_id": null,
+    "type": "List of owners",
+    "issue_date": "2026-12-11",
+    "expiry_date": null,
+    "file": "04 List of owners.pdf",
+    "read": {
+     "company": "Netherby Brewing Ltd",
+     "issue_date": "2026-12-11"
+    }
+   },
+   {
+    "paper_id": "FW3022-P05",
+    "client_id": "FW3022",
+    "person_id": "FW3022-1",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "05 Passport, Ursula Netherby.pdf",
+    "read": {
+     "full_name": "Ursula Netherby",
+     "date_of_birth": "1973-03-01",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3022-P06",
+    "client_id": "FW3022",
+    "person_id": "FW3022-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "06 Proof of address, Ursula Netherby.pdf",
+    "read": {
+     "full_name": "Ursula Netherby",
+     "address": "37 Larkfield Row, Fernbridge, FB3 2QA",
+     "issue_date": "2026-12-02"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-23": {
+  "client": {
+   "client_id": "FW3023",
+   "client_name": "Halvard Stokkerud",
+   "client_type": "Individual",
+   "product": "Stocks and Shares ISA",
+   "amount": 5000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Halvard Stokkerud",
+   "email": "halvard.stokkerud@mail.example",
+   "phone": "07700 900423",
+   "prefers": "Email",
+   "source_of_wealth": "Savings from my salary."
+  },
+  "people": [
+   {
+    "person_id": "FW3023-1",
+    "client_id": "FW3023",
+    "full_name": "Halvard Stokkerud",
+    "date_of_birth": "1972-01-19",
+    "nationality": "Norway",
+    "country": "United Kingdom",
+    "address": "54 Tanner Street, Stonewick, SV2 6HB",
+    "job": "Boat builder",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3023-P01",
+    "client_id": "FW3023",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-02",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3023-P02",
+    "client_id": "FW3023",
+    "person_id": "FW3023-1",
+    "type": "Passport",
+    "issue_date": "2021-05-14",
+    "expiry_date": "2031-05-14",
+    "file": "02 Passport, Halvard Stokkerud.pdf",
+    "read": {
+     "full_name": "Halvard Stokkerud",
+     "date_of_birth": "1972-01-19",
+     "nationality": "Norway",
+     "issue_date": "2021-05-14",
+     "expiry_date": "2031-05-14"
+    }
+   },
+   {
+    "paper_id": "FW3023-P03",
+    "client_id": "FW3023",
+    "person_id": "FW3023-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-01",
+    "expiry_date": null,
+    "file": "03 Proof of address, Halvard Stokkerud.pdf",
+    "read": {
+     "full_name": "Halvard Stokkerud",
+     "address": "54 Tanner Street, Stonewick, SV2 6HB",
+     "issue_date": "2026-12-01"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-24": {
+  "client": {
+   "client_id": "FW3024",
+   "client_name": "Coldstream Upholstery Ltd",
+   "client_type": "Company",
+   "product": "Investment Account",
+   "amount": 35000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": "No",
+   "status": "Not open yet",
+   "main_contact": "Verity Coldstream",
+   "email": "verity.coldstream@mail.example",
+   "phone": "07700 900424",
+   "prefers": "Email",
+   "source_of_wealth": "Money that the company earned until 2025."
+  },
+  "people": [
+   {
+    "person_id": "FW3024-1",
+    "client_id": "FW3024",
+    "full_name": "Verity Coldstream",
+    "date_of_birth": "1976-07-29",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "11 Orchard View, Thornby Vale, TV5 1NE",
+    "job": "Upholsterer",
+    "role": "Director and owner",
+    "share_owned": 100
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3024-P01",
+    "client_id": "FW3024",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-17",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3024-P02",
+    "client_id": "FW3024",
+    "person_id": null,
+    "type": "Certificate of incorporation",
+    "issue_date": "2013-01-09",
+    "expiry_date": null,
+    "file": "02 Certificate of incorporation.pdf",
+    "read": {
+     "company": "Coldstream Upholstery Ltd",
+     "issue_date": "2013-01-09"
+    }
+   },
+   {
+    "paper_id": "FW3024-P03",
+    "client_id": "FW3024",
+    "person_id": null,
+    "type": "List of directors",
+    "issue_date": "2026-12-07",
+    "expiry_date": null,
+    "file": "03 List of directors.pdf",
+    "read": {
+     "company": "Coldstream Upholstery Ltd",
+     "issue_date": "2026-12-07"
+    }
+   },
+   {
+    "paper_id": "FW3024-P04",
+    "client_id": "FW3024",
+    "person_id": null,
+    "type": "List of owners",
+    "issue_date": "2026-12-07",
+    "expiry_date": null,
+    "file": "04 List of owners.pdf",
+    "read": {
+     "company": "Coldstream Upholstery Ltd",
+     "issue_date": "2026-12-07"
+    }
+   },
+   {
+    "paper_id": "FW3024-P05",
+    "client_id": "FW3024",
+    "person_id": "FW3024-1",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "05 Passport, Verity Coldstream.pdf",
+    "read": {
+     "full_name": "Verity Coldstream",
+     "date_of_birth": "1976-07-29",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   },
+   {
+    "paper_id": "FW3024-P06",
+    "client_id": "FW3024",
+    "person_id": "FW3024-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-02",
+    "expiry_date": null,
+    "file": "06 Proof of address, Verity Coldstream.pdf",
+    "read": {
+     "full_name": "Verity Coldstream",
+     "address": "11 Orchard View, Thornby Vale, TV5 1NE",
+     "issue_date": "2026-12-02"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Being checked"
+   }
+  ]
+ },
+ "PA-25": {
+  "client": {
+   "client_id": "FW3025",
+   "client_name": "Rosalind Achterberg",
+   "client_type": "Individual",
+   "product": "Investment Account",
+   "amount": 120000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Rosalind Achterberg",
+   "email": "rosalind.achterberg@mail.example",
+   "phone": "07700 900425",
+   "prefers": "Email",
+   "source_of_wealth": "Sale of a flat that I owned since 1999."
+  },
+  "people": [
+   {
+    "person_id": "FW3025-1",
+    "client_id": "FW3025",
+    "full_name": "Rosalind Achterberg",
+    "date_of_birth": "1970-03-12",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "101 Priory Gardens, Marlow Sands, MZ1 4RT",
+    "job": "Judge",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3025-P01",
+    "client_id": "FW3025",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-21",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3025-P02",
+    "client_id": "FW3025",
+    "person_id": "FW3025-1",
+    "type": "Passport",
+    "issue_date": "2022-10-10",
+    "expiry_date": "2032-10-10",
+    "file": "02 Passport, Rosalind Achterberg.pdf",
+    "read": {
+     "full_name": "Rosalind Achterberg",
+     "date_of_birth": "1970-03-12",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-10-10",
+     "expiry_date": "2032-10-10"
+    }
+   },
+   {
+    "paper_id": "FW3025-P03",
+    "client_id": "FW3025",
+    "person_id": "FW3025-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-04",
+    "expiry_date": null,
+    "file": "03 Proof of address, Rosalind Achterberg.pdf",
+    "read": {
+     "full_name": "Rosalind Achterberg",
+     "address": "101 Priory Gardens, Marlow Sands, MZ1 4RT",
+     "issue_date": "2026-12-04"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "More papers needed",
+    "papers": [
+     "Source of wealth evidence"
+    ]
+   },
+   {
+    "answer": "Approved",
+    "approval_number": "TEST-25"
+   }
+  ]
+ },
+ "PA-26": {
+  "client": {
+   "client_id": "FW3026",
+   "client_name": "Silas Montrose",
+   "client_type": "Individual",
+   "product": "Investment Account",
+   "amount": 60000,
+   "country": "United Kingdom",
+   "client_since": null,
+   "how_met": "Remote",
+   "regulated": null,
+   "status": "Not open yet",
+   "main_contact": "Silas Montrose",
+   "email": "silas.montrose@mail.example",
+   "phone": "07700 900426",
+   "prefers": "Email",
+   "source_of_wealth": "Profits from selling cars."
+  },
+  "people": [
+   {
+    "person_id": "FW3026-1",
+    "client_id": "FW3026",
+    "full_name": "Silas Montrose",
+    "date_of_birth": "1982-11-06",
+    "nationality": "United Kingdom",
+    "country": "United Kingdom",
+    "address": "48 Beacon Hill, Fernbridge, FB3 2QA",
+    "job": "Car dealer",
+    "role": "Client",
+    "share_owned": null
+   }
+  ],
+  "papers": [
+   {
+    "paper_id": "FW3026-P01",
+    "client_id": "FW3026",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2026-12-28",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   },
+   {
+    "paper_id": "FW3026-P02",
+    "client_id": "FW3026",
+    "person_id": "FW3026-1",
+    "type": "Passport",
+    "issue_date": "2021-09-02",
+    "expiry_date": "2031-09-02",
+    "file": "02 Passport, Silas Montrose.pdf",
+    "read": {
+     "full_name": "Silas Montrose",
+     "date_of_birth": "1982-11-06",
+     "nationality": "United Kingdom",
+     "issue_date": "2021-09-02",
+     "expiry_date": "2031-09-02"
+    }
+   },
+   {
+    "paper_id": "FW3026-P03",
+    "client_id": "FW3026",
+    "person_id": "FW3026-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-13",
+    "expiry_date": null,
+    "file": "03 Proof of address, Silas Montrose.pdf",
+    "read": {
+     "full_name": "Silas Montrose",
+     "address": "48 Beacon Hill, Fernbridge, FB3 2QA",
+     "issue_date": "2026-12-13"
+    }
+   }
+  ],
+  "confirmed": true,
+  "aml_answers": [
+   {
+    "answer": "Phone the AML team"
+   }
+  ]
+ },
+ "R01": {
+  "application": "PA-09",
+  "day": "2027-01-05",
+  "papers": [
+   {
+    "paper_id": "FW3009-P51",
+    "client_id": "FW3009",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-03",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   }
+  ]
+ },
+ "R02": {
+  "application": "PA-10",
+  "day": "2027-01-06",
+  "papers": [
+   {
+    "paper_id": "FW3010-P51",
+    "client_id": "FW3010",
+    "person_id": "FW3010-1",
+    "type": "Passport",
+    "issue_date": "2026-12-15",
+    "expiry_date": "2036-12-15",
+    "file": "01 Passport, Philippa Dunnock.pdf",
+    "read": {
+     "full_name": "Philippa Dunnock",
+     "date_of_birth": "1984-10-26",
+     "nationality": "United Kingdom",
+     "issue_date": "2026-12-15",
+     "expiry_date": "2036-12-15"
+    }
+   }
+  ]
+ },
+ "R03": {
+  "application": "PA-11",
+  "day": "2027-01-05",
+  "papers": [
+   {
+    "paper_id": "FW3011-P51",
+    "client_id": "FW3011",
+    "person_id": "FW3011-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-01",
+    "expiry_date": null,
+    "file": "01 Proof of address, Ravi Kesteven.pdf",
+    "read": {
+     "full_name": "Ravi Kesteven",
+     "address": "50 Weavers Lane, Stonewick, SV2 6HB",
+     "issue_date": "2026-12-01"
+    }
+   }
+  ]
+ },
+ "R04": {
+  "application": "PA-12",
+  "day": "2027-01-07",
+  "papers": [
+   {
+    "paper_id": "FW3012-P51",
+    "client_id": "FW3012",
+    "person_id": "FW3012-2",
+    "type": "Passport",
+    "issue_date": "2022-03-04",
+    "expiry_date": "2032-03-04",
+    "file": "01 Passport, Maya Lindqvist-Barr.pdf",
+    "read": {
+     "full_name": "Maya Lindqvist-Barr",
+     "date_of_birth": "1980-04-20",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-03-04",
+     "expiry_date": "2032-03-04"
+    }
+   },
+   {
+    "paper_id": "FW3012-P52",
+    "client_id": "FW3012",
+    "person_id": "FW3012-2",
+    "type": "Proof of address",
+    "issue_date": "2026-12-17",
+    "expiry_date": null,
+    "file": "02 Proof of address, Maya Lindqvist-Barr.pdf",
+    "read": {
+     "full_name": "Maya Lindqvist-Barr",
+     "address": "39 Priory Gardens, Marlow Sands, MZ1 4RT",
+     "issue_date": "2026-12-17"
+    }
+   }
+  ]
+ },
+ "R05": {
+  "application": "PA-13",
+  "day": "2027-01-08",
+  "papers": [
+   {
+    "paper_id": "FW3013-P51",
+    "client_id": "FW3013",
+    "person_id": "FW3013-3",
+    "type": "Passport",
+    "issue_date": "2019-11-21",
+    "expiry_date": "2029-11-21",
+    "file": "01 Passport, Felix Underhay.pdf",
+    "read": {
+     "full_name": "Felix Underhay",
+     "date_of_birth": "1967-03-23",
+     "nationality": "United Kingdom",
+     "issue_date": "2019-11-21",
+     "expiry_date": "2029-11-21"
+    }
+   }
+  ]
+ },
+ "R06": {
+  "application": "PA-14",
+  "day": "2027-01-06",
+  "papers": [
+   {
+    "paper_id": "FW3014-P51",
+    "client_id": "FW3014",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-02",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   }
+  ]
+ },
+ "R07": {
+  "application": "PA-15",
+  "day": "2027-01-05",
+  "papers": [
+   {
+    "paper_id": "FW3015-P51",
+    "client_id": "FW3015",
+    "person_id": null,
+    "type": "Application form",
+    "issue_date": "2027-01-05",
+    "expiry_date": null,
+    "file": "01 Application form.pdf",
+    "read": {}
+   }
+  ]
+ },
+ "R08": {
+  "application": "PA-25",
+  "day": "2027-01-07",
+  "papers": [
+   {
+    "paper_id": "FW3025-P51",
+    "client_id": "FW3025",
+    "person_id": null,
+    "type": "Source of wealth evidence",
+    "issue_date": "2026-11-06",
+    "expiry_date": null,
+    "file": "01 Source of wealth evidence.pdf",
+    "read": {
+     "full_name": "Rosalind Achterberg",
+     "issue_date": "2026-11-06"
+    }
+   }
+  ]
+ },
+ "R09": {
+  "application": "PA-10",
+  "day": "2027-01-05",
+  "papers": [
+   {
+    "paper_id": "FW3010-P51",
+    "client_id": "FW3010",
+    "person_id": "FW3010-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-20",
+    "expiry_date": null,
+    "file": "01 Proof of address, Philippa Dunnock.pdf",
+    "read": {
+     "full_name": "Philippa Dunnock",
+     "address": "18 Elm Terrace, Oakenford, OQ7 9LD",
+     "issue_date": "2026-12-20"
+    }
+   }
+  ]
+ },
+ "R10": {
+  "application": "PA-13",
+  "day": "2027-01-06",
+  "papers": [
+   {
+    "paper_id": "FW3013-P51",
+    "client_id": "FW3013",
+    "person_id": "FW3013-2",
+    "type": "Passport",
+    "issue_date": "2022-06-08",
+    "expiry_date": "2032-06-08",
+    "file": "01 Passport, Clara Yarrowby.pdf",
+    "read": {
+     "full_name": "Clara Yarrowby",
+     "date_of_birth": "1971-09-16",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-06-08",
+     "expiry_date": "2032-06-08"
+    }
+   }
+  ]
+ },
+ "R11": {
+  "application": "PA-12",
+  "day": "2027-01-05",
+  "papers": []
+ },
+ "R12": {
+  "application": "PA-11",
+  "day": "2027-01-06",
+  "papers": [
+   {
+    "paper_id": "FW3011-P51",
+    "client_id": "FW3011",
+    "person_id": "FW3011-1",
+    "type": "Proof of address",
+    "issue_date": "2026-12-08",
+    "expiry_date": null,
+    "file": "01 Proof of address, Ravi Kesteven.pdf",
+    "read": {
+     "full_name": "Ravi Kesteven",
+     "address": "50 Weavers Lane, Stonewick, SV2 6HB",
+     "issue_date": "2026-12-08"
+    }
+   }
+  ]
+ },
+ "R13": {
+  "application": "PA-13",
+  "day": "2027-01-05",
+  "papers": []
+ },
+ "R14": {
+  "application": "PA-14",
+  "day": "2027-01-05",
+  "papers": []
+ },
+ "R15": {
+  "application": "PA-12",
+  "day": "2027-01-08",
+  "papers": [
+   {
+    "paper_id": "FW3012-P51",
+    "client_id": "FW3012",
+    "person_id": "FW3012-2",
+    "type": "Passport",
+    "issue_date": "2022-03-04",
+    "expiry_date": "2032-03-04",
+    "file": "01 Passport, Maya Lindqvist-Barr.pdf",
+    "read": {
+     "full_name": "Maya Lindqvist-Barr",
+     "date_of_birth": "1980-04-20",
+     "nationality": "United Kingdom",
+     "issue_date": "2022-03-04",
+     "expiry_date": "2032-03-04"
+    }
+   },
+   {
+    "paper_id": "FW3012-P52",
+    "client_id": "FW3012",
+    "person_id": "FW3012-2",
+    "type": "Proof of address",
+    "issue_date": "2027-01-02",
+    "expiry_date": null,
+    "file": "02 Proof of address, Maya Lindqvist-Barr.pdf",
+    "read": {
+     "full_name": "Maya Lindqvist-Barr",
+     "address": "5 Tanner Street, Stonewick, SV2 6HB",
+     "issue_date": "2027-01-02"
+    }
+   }
+  ]
+ },
+ "R16": {
+  "application": "PA-10",
+  "day": "2027-01-07",
+  "papers": []
+ },
+ "R17": {
+  "application": "PA-15",
+  "day": "2027-01-06",
+  "papers": []
+ },
+ "R18": {
+  "application": "PA-14",
+  "day": "2027-01-06",
+  "papers": []
+ },
+ "R19": {
+  "application": "PA-09",
+  "day": "2027-01-08",
+  "papers": []
+ },
+ "R20": {
+  "application": "PA-11",
+  "day": "2027-01-07",
+  "papers": []
+ }
+}
