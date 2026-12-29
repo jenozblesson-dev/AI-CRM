@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" xmlns:c2pa="http://c2pa.org/manifest"><rect width="256" height="256" rx="58" fill="#fff"/><g transform="translate(-14 -2)"><path d="M92 212V96C92 66 112 48 146 48H204C204 78 184 96 152 96H122V212Z" fill="#1a5a3c"/><path d="M134 158C134 132 150 116 176 116H190C190 142 174 158 148 158Z" fill="#3f9d6e"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="58" fill="#fff"/>
+  <path fill="#1a5a3c" d="M78 210V94C78 64 98 46 132 46H190C190 76 170 94 138 94H108V210Z"/>
+  <path fill="#3f9d6e" d="M120 156C120 130 136 114 162 114H176C176 140 160 156 134 156Z"/>
+</svg>
