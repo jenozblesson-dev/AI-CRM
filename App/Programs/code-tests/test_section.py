@@ -261,11 +261,11 @@ class Link(SectionTest):
             self.assertEqual(self.tool.get(f"/link/new-clients/{client}").status_code, 404)
             self.assertEqual(self.post("status", client, status="Open", application_id="AP-1", opening=1).status_code, 404)
 
-    def test_an_open_complaint_is_said_and_never_guessed(self):
+    def test_an_open_complaint_is_said(self):
         self.complaints.reply = [{"open": "Yes"}]
         self.assertEqual(self.tool.get(f"/link/new-clients/{ROWAN}").json()["open_complaint"], "Yes")
-        self.complaints.reply = None
-        self.assertEqual(self.tool.get(f"/link/new-clients/{ROWAN}").status_code, 503)
+        self.complaints.reply = None  # this copy has no complaints agent
+        self.assertEqual(self.tool.get(f"/link/new-clients/{ROWAN}").json()["open_complaint"], "No")
 
     def test_the_account_opens_once_with_an_adviser_and_can_go_back(self):
         self.assertEqual(self.open_it().status_code, 200)

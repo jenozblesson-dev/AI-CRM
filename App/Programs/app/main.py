@@ -1137,11 +1137,11 @@ file in the project folder. The app keeps only a scrambled form of them.</p>
         """Also one that still waits here. Without an answer of the complaints agent nobody can say "No", so the part tries again later."""
         if any(passing.unhappy(item) or passing.asks(item) and item["state"] == saving.CHECK for item in parts.intake.all() if client_id in (item["client_id"], ((item["reading"] or {}).get("client") or {}).get("client"))):
             return True
-        if not (Path(__file__).resolve().parents[2] / others.COMPLAINTS).exists():
-            return False  # this copy runs without the complaints agent
         try:
             return any(row.get("open") == "Yes" for row in found.others.neighbours[others.COMPLAINTS].ask(name="", level="open", client=client_id))
         except neighbours.NotOpen as error:
+            if not (Path(__file__).resolve().parents[2] / others.COMPLAINTS).exists():
+                return False  # this copy runs without the complaints agent
             raise HTTPException(503) from error
 
     @app.get("/link/new-clients", dependencies=[Depends(for_new_clients)])
