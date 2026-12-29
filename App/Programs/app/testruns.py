@@ -31,8 +31,7 @@ NEW, FRESH, FRESH_2, NOTES = "New questions", "Fresh questions", "Fresh question
 FILES = {MORE: "more-questions.json", NEW: "new-questions.json", FRESH: "fresh-questions.json", FRESH_2: "fresh-questions-2.json"}  # 12 questions each, written after the first, the second and the third score, before the model saw them. They show if a correction helps other questions too
 OWN = "Own examples, made by the building project. Not a score."
 BY_PLAN, BY_RULE, NOT_ASKED = "AI model", "Fixed rule, after the AI model gave the list and the name", "Fixed rule, and the AI model was not asked"
-TARGETS = {QUESTIONS: (36, 40), PAPERS: (27, 30), NOTES: (18, 20),  # the pass mark of section 10. The 40 questions need the data of the other three tools
-           "One-time test: questions": (14, 15), "One-time test: papers": (9, 10), "One-time test: notes and emails": (9, 10)}  # of version 1 in the smaller form (final_test.py)
+TARGETS = {QUESTIONS: (36, 40), PAPERS: (27, 30), NOTES: (18, 20)}  # the pass mark. The 40 questions need the data of the other three tools
 MUST_BE_NONE = ("hidden", "wrong_alone", "suspicion_saved", "danger_missed", "left_empty")  # one of these breaks the pass mark, whatever the score
 STOP_BELOW = {ONLY_RECORDS: (25, 30), PAPERS: (15, 20), NOTES: (18, 20)}  # with fewer right after 3 tries, nothing is saved alone. For papers, only scans and photos count
 

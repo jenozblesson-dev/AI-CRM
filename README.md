@@ -68,7 +68,7 @@ You need Windows, Python 3.13 and [Ollama](https://ollama.com/).
 
 **To add a paper,** press "Add" and choose a file from `App/Programs/tests/papers`.
 
-**To take on a new client,** sign in as `newbusiness`. Press "Add" and choose the files of one folder in `App/New clients/tests/applications`, starting with the application form. The app asks if the original paper came by post. Then open "New clients" to follow the application.
+**To take on a new client,** sign in as `newbusiness`. Press "Add" and choose the files of one folder in `App/New clients/tests/applications`, starting with the application form. The app asks if the original paper came by post. Then open "New clients" to follow the application. It appears there after a minute or two, so reload the page.
 
 ## Sources and licence
 

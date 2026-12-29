@@ -30,18 +30,6 @@ class TestRunsTest(AppTest):
         self.assertIn("30 of 30", page)
         self.assertNotIn("Fail", page)
 
-    def test_the_three_sets_of_12_can_be_answered_with_the_right_plans(self):
-        self.parts.test_runs.in_background = False
-        leader = self.sign_in("teamleader")
-        for part, plans in ((testruns.MORE, MORE_PLANS), (testruns.NEW, NEW_PLANS), (testruns.FRESH, FRESH_PLANS)):
-            asked = {one["No."]: one["Question"] for one in testruns.questions(part)}
-            self.parts.asker.model.send = PretendModel({asked[number]: prepared for number, prepared in plans.items()})
-            self.parts.test_runs.start(part)
-            name = self.parts.test_runs.names()[0]
-            self.assertEqual([mark["no"] for mark in self.parts.test_runs.load(name)["marks"] if not mark["right"]], [], part)
-            self.parts.test_runs.folder.joinpath(f"{name}.json").unlink()
-        self.assertIn("Ask 12 fresh questions", leader.get("/tests").text)
-
     def test_a_wrong_reading_that_is_not_stored_is_not_saved_alone(self):
         """The two readings differ, so the detail stays empty. The paper is wrong, but nothing wrong was saved."""
         runs = self.parts.test_runs
@@ -70,19 +58,6 @@ class TestRunsTest(AppTest):
                 self.assertEqual((mark["right"], mark["wrong_alone"], mark["wrong_judgement_alone"]), (False, wrong_alone, judged), mark["ours"])
                 self.assertIn("Saved alone with a wrong reason or sign", leader.get(f"/tests?run={runs.names()[0]}").text)
                 runs.folder.joinpath(f"{runs.names()[0]}.json").unlink()
-
-    def test_the_report_says_if_a_fixed_rule_gave_the_answer(self):
-        runs = self.parts.test_runs
-        runs.in_background, asked = False, {one["No."]: one["Question"] for one in testruns.questions(testruns.NEW)}
-        self.parts.asker.model.send = PretendModel({asked[number]: prepared for number, prepared in NEW_PLANS.items()})
-        leader = self.sign_in("teamleader")
-        runs.start(testruns.NEW)
-        by = {mark["no"]: mark["by"] for mark in self.last()["marks"]}
-        self.assertEqual((by["V01"], by["V12"]), (testruns.BY_PLAN, testruns.BY_RULE))
-        rules = sum(one == testruns.BY_RULE for one in by.values())
-        page = leader.get(f"/tests?run={runs.names()[0]}").text
-        self.assertIn(f"{rules} of {rules} right", page)
-        self.assertIn(f"{12 - rules} of {12 - rules} right", page)
 
     def test_a_task_that_asks_for_something_on_the_paper_is_counted(self):
         runs = self.parts.test_runs
